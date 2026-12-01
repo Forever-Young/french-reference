@@ -2,23 +2,26 @@
 """Build the multi-page site: start page, one page per section, and all.html."""
 import hashlib
 import html
-import json
 import os
 import re
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import quote
+
+from site_search import full_text_search, section_search
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]).resolve()
 VERSION = sys.argv[2]
 BUILT_DATE = sys.argv[3]
-FR_DIR = Path(sys.argv[4]).resolve() if len(sys.argv) > 4 else None
-SITE_TITLE = "Справочник по французскому языку: грамматика и живая речь"
-SHORT_TITLE = "Справочник по французскому языку"
-# Version of everything the pages load (style, search index): changes with the content,
-# so a fresh page never mixes with stale cached files.
-ASSET_V = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("site.css", "reference.md", "scripts/build-site.py"))).hexdigest()[:8]
+LANG_DIR = Path(sys.argv[4]).resolve() if len(sys.argv) > 4 else None
+SITE_TITLE = os.environ["REFERENCE_TITLE"]
+SHORT_TITLE, _, subtitle = SITE_TITLE.partition(": ")
+SUBTITLE = html.escape(subtitle[:1].upper() + subtitle[1:])
+LANGUAGE = os.environ["REFERENCE_LANGUAGE"]
+# Version of everything that affects looks and the index; names assets so a fresh page never mixes versions.
+ASSET_V = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("site.css", "reference.md", "scripts/build-site.py", "scripts/site_search.py", "build-site.sh", "reference.conf"))).hexdigest()[:8]
 
 
 def pandoc(md: str, lua: bool = False) -> str:
@@ -49,7 +52,6 @@ def split_sections(text: str):
             chunks[i + 1] = m.group(1) + "\n\n" + chunks[i + 1]
             chunks[i] = chunks[i][: m.start()] + "\n"
     title_block, sections, part = chunks[0], [], ""
-    pending = ""
     for chunk in chunks[1:]:
         body = chunk.lstrip("\n")
         pm = re.match(r"# (.*?)\s*\{\.part\}\s*$", body.splitlines()[0]) if body.startswith("# ") else None
@@ -74,6 +76,10 @@ def page_name(n: int) -> str:
 
 
 HEAD = read("site-head.html")
+for icon, attrs in (("favicon-48.png", 'rel="icon" type="image/png" sizes="48x48"'),
+                    ("apple-touch-icon.png", 'rel="apple-touch-icon"')):
+    if (ROOT / icon).is_file():
+        HEAD += f'<link {attrs} href="{icon}">\n'
 THEME = read("site-theme.html")
 
 
@@ -91,7 +97,7 @@ def document(title: str, body: str, css_class: str = "") -> str:
 {body}
 </body>
 </html>
-""".replace("@V@", ASSET_V)
+"""
 
 
 def grouped_list(sections, current: int | None, cls: str) -> str:
@@ -122,80 +128,7 @@ def sidebar(sections, current: int | None) -> str:
 </nav>"""
 
 
-PF_SRC = '<script src="pagefind-@V@/pagefind-ui.js" onerror="void 0"></script>'
-
-
-def pagefind_init(extra: str = "") -> str:
-    """PagefindUI call shared by every page; ``extra`` adds options (processResult)."""
-    return ("new PagefindUI({ element: '#search', mergeIndex: [{ bundlePath: new URL('pagefind-fr-@V@/', document.baseURI).pathname, language: 'fr' }], "
-            "showImages: false, showSubResults: true, resetStyles: false," + extra + """
-      translations: { placeholder: 'Поиск', clear_search: 'Очистить', load_more: 'Ещё результаты',
-        search_label: 'Поиск по справочнику', filters_label: 'Фильтры', zero_results: 'Ничего не найдено: [SEARCH_TERM]',
-        many_results: '[COUNT] результатов: [SEARCH_TERM]', one_result: '[COUNT] результат: [SEARCH_TERM]',
-        alt_search: 'Ничего не найдено по [SEARCH_TERM]. Показаны результаты по [DIFFERENT_TERM]',
-        search_suggestion: 'Ничего не найдено по [SEARCH_TERM]. Попробуйте:', searching: 'Ищу [SEARCH_TERM]…' } });""")
-
-
-SIDE_JS = PF_SRC + """
-<script>
-(function () {
-  var b = document.body;
-  var btn = document.querySelector('.menu-btn');
-  var scrim = document.querySelector('.scrim');
-  if (btn) btn.addEventListener('click', function () { b.classList.toggle('nav-open'); });
-  if (scrim) scrim.addEventListener('click', function () { b.classList.remove('nav-open'); });
-  var cur = document.querySelector('#sidebar [aria-current="page"]');
-  var side = document.getElementById('sidebar') || document.querySelector('.start');
-  var sc = document.querySelector('.toc-scroll');
-  if (sc && cur && cur.closest('.toc-list')) sc.scrollTop = Math.max(0, cur.offsetTop - sc.clientHeight / 3);
-  if (window.PagefindUI) {
-    """ + pagefind_init() + """
-    var box = document.getElementById('search');
-    var inp = box.querySelector('input');
-    function upd() { side.classList.toggle('searching', !!inp && inp.value.trim() !== ''); }
-    if (inp) inp.addEventListener('input', upd);
-    box.addEventListener('click', function () { setTimeout(upd, 0); });
-  } else {
-    var s = document.getElementById('search'); if (s) s.remove();
-  }
-})();
-</script>"""
-
-
-def all_js(page_ids: dict) -> str:
-    mapping = json.dumps(page_ids)
-    process = """
-      processResult: function (r) {
-        var map = %s;
-        function fix(u) {
-          var m = String(u).match(/([^\\/#]+\\.html)(?:#(.*))?$/);
-          if (!m) return u;
-          var id = m[2] || map[m[1]];
-          return 'all.html' + (id ? '#' + id : '');
-        }
-        r.url = fix(r.url);
-        (r.sub_results || []).forEach(function (x) { x.url = fix(x.url); });
-        return r;
-      },""" % mapping
-    return PF_SRC + """
-<script>
-(function () {
-  if (!window.PagefindUI) { var s = document.getElementById('search'); if (s) s.closest('.all-search').remove(); return; }
-  """ + pagefind_init(process) + """
-  var wrap = document.querySelector('.all-search');
-  var pane = document.getElementById('search');
-  var saved = 0;
-  function collapse() { if (!wrap.classList.contains('collapsed')) { saved = pane.scrollTop; wrap.classList.add('collapsed'); } }
-  function expand(top) { wrap.classList.remove('collapsed'); pane.scrollTop = top; }
-  document.addEventListener('click', function (e) {
-    var t = e.target;
-    if (t.closest('.pagefind-ui__search-clear') && wrap.contains(t)) { setTimeout(function () { expand(0); }, 0); return; }
-    if (!wrap.contains(t) || t.closest('.pagefind-ui__result-link')) collapse();
-  });
-  wrap.addEventListener('focusin', function (e) { if (e.target.matches('input')) expand(saved); });
-  wrap.addEventListener('input', function (e) { if (e.target.matches('input')) { wrap.classList.remove('collapsed'); pane.scrollTop = 0; saved = 0; } });
-})();
-</script>"""
+SIDE_JS = section_search(ASSET_V, LANGUAGE)
 
 
 def section_page(sections, idx: int, fragment: str) -> str:
@@ -213,7 +146,7 @@ def section_page(sections, idx: int, fragment: str) -> str:
 <div class="layout">
 {sidebar(sections, n)}
 <main data-pagefind-body>
-<p class="crumbs"><a href="./">{SHORT_TITLE}</a> · {html.escape(part)}</p>
+<p class="crumbs"><a href="./">{html.escape(SHORT_TITLE)}</a> · {html.escape(part)}</p>
 {fragment}
 <nav class="pager" aria-label="Соседние разделы">{prev_link}{next_link}</nav>
 </main>
@@ -227,7 +160,12 @@ def main() -> None:
     _title_block, sections = split_sections(text)
     OUT.mkdir(parents=True, exist_ok=True)
 
-    fragments = [pandoc(md) for _, _, _, md in sections]
+    fragments = []
+    for _, n, _, md in sections:
+        frag = pandoc(md)
+        # Keep the fallback ids used by older editions for headings in wrappers.
+        frag = re.sub(r'<h2(?=[ >])(?![^>]*\bid=")', f'<h2 id="sec-{n}"', frag, count=1)
+        fragments.append(frag)
 
     # ids -> page, to retarget cross-section links
     id_page: dict[str, str] = {}
@@ -249,26 +187,27 @@ def main() -> None:
         frag = frag.replace("<h2 ", '<h2 data-pagefind-meta="title" ', 1)
         (OUT / page_name(n)).write_text(section_page(sections, idx, frag), encoding="utf-8")
 
-    # French-only pages for a second search index (French word forms)
-    if FR_DIR:
-        FR_DIR.mkdir(parents=True, exist_ok=True)
+    # Index italicized and bold examples in the target language
+    if LANG_DIR:
+        LANG_DIR.mkdir(parents=True, exist_ok=True)
         for (_, n, heading, _), frag in zip(sections, fragments):
             parts = []
             for m in re.finditer(r"<(em|strong)>(.*?)</\1>", frag, re.S):
                 t = html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
-                if re.search(r"[A-Za-zÁ-ÿ]", t) and not re.search(r"[А-Яа-яЁё]", t):
+                if re.search(r"[^\W\d_]", t) and not re.search(r"[А-Яа-яЁё]", t):
                     parts.append(t)
             ps = "\n".join(f"<p>{html.escape(t)}</p>" for t in parts)
-            page = (f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>{html.escape(heading)}</title></head>'
+            page = (f'<!DOCTYPE html><html lang="{LANGUAGE}"><head><meta charset="utf-8"><title>{html.escape(heading)}</title></head>'
                     f'<body><main data-pagefind-body><meta data-pagefind-meta="title[content]" content="{html.escape(f"{n}. {heading}")}">{ps}</main></body></html>')
-            (FR_DIR / page_name(n)).write_text(page, encoding="utf-8")
+            (LANG_DIR / page_name(n)).write_text(page, encoding="utf-8")
 
     # start page
     header = read("site-header.html").replace("@VERSION@", VERSION).replace("@DATE@", BUILT_DATE)
+    header = header.replace("@BOOK@", quote(os.environ["REFERENCE_BOOK"], safe=""))
     toc = grouped_list(sections, None, "start-list")
     body = f"""{THEME}
 <div class="start">
-<h1>{SHORT_TITLE}<span class="subtitle">Грамматика и живая речь</span></h1>
+<h1>{html.escape(SHORT_TITLE)}<span class="subtitle">{SUBTITLE}</span></h1>
 {header}
 <div id="search"></div>
 <h2 class="start-toc">Разделы</h2>
@@ -279,21 +218,21 @@ def main() -> None:
 
     # everything on one page
     whole = pandoc(text, lua=True)
-    page_ids: dict[str, str] = {}
+    page_ids = {}
     for (_, n, _, _), frag in zip(sections, fragments):
-        # id sits on the h2, or on the wrapping <section> when the section has a class
-        m = re.search(r'<h2\b[^>]*\bid="([^"]+)"', frag) or re.search(r'<section\b[^>]*\bid="([^"]+)"[^>]*>\s*<h2\b', frag)
-        if not m:
-            raise SystemExit(f"Section {n}: first <h2> has no id; add an explicit id")
-        page_ids[page_name(n)] = m.group(1)
-    missing = [i for i in page_ids.values() if f'id="{i}"' not in whole]
-    if missing:
-        raise SystemExit(f"Heading ids missing in all.html: {missing}")
+        m = re.search(r'<h2[^>]*\bid="([^"]+)"', frag)
+        if m:
+            page_ids[page_name(n)] = m.group(1)
+            if m.group(1) == f"sec-{n}":
+                whole = re.sub(
+                    rf'<h2(?=[ >])(?![^>]*\bid=")([^>]*>)({n}\. )',
+                    rf'<h2 id="sec-{n}"\1\2', whole, count=1,
+                )
     body = f"""{THEME}
 <p class="crumbs noprint"><a href="./">← На главную</a></p>
 <div class="noprint all-search"><div id="search"></div></div>
 {whole}
-{all_js(page_ids)}"""
+{full_text_search(ASSET_V, LANGUAGE, page_ids)}"""
     (OUT / "all.html").write_text(
         document(f"{SITE_TITLE} (одной страницей)", body, "all-page"), encoding="utf-8")
     (OUT / ".asset-v").write_text(ASSET_V)
