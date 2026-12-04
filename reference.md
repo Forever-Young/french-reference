@@ -1155,6 +1155,31 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Je m'en vais. Il s'en fiche. Je n'en peux plus. Ça y est! On y va. Tu y arrives? Je m'y connais.* Подробнее — раздел 26.
 
+### Глаголы-«перевёртыши»: plaire, manquer, falloir, rester
+
+В русском «мне нравится», «мне не хватает», «мне осталось» человек стоит в дательном падеже. Во французском так строятся несколько глаголов с предлогом *à*: то, что нравится или чего не хватает, — подлежащее, человек — косвенное дополнение (*me, te, lui, nous, vous, leur*).
+
+| Глагол | Строй | Пример и перевод |
+|---|---|---|
+| **plaire à** | что-то нравится кому-то | *Ce film me plaît.* — Мне нравится этот фильм. *Ces chaussures lui plaisent.* — Ему нравятся эти туфли. |
+| **manquer à** | кто-то не хватает кому-то = скучать | *Tu me manques.* — Я по тебе скучаю (буквально «ты мне не хватаешь»). *Ses enfants lui manquent.* — Он скучает по детям. |
+| **il manque** | безличное «не хватает» | *Il me manque deux euros.* — Мне не хватает двух евро. |
+| **rester** | осталось | *Il me reste dix minutes.* — У меня осталось десять минут. *Il ne nous reste plus de pain.* — У нас кончился хлеб. |
+| **falloir** | нужно (безлично) | *Il me faut un stylo.* — Мне нужна ручка. (раздел 9) |
+| **convenir à** | подходит, устраивает | *Mardi me convient.* — Мне подходит вторник. |
+| **arriver à** | случаться с кем-то | *Qu'est-ce qui t'arrive?* — Что с тобой случилось? |
+| **aller à** | идти, подходить (об одежде) | *Cette robe te va bien.* — Это платье тебе идёт. |
+
+**Главная ловушка — manquer.** Порядок обратный русскому: тот, по кому скучают, — подлежащее.
+
+- *Tu me manques.* — Я скучаю по тебе. (не ~~*Je te manque*~~ — это «ты скучаешь по мне»)
+- *Paris me manque.* — Я скучаю по Парижу.
+- *Je manque de temps.* — Мне не хватает времени. С *de* подлежащее — сам человек: «я испытываю нехватку».
+
+**Plaire или aimer?** В разговоре чаще *aimer*: *J'aime ce film* — Мне нравится этот фильм. *Plaire* звучит нейтральнее и подчёркивает впечатление: *Ça te plaît?* — Тебе нравится? (о подарке, городе). Формула вежливости — *s'il vous plaît*, буквально «если вам угодно».
+
+**Согласование.** Глагол согласуется с подлежащим, а не с человеком: *Les vacances me manquent* (мн. число) — Я скучаю по отпуску. *Ça me plaît / Elles me plaisent.*
+
 ### Сравнение с другими языками
 
 Испанское *hay* и итальянское *c'è / ci sono* соответствуют *il y a*; английское *there is / are* — тоже. Испанское *tener hambre / frío / razón* и итальянское *avere fame / freddo / ragione* совпадают с французским *avoir*.
@@ -2454,6 +2479,24 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *Qu'est-ce qu'il y a?* | что случилось? |
 | *Qu'est-ce que ça veut dire?* | что это значит? |
 
+### Восклицания: quel, que, comme, ce que
+
+| Конструкция | Пример и перевод | Регистр |
+|---|---|---|
+| **Quel / quelle / quels / quelles + сущ.** | *Quelle belle journée!* — Какой прекрасный день! *Quel dommage!* — Как жаль! *Quelle chance!* — Вот повезло! | нейтральный |
+| **Que + предложение** | *Qu'il fait chaud!* — Как жарко! *Que c'est beau!* — Как красиво! | нейтральный, чуть литературный |
+| **Comme + предложение** | *Comme tu as grandi!* — Как ты вырос! *Comme c'est gentil!* — Как мило! | нейтральный |
+| **Ce que + предложение** | *Ce que tu es bête!* [разг.] — Какой же ты глупый! | разговорный |
+| **Qu'est-ce que + предложение** | *Qu'est-ce qu'il fait froid!* [разг.] — Ну и холодина! | разговорный |
+| **Que de + сущ.** | *Que de monde!* — Сколько народу! | нейтральный |
+| **C'est fou ce que / comme…** | *C'est fou ce qu'il parle!* [разг.] — Он болтает без умолку! | разговорный |
+
+**Quel согласуется** с существительным: *quel homme, quelle femme, quels enfants, quelles idées*. Произносится одинаково — [kɛl].
+
+**Порядок слов прямой:** *Comme il est grand!* — Какой он высокий! (не ~~*Comme est-il grand!*~~). Восклицание отличается от вопроса интонацией: голос падает к концу.
+
+**Короткие восклицания:** *Ah bon!* — Да ну! *Tiens!* — Надо же! *Oh là là!* — Ой-ой-ой! (выражает беду или удивление, а не восхищение женщиной, как думают иностранцы). *Bravo!* — Молодец! *Super!* — Супер!
+
 ### Квебек
 
 В разговорной речи Квебека к глаголу добавляют частицу **-tu**: *Tu viens-tu?* — Ты идёшь? *C'est-tu bon?* — Это вкусно? *Il est-tu là?* — Он здесь? Это норма устной речи, но не письма.
@@ -3517,7 +3560,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *skeud* | *disque* | диск, пластинка |
 | *reuf / reum / reup* | *frère / mère / père* | брат / мать / отец |
 
-Verlan — это молодёжный сленг, часть слов вошла в общий язык (*meuf, ouf, zarbi*). Подробнее — раздел 56.
+Verlan — это молодёжный сленг, часть слов вошла в общий язык (*meuf, ouf, zarbi*). Подробнее — раздел 57.
 
 ### Квебек
 
@@ -4934,7 +4977,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Нейтральный** | *voiture, manger, argent, travail, très, beaucoup* | машина, есть, деньги, работа |
 | **Familier** (разг.) | *bagnole, bouffer, fric, boulot, super, vachement* | |
 | **Populaire / argot** | *caisse, becqueter, thune, taf, ouf, relou* | |
-| **Vulgaire** | *putain, merde, con, chier* | см. раздел 57 |
+| **Vulgaire** | *putain, merde, con, chier* | см. раздел 58 |
 | **Soutenu / formel** | *automobile, se restaurer, argent, emploi, extrêmement* | |
 | **Littéraire** | *naguère, destrier* | давно, боевой конь |
 
@@ -5131,6 +5174,25 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | SMS | *Je t'envoie un SMS. Je t'écris.* |
 | Написать позже | *On s'écrit plus tard.* |
 | До связи | *À plus! On se tient au courant.* |
+
+### Учреждения и документы
+
+| Ситуация | Фраза и перевод |
+|---|---|
+| Записаться на приём | *Je voudrais prendre rendez-vous.* — Я хотел бы записаться на приём. |
+| Какие нужны документы? | *Quels documents faut-il apporter?* — Какие документы нужно принести? |
+| Заполнить бланк | *Remplissez ce formulaire, s'il vous plaît.* — Заполните этот бланк, пожалуйста. |
+| Подпись | *Signez ici, s'il vous plaît.* — Распишитесь здесь. |
+| Копия | *Il me faut une photocopie de votre pièce d'identité.* — Мне нужна копия вашего удостоверения личности. |
+| Подтверждение адреса | *un justificatif de domicile* — документ, подтверждающий адрес (счёт за электричество, квитанция за жильё) |
+| Очередь | *Prenez un ticket et attendez votre tour.* — Возьмите талон и ждите своей очереди. |
+| Срок | *Ça prend combien de temps?* — Сколько времени это займёт? |
+| Не хватает бумаги | *Il manque une pièce à votre dossier.* — В вашем деле не хватает одного документа. |
+| Продлить | *Je dois renouveler mon titre de séjour.* — Мне нужно продлить вид на жительство. |
+
+**Слова:** *la mairie* — мэрия; *la préfecture* — префектура (там оформляют документы иностранцам); *le dossier* — пакет документов; *la carte Vitale* — карта медицинского страхования (Франция); *le guichet* — окошко; *périmé* — просроченный. В Квебеке: *la carte d'assurance maladie* — медицинская карта, *la SAAQ* — служба водительских прав.
+
+**Ловушка:** французская бюрократия любит бумагу: *Il faut un justificatif* — Нужен подтверждающий документ — звучит часто. Ответ *Revenez demain* — Приходите завтра — не повод спорить.
 
 ### Помощь и срочные ситуации
 
@@ -5343,7 +5405,119 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 56. Сленг и сокращения {#сленг}
+## 56. Город, улица и транспорт {#город-и-транспорт}
+
+Слова и фразы для улицы, дороги и транспорта. Базовые фразы для билетов и такси — в разделе 53, формулы места и расстояния — в разделе 55. Названия заметно меняются от страны к стране, поэтому региональные варианты помечены: Франция, Québec, Belgique, Suisse.
+
+### Как объяснить дорогу
+
+**Спросить:**
+
+- *Excusez-moi, pour aller à la gare, s'il vous plaît?* — Простите, как пройти к вокзалу?
+- *Je cherche la rue Victor-Hugo.* — Я ищу улицу Виктора Гюго.
+- *C'est loin à pied?* — Это далеко пешком?
+- *Je suis bien sur la route de Lyon?* — Я правильно еду в сторону Лиона?
+
+**Объяснить.** Незнакомому человеку отвечают на *vous* (*continuez, tournez*), знакомому — на *tu* (*continue, tourne*). Часто используют настоящее время вместо императива: *Vous prenez la deuxième à droite.* — Вам вторая направо.
+
+| Что сказать | По-французски | Комментарий |
+|---|---|---|
+| Идите прямо | *Allez tout droit.* | Не путайте *tout droit* «прямо» и *à droite* «направо». |
+| Поверните направо / налево | *Tournez à droite / à gauche.* | *Prenez la première à gauche.* — Первый поворот налево. |
+| Перейдите улицу | *Traversez la rue.* | *Traversez la place.* — Пройдите через площадь. |
+| До светофора | *jusqu'au feu* | *Continuez jusqu'au feu rouge.* [разг.] — Идите до светофора. |
+| На перекрёстке | *au carrefour* | *au rond-point* — на круговом движении. |
+| В конце улицы | *au bout de la rue* | *C'est au bout de la rue, sur votre gauche.* — Это в конце улицы, по левую руку. |
+| Слева / справа от вас | *sur votre gauche / droite* | *Vous verrez la pharmacie sur votre droite.* — Аптека будет справа. |
+| На углу | *au coin de la rue* | *au coin de la rue Saint-Denis et de la rue Ontario* (Québec) — на углу улиц Сен-Дени и Онтарио. |
+| Вы не ошибётесь | *Vous ne pouvez pas le rater.* | Вы его точно увидите. |
+
+**Квартал.** Во Франции расстояние считают улицами (*la deuxième rue*), в Квебеке — кварталами, как в Северной Америке: *C'est à deux coins de rue.* (Québec) — Это в двух кварталах.
+
+### Светофор, переход, перекрёсток
+
+| Что сказать | По-французски | Комментарий |
+|---|---|---|
+| Светофор | *le feu* / *les feux (tricolores)* | *Au prochain feu, tournez à gauche.* — На следующем светофоре налево. Говорят и *le feu rouge* о светофоре вообще: *Arrêtez-vous au feu rouge.* — Остановитесь у светофора. |
+| Горит красный / зелёный | *Le feu est rouge / vert.* | *Le feu passe au vert.* — Загорается зелёный. |
+| Жёлтый | *le feu orange* | Во Франции жёлтый называют **оранжевым**: *Il est passé à l'orange.* — Он проехал на жёлтый. В Квебеке — *le feu jaune*. |
+| Проехать на красный | *griller / brûler un feu rouge* [разг.] | *Il a grillé un feu.* — Он проехал на красный. |
+| Пешеходный переход | *le passage piéton* (Франция) / *le passage pour piétons* | Также *le passage clouté* (устар.); в Швейцарии и Бельгии — *le passage pour piétons*. |
+| Пешеходный светофор | *le bonhomme vert / rouge* | *Attends le petit bonhomme vert.* — Подожди зелёного человечка. |
+| Уступи дорогу | *Cédez le passage.* | надпись на знаке. В Квебеке на знаке «стоп» — *ARRÊT*. |
+| Приоритет справа | *la priorité à droite* | Во Франции на многих перекрёстках без знаков преимущество у того, кто справа. |
+
+**Тротуар:** *le trottoir*. **Обочина:** *le bas-côté*. **Проезжая часть:** *la chaussée*.
+
+### Общественный транспорт
+
+| Слово | Значение | Пример и перевод |
+|---|---|---|
+| *l'arrêt (de bus)* | остановка | *Il descend au prochain arrêt.* — Он выходит на следующей остановке. |
+| *la station (de métro)* | станция | *Descendez à la station Bastille.* — Выйдите на станции «Бастилия». |
+| *le quai* | платформа | *Le train part du quai 3.* — Поезд отходит с третьей платформы. |
+| *la ligne* | линия | *Prenez la ligne 4 direction Porte de Clignancourt.* — Езжайте по четвёртой линии в сторону «Порт-де-Клиньянкур». В метро направление называют по конечной станции. |
+| *la correspondance* | пересадка | *Changez à Châtelet.* — Пересадка на «Шатле». |
+| *le ticket / le titre de transport* | билет | *un carnet* — пачка из десяти билетов (Париж, исчезает с переходом на карты). |
+| *le passe Navigo* (Париж) / *la carte OPUS* (Монреаль) | проездная карта | *Je recharge mon passe.* — Я пополняю карту. |
+| *composter / valider* | прокомпостировать / приложить карту | *N'oubliez pas de valider.* — Не забудьте приложить карту. |
+| *le RER* (Париж) | пригородные скоростные поезда | |
+| *les heures de pointe* | час пик | *Évite le métro aux heures de pointe.* — Не езди на метро в час пик. |
+
+**Автобус:** *le bus* — городской автобус; *le car / l'autocar* — междугородний. В Квебеке *l'autobus*, в Бельгии и Швейцарии часто *le tram*, *le trolley*.
+
+### Такси и приложения
+
+- *Pouvez-vous m'appeler un taxi?* — Можете вызвать мне такси?
+- *Je vais commander un Uber.* — Я закажу «Убер».
+- *Vous allez où?* — Куда едем?
+- *Vous pouvez me déposer ici.* — Высадите меня здесь.
+- *Gardez la monnaie.* — Сдачи не надо.
+
+**Слова:** *la station de taxis* — стоянка такси; *le VTC* (Франция) — машина с водителем по приложению; *le pourboire* — чаевые (во Франции таксисту обычно округляют сумму).
+
+### За рулём
+
+| Слово | Франция | Québec | Перевод |
+|---|---|---|---|
+| машина | *la voiture* | *le char* [разг.], *l'auto* | *J'ai laissé mon char au garage.* (Québec) — Я оставил машину в гараже. |
+| бензин | *l'essence* | *le gaz* [разг.] | *faire le plein* — заправиться полностью. |
+| заправка | *la station-service* | *le garage, la station-service* | |
+| парковка | *le parking* | *le stationnement* | *Interdit de stationner.* — Стоянка запрещена. |
+| права | *le permis (de conduire)* | *le permis* | *passer le permis* — сдавать на права. |
+| пробка | *un bouchon, un embouteillage* | *un bouchon, du trafic* | *On est coincés dans les bouchons.* — Мы застряли в пробках. |
+| штраф | *une amende, une contravention, un PV* [разг.] | *une contravention, un ticket* | *J'ai pris un PV.* — Мне выписали штраф. |
+| автомагистраль | *l'autoroute* | *l'autoroute* | Во Франции многие трассы платные: *le péage* — пункт оплаты. |
+
+**Полезные фразы:**
+
+- *Je peux me garer ici?* — Здесь можно припарковаться? (*se garer* — Франция; *stationner* — Québec)
+- *J'ai crevé.* [разг.] — У меня пробило колесо.
+- *Ma voiture est tombée en panne.* — Моя машина сломалась.
+- *Je me suis fait arrêter par la police.* — Меня остановила полиция.
+
+### Пешком, на велосипеде и самокате
+
+- *C'est à cinq minutes à pied.* — Это в пяти минутах пешком.
+- *On y va à pied?* — Пойдём пешком?
+- *le vélo* — велосипед; *faire du vélo* — кататься на велосипеде; *aller au travail à vélo* — ездить на работу на велосипеде.
+- *la piste cyclable* — велодорожка; *le Vélib'* (Париж), *BIXI* (Монреаль) — городской прокат велосипедов.
+- *la trottinette (électrique)* — (электро)самокат.
+
+### Ситуации
+
+- *Ce bus va bien au centre-ville?* — Этот автобус идёт в центр?
+- *C'est combien d'arrêts?* — Сколько остановок?
+- *Cette place est libre?* — Это место свободно?
+- *Vous pouvez me prévenir quand on arrive?* — Скажете, когда приедем?
+- *Le train est supprimé.* — Поезд отменён. *Il y a une grève.* — Забастовка (частая причина во Франции).
+- *J'ai raté mon arrêt.* — Я проехал свою остановку.
+
+:::
+
+::: {.colloquial-section}
+
+## 57. Сленг и сокращения {#сленг}
 
 ### Регистры
 
@@ -5353,7 +5527,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Разговорный** | *le français familier* | *bouffer, bagnole, fric* |
 | **Простонародный** | *le français populaire* | *becqueter, caisse, thune* |
 | **Сленг, жаргон** | *l'argot* | *taf, meuf, keuf, ouf* |
-| **Вульгарный** | | см. раздел 57 |
+| **Вульгарный** | | см. раздел 58 |
 
 ### Основной разговорный словарь
 
@@ -5477,7 +5651,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 57. Ругательства и их смягчённые варианты {#ругательства}
+## 58. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 
