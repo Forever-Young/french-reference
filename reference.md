@@ -1673,6 +1673,38 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 22. Похожие глаголы (2): речь, знание, восприятие, предметы {#похожие-глаголы-2}
 
+### Движение, учёба, бытовые действия и ощущения
+
+**Движение.** *déplacer la table* — передвинуть стол. *se pousser* — подвинуться. *déménager dans une autre ville* — переехать в другой город.
+
+**Учёба.** *apprendre des mots* — учить слова. *étudier l’histoire* — изучать историю. *enseigner l’histoire* — преподавать историю.
+
+**Включить.** *allumer la lumière* — включить свет. *mettre de la musique* — поставить музыку. *activer les notifications* — включить уведомления. *brancher l’appareil* — вставить вилку в розетку.
+
+**Убрать.** *ranger les livres* — убрать книги на место. *sortir la clé* — вынуть ключ. *enlever son manteau* — снять пальто.
+
+**Ощущение.** *ressentir une douleur* — чувствовать боль. *se sentir mieux* — чувствовать себя лучше.
+
+**Впечатление.** *sembler fatigué* — казаться усталым. *ressembler à son père* — быть похожим на отца.
+
+### Попытка, ожидание и результат
+
+В *essayer de faire* (пытаться сделать) результат неизвестен. *Réussir à faire* (суметь сделать) уже указывает на успех. Обратите внимание на смену предлога.
+
+**Попытка.** *essayer de s’endormir* — пытаться уснуть. *goûter la soupe* — попробовать суп. *s’efforcer de parler clairement* — стараться говорить ясно.
+
+**Результат.** *a réussi à ouvrir la porte* — удалось открыть дверь. *obtenir une autorisation* — получить разрешение.
+
+**Ожидание.** *attendre le bus* — ждать автобус. *espérer une réponse* — надеяться на ответ. *s’attendre à un retard* — ожидать задержку.
+
+**Деньги.** *gagner un match* — выиграть матч. *gagner cent euros* — заработать сто евро. *toucher son salaire* — получить зарплату.
+
+**Потеря.** *perdre une clé* — потерять ключ. *rater le train* — опоздать на поезд. *avoir le mal du pays* — скучать по дому.
+
+**Сохранить.** *économiser l’eau* — экономить воду. *sauver une vie* — спасти жизнь. *enregistrer un fichier* — сохранить файл.
+
+**Нехватка и избыток.** *Il manque une chaise.* — не хватает одного стула. *Il y a une chaise de trop.* — один стул лишний.
+
 ### Говорить
 
 | Русский | Французский | Пример |
@@ -1794,6 +1826,12 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 23. Род и число существительных и прилагательных {#род-и-число}
+
+### Названия жителей, языков и прилагательные национальности
+
+*la France* — Франция. *une Française* — француженка. *le français* — французский язык. *des films français* — французские фильмы.
+
+Название жительницы пишется с прописной буквы, язык и прилагательное — со строчной. Сравните род с русским: *un problème* — проблема, *une banque* — банк.
 
 ### Два рода: как их определить
 
@@ -2398,6 +2436,12 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 29. Вопросы: qui, que, quoi, quel, lequel, est-ce que {#вопросительные-слова}
+
+### Открытый вопрос и выбор из двух
+
+Сначала решите, известны ли варианты собеседнику. Во второй реплике выбор ограничен двумя книгами.
+
+*Qu’est-ce que tu lis ?* — Что ты читаешь? *Lequel des deux livres lis-tu ?* — Какую из двух книг ты читаешь?
 
 ### Три способа задать вопрос
 
@@ -3575,6 +3619,34 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ::: {.grammar-extension}
 
 ## 40. Ложные друзья переводчика {#ложные-друзья}
+
+### Одно русское слово, несколько переводов
+
+Уточните, где происходит действие. *Une place* — место в зале, *un lieu* — место события, *un poste* — должность. В обоих значениях русского «язык» употребляется *langue*.
+
+**Кусок.** *une tranche de pain* — ломтик хлеба. *une darne de saumon* — кусок лосося поперёк тушки.
+
+**Комната.** *une chambre d’hôtel* — номер в гостинице. *un salon* — гостиная.
+
+**Счёт и чек.** *l’addition* — счёт в ресторане. *une facture* — счёт за услуги. *un ticket de caisse* — кассовый чек.
+
+**Билет.** *un billet de train* — билет на поезд. *un billet d’entrée* — входной билет.
+
+**Время и раз.** *du temps libre* — свободное время. *pour la première fois* — в первый раз.
+
+**Место.** *un lieu de rendez-vous* — место встречи. *une place côté fenêtre* — место у окна. *un poste vacant* — вакантное место.
+
+**Работа.** *chercher un emploi* — искать работу. *finir une tâche* — закончить задание. *une œuvre d’art* — произведение искусства.
+
+**Дорога.** *le chemin du retour* — дорога домой. *la route principale* — главная дорога.
+
+**Язык.** *langue maternelle* — родной язык. *bout de la langue* — кончик языка.
+
+**Люди.** *trois personnes* — три человека. *un seul peuple* — один народ.
+
+**Встреча.** *un rendez-vous chez le médecin* — запись к врачу. *une réunion de travail* — рабочее совещание. *une rencontre fortuite* — случайная встреча.
+
+**Деньги.** *des espèces* — наличные. *de la petite monnaie* — мелочь. *ma monnaie* — моя сдача.
 
 ### Что это
 
@@ -5194,6 +5266,18 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Ловушка:** французская бюрократия любит бумагу: *Il faut un justificatif* — Нужен подтверждающий документ — звучит часто. Ответ *Revenez demain* — Приходите завтра — не повод спорить.
 
+#### От бланка до подтверждения
+
+Бланк заполняют, заявление подают. Подтверждение получения говорит о том, что документы дошли. Для подтверждения оплаты нужен отдельный документ.
+
+**Бланк.** *Où puis-je obtenir un formulaire ?* — Где взять бланк?
+
+**Заявление.** *J’ai déjà déposé ma demande.* — Я уже отправил заявление.
+
+**Подтверждение подачи.** *Puis-je avoir un accusé de réception ?* — Можете подтвердить, что получили заявление?
+
+**Подтверждение факта.** *Est-ce que cela suffit comme justificatif de paiement ?* — Подойдёт ли это как подтверждение оплаты?
+
 ### Помощь и срочные ситуации
 
 *Au secours! À l'aide! Au feu! Police! Appelez la police! J'ai perdu mon passeport. On m'a volé mon sac. Je suis blessé(e). Il y a eu un accident. Appelez un médecin! Où est l'hôpital?*
@@ -5215,6 +5299,12 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ::: {.colloquial-section}
 
 ## 54. Реакции, согласие и мнение {#реакции-и-мнение}
+
+### Как привлечь внимание и выразить эмоцию
+
+Первой репликой начинают разговор. В двух следующих по интонации и продолжению фразы слышно, радуется говорящий или досадует.
+
+*Écoute, j’ai une idée.* — Слушай, у меня идея. *Oh là là, c’est génial !* — Ух ты, как здорово! *Oh là là, encore de la pluie !* — Ну вот, опять дождь!
 
 ### Частицы и междометия
 
@@ -5495,6 +5585,28 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *J'ai crevé.* [разг.] — У меня пробило колесо.
 - *Ma voiture est tombée en panne.* — Моя машина сломалась.
 - *Je me suis fait arrêter par la police.* — Меня остановила полиция.
+
+#### Прокат и устройство машины
+
+Во Франции *une voiture de location* — машина напрокат. В Квебеке можно услышать *louer un char* [разг.] — взять машину напрокат.
+
+**Прокат.** *Avez-vous une voiture automatique à louer ?* — Можно взять напрокат машину с автоматом?
+
+**Коробка передач.** *J’ai l’habitude de conduire une voiture à boîte manuelle.* — Я привык к механической коробке.
+
+**Детали.** *l’embrayage* — сцепление. *le frein* — тормоз. *le rétroviseur* — зеркало заднего вида.
+
+#### Дорога, документы и сервис
+
+**На перекрёстке.** *Qui a la priorité ici ?* — У кого здесь преимущество?
+
+**На дороге.** *dépassement interdit* — обгон запрещён. *céder le passage* — уступить дорогу.
+
+**Документы.** *contrat de location* — договор аренды. *attestation d’assurance* — подтверждение страховки.
+
+**Автошкола.** *leçon de conduite* — урок вождения. *examen pratique du permis* — экзамен по вождению.
+
+**В сервисе.** *J’ai un pneu à plat. Vous pouvez le réparer ?* — У меня спустило колесо. Вы можете его починить?
 
 ### Пешком, на велосипеде и самокате
 
