@@ -10,6 +10,10 @@
 
 ## 1. Изъявительное наклонение (Indicatif) {#индикатив}
 
+::: {.drill}
+**Потренироваться:** формы présent, passé composé и imparfait — [drills.f-y.name/fr/indicatif](https://drills.f-y.name/fr/indicatif).
+:::
+
 ### Названия времён: что чему соответствует
 
 У одного времени бывает несколько названий: школьное, формальное и бытовое. Ниже — название, которое используется в этом справочнике, и другие названия, которые вы встретите в учебниках и грамматиках. Для сравнения даны ближайшие формы в английском, испанском и итальянском.
@@ -112,6 +116,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 ## 2. Futur и conditionnel {#футур-и-кондиционал}
 
+::: {.drill}
+**Потренироваться:** формы futur simple и conditionnel, неправильные основы — [drills.f-y.name/fr/futur](https://drills.f-y.name/fr/futur).
+:::
+
 ### Futur simple
 
 Образование: инфинитив + окончания *-ai, -as, -a, -ons, -ez, -ont* (это формы *avoir*). Глаголы на *-re* теряют *-e*: *prendre → je prendrai*. *-er* глаголы с изменениями: *acheter → j'achèterai; appeler → j'appellerai; payer → je paierai / je payerai*.
@@ -186,6 +194,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 ## 3. Сослагательное наклонение (Subjonctif) {#сабжонктив}
 
+::: {.drill}
+**Потренироваться:** формы subjonctif présent и passé — [drills.f-y.name/fr/subjonctif](https://drills.f-y.name/fr/subjonctif).
+:::
+
 ### Что такое subjonctif
 
 *Subjonctif* — не «время», а наклонение: оно показывает, что говорящий не утверждает событие как факт, а выражает желание, необходимость, оценку, сомнение, чувство. Почти всегда оно стоит в придаточном после *que*: *Il faut que tu viennes. Je veux qu'il parte.* Главное правило: **запоминайте не перевод, а триггер** — слова, после которых нужен subjonctif (список — раздел 10).
@@ -251,6 +263,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 ## 4. Повелительное наклонение и неличные формы {#императив-и-неличные}
 
+::: {.drill}
+**Потренироваться:** impératif с местоимениями и gérondif — [drills.f-y.name/fr/imperatif](https://drills.f-y.name/fr/imperatif).
+:::
+
 ### Impératif
 
 Формы **tu, nous, vous**; совпадают с présent, но без подлежащего. У глаголов на *-er* (и *ouvrir, offrir, cueillir, aller*) в форме *tu* отпадает *-s*: *parle! — ouvre! — va!* Перед *y* и *en* *-s* возвращается: *Parles-en! Vas-y! Manges-en!*
@@ -309,6 +325,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 ::: {.grammar-extension}
 
 ## 5. Неправильные глаголы и формы, которые легко перепутать {#неправильные-глаголы}
+
+::: {.drill}
+**Потренироваться:** неправильные глаголы третьей группы и их причастия — [drills.f-y.name/fr/indicatif](https://drills.f-y.name/fr/indicatif).
+:::
 
 ### Третья группа по семействам
 
@@ -373,6 +393,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 ::: {.grammar-extension}
 
 ## 6. Как выбирать времена прошедшего {#выбор-времён}
+
+::: {.drill}
+**Потренироваться:** passé composé или imparfait — [drills.f-y.name/fr/passe](https://drills.f-y.name/fr/passe).
+:::
 
 ### Один критерий: «фон» или «событие»
 
@@ -447,6 +471,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 ## 7. Avoir или être: выбор вспомогательного глагола {#avoir-être}
 
+::: {.drill}
+**Потренироваться:** avoir или être — [drills.f-y.name/fr/avoir-etre](https://drills.f-y.name/fr/avoir-etre).
+:::
+
 ### Правило по умолчанию
 
 В составных временах (*passé composé, plus-que-parfait, futur antérieur, conditionnel passé, subjonctif passé*) вспомогательным может быть *avoir* или *être*. **По умолчанию — avoir.** *Être* нужен только в трёх группах.
@@ -515,6 +543,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 ::: {.grammar-extension}
 
 ## 8. Согласование причастия (Accord du participe passé) {#согласование-причастия}
+
+::: {.drill}
+**Потренироваться:** согласование participe passé — [drills.f-y.name/fr/accord](https://drills.f-y.name/fr/accord).
+:::
 
 ### Три алгоритма
 
@@ -602,6 +634,10 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 ::: {.grammar-extension}
 
 ## 9. Модальные глаголы: pouvoir, vouloir, devoir, savoir, falloir {#модальные}
+
+::: {.drill}
+**Потренироваться:** pouvoir, vouloir, devoir, savoir и falloir — [drills.f-y.name/fr/modaux](https://drills.f-y.name/fr/modaux).
+:::
 
 ### Что это за глаголы
 
@@ -695,6 +731,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 10. Indicatif, subjonctif или infinitif: выбор {#выбор-наклонения}
+
+::: {.drill}
+**Потренироваться:** indicatif, subjonctif или infinitif — [drills.f-y.name/fr/modes](https://drills.f-y.name/fr/modes).
+:::
 
 ### Что выбираем
 
@@ -849,6 +889,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 12. Условные предложения (Phrases conditionnelles) {#условные-предложения}
+
+::: {.drill}
+**Потренироваться:** условные предложения с si — [drills.f-y.name/fr/si](https://drills.f-y.name/fr/si).
+:::
 
 ### Три основных типа
 
@@ -1387,6 +1431,24 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Ça se mange. Ça ne se dit pas. Ça se voit. Cela se comprend. Comment ça s'écrit?* — Как это пишется? Это очень частая конструкция в разговоре и вместо пассива.
 
+
+### Три способа рассказать об одном событии
+
+Пассив (*Le verre a été cassé*) в разговоре звучит тяжеловато. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
+
+| Что сообщаем | Конструкция | Пример |
+|---|---|---|
+| **Кто сделал** | подлежащее + глагол | *Lucas a cassé le verre.* — Лукас разбил стакан. *C'est moi qui l'ai cassé.* — Это я его разбил. |
+| **Кто-то сделал, неважно кто** | *on* + глагол | *On a cassé la vitre.* — Стекло разбили. *On a fermé la boulangerie.* — Булочную закрыли. |
+| **Само случилось** | *se* + глагол, согласованный с предметом | *Le verre s'est cassé.* — Стакан разбился. *Les verres se sont cassés.* — Стаканы разбились. |
+
+**С кем это случилось.** Испанской или итальянской формы вроде «у меня само разбилось» во французском нет. Человека называют по-другому:
+
+- *On m'a volé mon vélo.* — У меня украли велосипед. Косвенное местоимение при *on*: *on m'a, on lui a*.
+- *Je me suis fait voler mon portefeuille.* — У меня украли кошелёк. *Se faire* + инфинитив: со мной это сделали.
+- *J'ai fait tomber mon téléphone.* — Я уронил телефон (нечаянно). *Le verre m'a échappé des mains.* — Стакан выскользнул у меня из рук.
+- *Ma voiture est tombée en panne.* — У меня сломалась машина.
+
 ### Сравнение с другими языками
 
 Испанский *se* делает то же (возвратное, взаимное, пассивное, безличное), но шире. Итальянский *si* также. Русские «-ся» совпадают с французским *se* лишь частично: *мыться* = *se laver*, но *учиться* = *étudier / apprendre* (без *se*), а *se lever* — это «вставать» (без «-ся»).
@@ -1829,6 +1891,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 23. Род и число существительных и прилагательных {#род-и-число}
 
+::: {.drill}
+**Потренироваться:** род и число, согласование прилагательных — [drills.f-y.name/fr/genre](https://drills.f-y.name/fr/genre).
+:::
+
 ### Названия жителей, языков и прилагательные национальности
 
 *la France* — Франция. *une Française* — француженка. *le français* — французский язык. *des films français* — французские фильмы.
@@ -1939,6 +2005,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.articles-section}
 
 ## 24. Артикли: le / un / du или без артикля? {#артикли}
+
+::: {.drill}
+**Потренироваться:** артикли le, un, du и выбор без артикля — [drills.f-y.name/fr/articles](https://drills.f-y.name/fr/articles).
+:::
 
 ### Три артикля
 
@@ -2068,6 +2138,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 25. Местоимения: личные, прямые, косвенные, ударные {#местоимения}
 
+::: {.drill}
+**Потренироваться:** местоимения le, lui, leur и их порядок — [drills.f-y.name/fr/pronoms](https://drills.f-y.name/fr/pronoms).
+:::
+
 ### Таблица форм
 
 | Лицо | Подлежащее | Прямое дополнение (кого / что?) | Косвенное (кому / чему?) | Ударное | Возвратное |
@@ -2163,6 +2237,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 26. Y и en: слова без прямого русского аналога {#y-и-en}
+
+::: {.drill}
+**Потренироваться:** y и en — [drills.f-y.name/fr/y-en](https://drills.f-y.name/fr/y-en).
+:::
 
 ### Что это
 
@@ -2334,6 +2412,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 28. Относительные конструкции: qui, que, dont, où, lequel, quoi {#относительные-конструкции}
+
+::: {.drill}
+**Потренироваться:** qui, que, dont, où и lequel — [drills.f-y.name/fr/relatifs](https://drills.f-y.name/fr/relatifs).
+:::
 
 ### Два типа придаточных
 
@@ -2556,6 +2638,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 30. Сравнения, превосходная степень и прилагательные {#сравнения-и-прилагательные}
+
+::: {.drill}
+**Потренироваться:** сравнения, meilleur и mieux — [drills.f-y.name/fr/comparatifs](https://drills.f-y.name/fr/comparatifs).
+:::
 
 ### Сравнительная степень
 
@@ -2858,6 +2944,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 33. Предлоги: à, de, en, dans, chez, par, pour, sur, sous, avec, sans {#предлоги}
 
+::: {.drill}
+**Потренироваться:** предлоги à, de, en, dans и chez — [drills.f-y.name/fr/prepositions](https://drills.f-y.name/fr/prepositions).
+:::
+
 ### À и de: две основные «дороги»
 
 | | À | De |
@@ -2953,6 +3043,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 ::: {.grammar-extension}
 
 ## 34. Глагол и предлог: учите сочетание целиком {#глагольные-предлоги}
+
+::: {.drill}
+**Потренироваться:** глаголы с предлогами à и de — [drills.f-y.name/fr/prepositions](https://drills.f-y.name/fr/prepositions).
+:::
 
 ### Главный принцип
 
@@ -3622,6 +3716,10 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 40. Ложные друзья переводчика {#ложные-друзья}
 
+::: {.drill}
+**Потренироваться:** ложные друзья — [drills.f-y.name/fr/faux-amis](https://drills.f-y.name/fr/faux-amis).
+:::
+
 ### Одно русское слово, несколько переводов
 
 Уточните, где происходит действие. *Une place* — место в зале, *un lieu* — место события, *un poste* — должность. В обоих значениях русского «язык» употребляется *langue*.
@@ -3851,6 +3949,34 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Французская орфография **этимологическая**: на письме много букв, которых в речи не слышно. Зато правила чтения (буква → звук) довольно регулярны, а **исключения** связаны с заимствованиями и именами. Ниже — базовая карта. Транскрипция упрощённая, приблизительная для русскоговорящих.
 
+
+### Как продиктовать слово по буквам {#по-буквам}
+
+Фамилию, адрес или e-mail часто просят продиктовать: *Vous pouvez épeler, s'il vous plaît?* — Продиктуете по буквам? *Ça s'écrit comment?* — Как это пишется? Названия букв мужского рода: *un a, un h*.
+
+| Буква | Название | Буква | Название | Буква | Название |
+|---|---|---|---|---|---|
+| a | *a* | j | *ji* | s | *esse* |
+| b | *bé* | k | *ka* | t | *té* |
+| c | *cé* | l | *elle* | u | *u* |
+| d | *dé* | m | *emme* | v | *vé* |
+| e | *e* | n | *enne* | w | *double vé* |
+| f | *effe* | o | *o* | x | *iks* |
+| g | *gé* | p | *pé* | y | *i grec* |
+| h | *ache* | q | *ku* | z | *zède* |
+| i | *i* | r | *erre* | | |
+
+Русскоязычные чаще всего путают *e* и *i*, *g* и *j*: *e* звучит как слабое «э», *i* — как «и»; *g* — «жэ», *j* — «жи». Чтобы не перепутать, к букве добавляют имя: *A comme Anatole* — «А, как в Анатоль». Обычный набор: *Anatole, Berthe, Célestin, Désiré, Eugène, François, Gaston, Henri, Irma, Joseph, Kléber, Louis, Marcel, Nicolas, Oscar, Pierre, Quintal, Raoul, Suzanne, Thérèse, Ursule, Victor, William, Xavier, Yvonne, Zoé*.
+
+Полезные уточнения при диктовке:
+
+- *deux l* — две *l*; *e accent aigu / grave / circonflexe* — *é, è, ê*; *c cédille* — *ç*.
+- *en majuscule / en minuscule* — заглавная / строчная.
+- *en un seul mot / en deux mots / avec un trait d'union* — слитно / раздельно / через дефис.
+- *arobase* — @; *point* — точка; *tiret bas* — нижнее подчёркивание.
+
+Примеры: *Lefèvre: L, E, F, E accent grave, V, R, E.* — Лефевр: *l*, *e*, *f*, *è*, *v*, *r*, *e*. *Belova: B comme Berthe, E, L, O, V comme Victor, A.* — Белова. Адрес *marie_dupont@poste.fr* диктуют так: *marie, tiret bas, dupont, arobase, poste, point, fr*.
+
 ### Гласные
 
 | Буквы | Звук | Пример |
@@ -3967,6 +4093,10 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ::: {.grammar-extension}
 
 ## 43. Правила написания {#правила-написания}
+
+::: {.drill}
+**Потренироваться:** акценты и написание — [drills.f-y.name/fr/orthographe](https://drills.f-y.name/fr/orthographe).
+:::
 
 ### Акценты и диакритики
 
@@ -4095,6 +4225,10 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 44. Омофоны и пары-ловушки на письме {#омофоны}
 
+::: {.drill}
+**Потренироваться:** омофоны où / ou, a / à, ces / ses — [drills.f-y.name/fr/orthographe](https://drills.f-y.name/fr/orthographe).
+:::
+
 ### Что такое омофоны
 
 **Омофоны** — слова, которые звучат одинаково, но пишутся по-разному и значат разное. Во французском их очень много; выбор слова на письме — одна из главных трудностей.
@@ -4186,6 +4320,10 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ::: {.grammar-extension}
 
 ## 45. Числа и количества: как сказать и согласовать {#числа-и-количества}
+
+::: {.drill}
+**Потренироваться:** числа, их написание и даты — [drills.f-y.name/fr/nombres](https://drills.f-y.name/fr/nombres).
+:::
 
 ### Основные числительные
 
@@ -4286,6 +4424,10 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ::: {.grammar-extension}
 
 ## 46. Порядковые числительные {#порядковые-числительные}
+
+::: {.drill}
+**Потренироваться:** порядковые числительные и даты — [drills.f-y.name/fr/nombres](https://drills.f-y.name/fr/nombres).
+:::
 
 ### Образование
 
@@ -5145,6 +5287,19 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Распродажа | *Il y a des soldes? Ça fait combien après la réduction?* |
 | До свидания | *Merci, au revoir, bonne journée.* |
 
+
+### Одежда: размер, примерка, возврат
+
+Размер одежды — *la taille*, размер обуви — *la pointure*. Французские размеры не совпадают ни с российскими, ни с немецкими, поэтому надёжнее смотреть таблицу размеров (*le guide des tailles*).
+
+- *Vous faites quelle taille?* — Какой у вас размер? *Vous chaussez du combien?* — Какой у вас размер обуви? *Je fais du 40.* — У меня сороковой.
+- *Ça me va bien / Ça ne me va pas.* — Мне идёт / не идёт. *C'est trop grand / trop petit / trop serré.* — Велико / мало / тесно. *Ces chaussures me serrent.* — Эти туфли жмут.
+- *C'est pour offrir?* — Это в подарок? Так спрашивает продавец; если да, он предложит упаковку: *Je vous fais un paquet cadeau?* — Упаковать в подарок?
+- *Gardez bien le ticket de caisse.* — Сохраните чек.
+- *On a combien de temps pour échanger?* — Сколько дней можно обменять?
+- *On ne rembourse pas, mais on peut vous faire un avoir.* — Деньги не возвращаем, но можем выдать ваучер. *Un avoir* — купон на эту сумму в том же магазине. Возвращать деньги за вещь без брака магазин по закону не обязан.
+- *Les soldes* — распродажа: зимняя с января, летняя с конца июня; даты одни для всей страны.
+
 ### В кафе и ресторане
 
 | Ситуация | Фраза и перевод |
@@ -5165,6 +5320,36 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Вегетарианское | *Je suis végétarien(ne). Il y a un plat sans viande?* |
 | Аллергия | *Je suis allergique aux noix / au gluten.* |
 | Не слишком острое | *Pas trop épicé, s'il vous plaît.* |
+
+
+### Еда по часам, formule и счёт
+
+Во Франции едят по часам строже, чем в России: кухня ресторана обычно работает с 12 до 14 и с 19 до 22, а в промежутке горячего может не быть. Часы примерные.
+
+| Еда | Когда (Франция) | Что это |
+|---|---|---|
+| *le petit-déjeuner* | 7–9 | лёгкий сладкий завтрак: кофе, *tartine* (хлеб с маслом и вареньем), круассан |
+| *le déjeuner* | 12–14 | обед; в будни часто в кафе рядом с работой |
+| *le goûter* | 16–17 | полдник, особенно у детей |
+| *l'apéro* | 18–20 | напиток и закуски перед ужином, дома или в кафе |
+| *le dîner* | 19:30–21 | ужин, дома — главная еда дня |
+
+В Квебеке, Бельгии и Швейцарии слова сдвинуты: *le déjeuner* — завтрак, *le dîner* — обед, *le souper* — ужин.
+
+**Меню по порядку.** *L'entrée* — закуска (а не «главное блюдо», как *entrée* в США), *le plat* — основное блюдо, потом *le fromage* и *le dessert*, в конце *le café*.
+
+**Комплексный обед.** *La formule* — два блюда по фиксированной цене: *entrée + plat* или *plat + dessert*. *Le menu* — обычно три блюда по фиксированной цене, а не список блюд (список — *la carte*).
+
+- *Qu'est-ce qu'il y a dans la formule?* — Что входит в комплексный обед?
+- *Je vais prendre la formule plat-dessert.* — Я возьму основное блюдо и десерт.
+- *Le café est compris?* — Кофе входит в стоимость?
+
+**Кафе.** У стойки (*au comptoir*) кофе дешевле, чем за столиком в зале (*en salle*) или на террасе (*en terrasse*).
+
+**Счёт.** Обслуживание по закону уже входит в цену (*service compris*), поэтому чаевые не обязательны: оставляют мелочь или округляют сумму.
+
+- *On partage l'addition?* — Разделим счёт? *Chacun paie sa part.* — Каждый платит за себя.
+- *C'est moi qui invite. / Je t'invite.* — Я угощаю. *C'est ma tournée.* — Этот круг напитков за мной.
 
 ### Транспорт
 
@@ -5245,6 +5430,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Неважно слышно | *Je vous entends mal. La ligne est mauvaise.* |
 | Оставить сообщение | *Je peux laisser un message?* |
 | Занято | *Ça sonne occupé.* |
+| По буквам | *Vous pouvez épeler, s'il vous plaît?* Названия букв и формулы вроде *A comme Anatole* — в [разделе 42](#по-буквам). |
 | SMS | *Je t'envoie un SMS. Je t'écris.* |
 | Написать позже | *On s'écrit plus tard.* |
 | До связи | *À plus! On se tient au courant.* |
