@@ -3,6 +3,8 @@
 ::: {.ai-note}
 Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Об ошибках можно сообщить на сайте справочника [french.f-y.name](https://french.f-y.name/) или [письмом](mailto:support+french@f-y.name).
 
+Метка у подраздела — примерный уровень, с которого он пригодится: A1 и A2 — начальный, B1 и B2 — средний, C1 — высокий. Это ориентир, а не граница.
+
 Упражнения к справочнику с проверкой ответа: [drills.f-y.name/fr](https://drills.f-y.name/fr/).
 :::
 
@@ -33,7 +35,7 @@
 
 **Не путайте:** *passé composé* — это и «прошедшее законченное», и результат к настоящему моменту: во французском нет разницы, которую английский делает между *I ate* и *I have eaten*. Разговорный французский почти не пользуется *passé simple* (*je chantai*), он только в книгах, газетных очерках и официальной речи; его надо уметь **читать**, но не обязательно использовать.
 
-### Три группы глаголов
+### Три группы глаголов {level=A1}
 
 | Группа | Признак | Пример |
 |---|---|---|
@@ -43,7 +45,7 @@
 
 Новые глаголы в современном французском появляются только в 1-й группе (*googler, liker, scanner*). Если слышите слово незнакомого типа — спрягайте как *parler*.
 
-### Présent: образование
+### Présent: образование {level=A1}
 
 | Лицо | -er (parler) | -ir (finir) | -re (vendre) |
 |---|---|---|---|
@@ -67,7 +69,7 @@
 
 Употребление *présent*: сейчас и вообще (*Je travaille. Il pleut.*); **ближайшее будущее** (*Je pars demain.* — Я уезжаю завтра); **действие, начавшееся в прошлом и продолжающееся** (*J'habite ici depuis dix ans.* — Я живу здесь десять лет; по-английски здесь стоял бы *have lived*); **историческое настоящее** в рассказе. Процесс сейчас — *être en train de* (раздел 13), но обычно достаточно *présent*: *Qu'est-ce que tu fais? — Je mange.*
 
-### Passé composé: образование
+### Passé composé: образование {level=A2}
 
 *avoir* или *être* в présent + participe passé. Participe passé: *-er → -é* (*parlé*), *-ir → -i* (*fini*), *-re → -u* (*vendu*), много неправильных (*fait, pris, vu, eu, été, dit, écrit, mis, ouvert, venu, né, mort*). Какой вспомогательный выбрать — раздел 7, согласование причастия — раздел 8.
 
@@ -77,7 +79,7 @@
 
 **Что передаёт passé composé:** (1) законченное действие в прошлом (*Hier, j'ai travaillé jusqu'à huit heures.*); (2) результат к настоящему (*J'ai fini — tu peux venir.* — Я закончил, можешь приходить); (3) последовательность событий в рассказе (*Je me suis levé, j'ai pris un café, je suis parti.*). Для описания фона, привычки, процесса нужен *imparfait* (раздел 6).
 
-### Imparfait
+### Imparfait {level=A2}
 
 Основа — форма *nous* présent без *-ons* + окончания *-ais, -ais, -ait, -ions, -iez, -aient*. *nous parlons → je parlais; nous finissons → je finissais; nous prenons → je prenais; nous faisons → je faisais.* Исключение — *être*: *j'étais*. Сам по себе imparfait сообщает: действие шло, повторялось, было фоном или состоянием, без указания конца.
 
@@ -85,17 +87,17 @@
 
 Imparfait также вежливо смягчает: *Je voulais vous demander quelque chose.* — Я хотел вас кое о чём спросить (сейчас). Imparfait стоит и после *si* в нереальном условии: *Si tu venais, ce serait super.* — Если бы ты пришёл, было бы здорово (раздел 12).
 
-### Plus-que-parfait
+### Plus-que-parfait {level=B1}
 
 *avoir / être в imparfait + participe passé*: *j'avais mangé, elle était partie.* Действие, предшествующее другому прошедшему: *Quand je suis arrivé, il était déjà parti.* — Когда я пришёл, он уже ушёл. Часто в косвенной речи вместо passé composé (*Il a dit qu'il avait fini.*, раздел 11).
 
-### Passé simple и passé antérieur (книжные)
+### Passé simple и passé antérieur (книжные) {level=B2}
 
 Образование: *-er → je parlai, tu parlas, il parla, nous parlâmes, vous parlâtes, ils parlèrent*; *-ir / -re → je finis, il finit, ils finirent*; неправильные — *il fut, il eut, il fit, il vint, il vit, il dit, il prit, il put, il voulut*. На письме вы встретите чаще всего **третье лицо** (*il / elle / ils / elles*). *Passé antérieur*: *il eut parlé*, *il fut parti*; после *quand, dès que, aussitôt que*. Нужно уметь узнавать: *Il ouvrit la porte, entra et sortit.* — Он открыл дверь, вошёл и вышел.
 
 *Квебек, Бельгия, Швейцария:* в разговорной речи так же *passé composé*; *passé simple* остаётся в книгах и школьных текстах.
 
-### Futur proche и passé récent
+### Futur proche и passé récent {level=A2}
 
 *aller* (présent) + инфинитив: *Je vais manger.* — Я сейчас поем. *venir de* + инфинитив: *Il vient de partir.* — Он только что ушёл. Это не «временные формы» в школьном смысле, но в живой речи они **вытесняют** *futur simple* и *passé composé*. Подробнее — раздел 13.
 
@@ -120,7 +122,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** формы futur simple и conditionnel, неправильные основы — [drills.f-y.name/fr/futur](https://drills.f-y.name/fr/futur).
 :::
 
-### Futur simple
+### Futur simple {level=A2}
 
 Образование: инфинитив + окончания *-ai, -as, -a, -ons, -ez, -ont* (это формы *avoir*). Глаголы на *-re* теряют *-e*: *prendre → je prendrai*. *-er* глаголы с изменениями: *acheter → j'achèterai; appeler → j'appellerai; payer → je paierai / je payerai*.
 
@@ -143,11 +145,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Futur после *quand / dès que / aussitôt que / lorsque*.** По-русски: «Когда я приду, я позвоню». По-французски futur **нужен в обеих частях**: *Quand j'arriverai, je t'appellerai.* По-английски же *when I arrive, I will call*. Но после *si* (условие) futur **не ставят**: *Si tu viens, je serai content.* (раздел 12).
 
-### Futur antérieur
+### Futur antérieur {level=B2}
 
 *avoir / être в futur simple + participe passé*. Действие, которое завершится до другого будущего или до момента: *Quand tu arriveras, j'aurai fini.* — Когда ты придёшь, я уже закончу. *Il aura déjà mangé.* — Он, наверное, уже поел (предположение).
 
-### Futur proche или futur simple?
+### Futur proche или futur simple? {level=B1}
 
 | Ситуация | Что обычно |
 |---|---|
@@ -159,7 +161,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 *Ça va pleuvoir* — вот-вот будет дождь; *Il pleuvra demain* — завтра пойдёт дождь (прогноз).
 
-### Conditionnel présent
+### Conditionnel présent {level=B1}
 
 Основа futur + окончания imparfait: *je parlerais, tu parlerais, il parlerait, nous parlerions, vous parleriez, ils parleraient*. Неправильные основы те же, что у futur (*serais, aurais, irais, ferais, pourrais, voudrais*). Различие *-ai* (futur) и *-ais* (conditionnel) на слух: закрытое [e] и открытое [ɛ]; на письме обязательно.
 
@@ -170,11 +172,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 4. Предположение, сомнение, ирония: *Ce serait lui, le coupable.* — Это, мол, он виновник.
 5. «Будущее в прошедшем» (раздел 11): *Il a dit qu'il viendrait.* — Он сказал, что придёт.
 
-### Conditionnel passé
+### Conditionnel passé {level=B2}
 
 *avoir / être в conditionnel présent + participe passé*: *j'aurais mangé, elle serait venue.* Нереальное в прошлом: *Si tu m'avais prévenu, je serais venu.* — Если бы ты меня предупредил, я бы пришёл. Упрёк и сожаление: *Tu aurais dû me le dire.* — Тебе следовало мне сказать. Слух о прошлом: *Il y aurait eu trois blessés.* — Говорят, было три раненых.
 
-### Conditionnel и «хотел бы»
+### Conditionnel и «хотел бы» {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -198,13 +200,13 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** формы subjonctif présent и passé — [drills.f-y.name/fr/subjonctif](https://drills.f-y.name/fr/subjonctif).
 :::
 
-### Что такое subjonctif
+### Что такое subjonctif {level=B1}
 
 *Subjonctif* — не «время», а наклонение: оно показывает, что говорящий не утверждает событие как факт, а выражает желание, необходимость, оценку, сомнение, чувство. Почти всегда оно стоит в придаточном после *que*: *Il faut que tu viennes. Je veux qu'il parte.* Главное правило: **запоминайте не перевод, а триггер** — слова, после которых нужен subjonctif (список — раздел 10).
 
 Русский «чтобы» + глагол в прошедшем и английский *that he come* соответствуют, но во французском subjonctif намного **частотнее**: он не опционален.
 
-### Présent du subjonctif: образование
+### Présent du subjonctif: образование {level=B1}
 
 **Основа — форма *ils* présent без *-ent* + окончания *-e, -es, -e, -ions, -iez, -ent*:** *ils parlent → que je parle; ils finissent → que je finisse; ils prennent → que je prenne* (но *nous prenions*: *que nous prenions, que vous preniez*; у глаголов с чередованием основы формы *nous / vous* берутся от *imparfait*: *que nous buvions*).
 
@@ -223,22 +225,22 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 У регулярных глаголов 1-й группы subjonctif **совпадает с présent** в формах *je, tu, il, ils* (*que je parle = je parle*): отличить можно только по союзу *que*.
 
-### Subjonctif passé
+### Subjonctif passé {level=B2}
 
 *avoir / être в subjonctif présent + participe passé*: *que j'aie fini, qu'elle soit partie.* Действие до момента речи или до другого действия: *Je suis content qu'il ait réussi.* — Рад, что у него получилось. *J'attends qu'il ait fini.* — Жду, пока он закончит. (Закончит раньше, чем я пойду.)
 
-### Imparfait и plus-que-parfait du subjonctif
+### Imparfait и plus-que-parfait du subjonctif {level=C1}
 
 *Que je parlasse, que nous finissions; qu'il eût chanté.* Эти формы остаются только в литературе, юридическом, церемониальном языке. В нормальной речи — **présent / passé du subjonctif**. Формы *-ât / -ît* в третьем лице можно узнать в книге: *Il fallait qu'il vînt.* — Требовалось, чтобы он пришёл (в современной речи: *qu'il vienne*). Для чтения хватит знать, что это «subjonctif в рассказе о прошлом».
 
-### Выбор présent или passé
+### Выбор présent или passé {level=B2}
 
 | Что произошло относительно главного глагола | Форма |
 |---|---|
 | Одновременно или позже | présent: *Je voulais qu'il vienne.* — Я хотел, чтобы он пришёл. |
 | Раньше | passé: *Je regrette qu'il soit parti.* — Жалею, что он ушёл. |
 
-### Subjonctif в независимой фразе
+### Subjonctif в независимой фразе {level=B2}
 
 *Vive la France! Qu'il entre! Que ce soit clair!* — Да здравствует Франция! Пусть войдёт! Пусть будет ясно! Желание, приказание в 3-м лице, формулы: *Que Dieu vous bénisse. Dieu te garde. Ainsi soit-il.* Устойчивые обороты: *advienne que pourra, soit… soit…, coûte que coûte, sauve qui peut.*
 
@@ -267,7 +269,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** impératif с местоимениями и gérondif — [drills.f-y.name/fr/imperatif](https://drills.f-y.name/fr/imperatif).
 :::
 
-### Impératif
+### Impératif {level=A2}
 
 Формы **tu, nous, vous**; совпадают с présent, но без подлежащего. У глаголов на *-er* (и *ouvrir, offrir, cueillir, aller*) в форме *tu* отпадает *-s*: *parle! — ouvre! — va!* Перед *y* и *en* *-s* возвращается: *Parles-en! Vas-y! Manges-en!*
 
@@ -287,11 +289,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Просьбы и смягчение:** *Tu peux… ? Vous pourriez… ? Ça vous dérange de… ? Je vous en prie. S'il vous plaît / s'il te plaît (SVP / STP).*
 
-### Infinitif
+### Infinitif {level=A2}
 
 Инфинитив используется после глаголов, предлогов (*à, de, pour, sans, avant de, après*) и сам по себе: *Je veux partir. Il commence à pleuvoir. Il a fini de manger. Pour réussir, il faut travailler. Après avoir mangé, il est parti.* **Прошедший инфинитив** (*avoir / être + participe passé*): *après avoir fini / après être arrivé* — действие раньше главного. **Инфинитив как существительное:** *Voir, c'est croire.* — Видеть значит верить. Инфинитив как приказ — см. выше. Инфинитив в вопросе: *Que faire? Où aller?* — Что делать? Куда идти?
 
-### Participe présent, gérondif и adjectif verbal
+### Participe présent, gérondif и adjectif verbal {level=B2}
 
 Три формы, которые различают на письме:
 
@@ -305,11 +307,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Сравнение с русским:** gérondif — это русское деепричастие («идя», «читая»), participe présent — причастие на «-щий» (но реже: чаще *qui* + глагол). **Сравнение с английским:** *-ing* соответствует и gérondif, и инфинитиву (*I like swimming* — *j'aime nager*). **Нельзя** переводить английское *-ing* автоматически на французское *-ant*.
 
-### Participe passé
+### Participe passé {level=A2}
 
 Образование — раздел 1; согласование — раздел 8. Используется как adjectif (*une porte fermée*), в составных временах и в пассиве. Абсолютные обороты: *Ceci dit, … Le travail terminé, il est parti.* — После работы он ушёл. *Cela fait, nous sommes partis.* Они выражают время, причину, условие: *Une fois la porte fermée, …*
 
-### Частые «неличные» конструкции
+### Частые «неличные» конструкции {level=B1}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -330,7 +332,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** неправильные глаголы третьей группы и их причастия — [drills.f-y.name/fr/indicatif](https://drills.f-y.name/fr/indicatif).
 :::
 
-### Третья группа по семействам
+### Третья группа по семействам {level=A2}
 
 Не нужно учить сотни форм подряд: большинство неправильных глаголов группируются.
 
@@ -353,7 +355,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Особые формы *vous*.** Только три глагола в форме *vous* оканчиваются не на *-ez*: *vous êtes, vous faites, vous dites* (у производных: *vous refaites, vous redites*, но *vous contredisez, vous prédisez*). Полностью нерегулярные: *être, avoir, aller, faire*.
 
-### Чередования у глаголов на -er
+### Чередования у глаголов на -er {level=B1}
 
 | Тип | Правило | Примеры |
 |---|---|---|
@@ -366,7 +368,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 *Je pèse, nous pesons. Il jette, nous jetons. J'appelle, nous appelons. Il paie / paye.*
 
-### Формы-двойники (омофоны)
+### Формы-двойники (омофоны) {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -380,7 +382,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Совет:** у глаголов 3-й группы формы *je / tu* часто оканчиваются на *-s* или *-x* (*je prends, tu veux, je peux*), а форма *il* — на *-t* или *-d* (*il prend, il veut, il peut, il vend*). У глаголов 1-й группы форма *il* оканчивается на *-e*.
 
-### Разговорные формы
+### Разговорные формы {level=B1}
 
 *Chais pas = je ne sais pas. J'sais pas. J'peux pas. Y a pas.* Эти формы звучат как норма и в письменных сообщениях, но в тексте для экзамена и деловой переписки их не пишут.
 
@@ -398,7 +400,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** passé composé или imparfait — [drills.f-y.name/fr/passe](https://drills.f-y.name/fr/passe).
 :::
 
-### Один критерий: «фон» или «событие»
+### Один критерий: «фон» или «событие» {level=A2}
 
 | Вопрос | Время |
 |---|---|
@@ -408,7 +410,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 *Hier, il pleuvait (фон), j'ai pris mon parapluie (событие) et je suis sorti (событие).* — Вчера шёл дождь, я взял зонт и вышел. Три глагола, три смысла: картина, событие, событие.
 
-### Passé composé или imparfait
+### Passé composé или imparfait {level=A2}
+
+::: {.drill}
+**Потренироваться:** *était* или *a été*, *je savais* или *j'ai su* — что меняется в смысле — [drills.f-y.name/fr/etait-ou-a-ete](https://drills.f-y.name/fr/etait-ou-a-ete).
+:::
 
 | Ситуация | Passé composé | Imparfait |
 |---|---|---|
@@ -432,15 +438,15 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 Правило: **imparfait** — состояние само по себе; **passé composé** — «событие» (начало, итог, смена).
 
-### Imparfait или plus-que-parfait
+### Imparfait или plus-que-parfait {level=B1}
 
 *Il a dit qu'il avait faim* (проголодался до этого / в тот момент). *Quand je suis arrivé, il dormait (imparfait: в тот момент) / il avait dormi (до этого).* *Plus-que-parfait* нужен только для того, что **раньше другого прошедшего**.
 
-### Passé simple и passé composé
+### Passé simple и passé composé {level=B2}
 
 На письме (романы, очерки): *Il se leva, s'habilla et sortit.* В устной речи и в письмах — *Il s'est levé, il s'est habillé et il est sorti.* Passé simple + imparfait = рассказ в книге, passé composé + imparfait = рассказ в разговоре. Нельзя смешивать passé simple с *hier, ce matin, cette année* в нормальной разговорной речи (*Hier, il vint* — только в стилизации).
 
-### Présent вместо прошедшего: depuis, il y a, ça fait
+### Présent вместо прошедшего: depuis, il y a, ça fait {level=B1}
 
 | Что хотим сказать | Французский | Русский |
 |---|---|---|
@@ -452,11 +458,15 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Ловушка:** *J'ai habité ici depuis deux ans* — **ошибка**. После *depuis* для продолжающегося действия ставят **présent** (или imparfait в прошлом). *Il y a* без *que* — «назад», с *que* — «уже столько».
 
-### Passé récent и futur proche как замена
+### Passé récent и futur proche как замена {level=B1}
 
 *Il vient de partir. Il va partir.* Эти формы используются вместо passé composé и futur simple, чтобы подчеркнуть близость во времени (раздел 13).
 
 ### Сравнение с другими языками
+
+::: {.drill}
+**Потренироваться:** переделать фразу — другое время, местоимения, отрицание, вежливая просьба — [drills.f-y.name/fr/transformer](https://drills.f-y.name/fr/transformer).
+:::
 
 | Язык | Что отличается |
 |---|---|
@@ -475,15 +485,15 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Потренироваться:** avoir или être — [drills.f-y.name/fr/avoir-etre](https://drills.f-y.name/fr/avoir-etre).
 :::
 
-### Правило по умолчанию
+### Правило по умолчанию {level=A2}
 
 В составных временах (*passé composé, plus-que-parfait, futur antérieur, conditionnel passé, subjonctif passé*) вспомогательным может быть *avoir* или *être*. **По умолчанию — avoir.** *Être* нужен только в трёх группах.
 
-### Группа 1: возвратные глаголы — всегда être
+### Группа 1: возвратные глаголы — всегда être {level=A2}
 
 *Je me suis levé. Elle s'est lavée. Ils se sont parlé. Nous nous sommes vus.* Подробнее о согласовании — раздел 8.
 
-### Группа 2: «глаголы-перемещения и изменения состояния» — être
+### Группа 2: «глаголы-перемещения и изменения состояния» — être {level=A2}
 
 Около 17 глаголов (в школах их запоминают по мнемонике «Dr & Mrs Vandertramp»): *devenir, revenir, monter, rester, sortir, venir, aller, naître, descendre, entrer, retourner, tomber, rentrer, arriver, mourir, partir, passer.*
 
@@ -505,7 +515,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 Все — глаголы движения, перемены места или состояния; при них нет прямого дополнения.
 
-### Группа 3: глаголы с двумя вспомогательными
+### Группа 3: глаголы с двумя вспомогательными {level=B1}
 
 Несколько глаголов (*monter, descendre, sortir, rentrer, retourner, passer*) берут **avoir**, если есть **прямое дополнение**, и **être**, если нет:
 
@@ -520,11 +530,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 *Aller / venir / arriver / partir* — только *être*.
 
-### Глаголы движения, которые берут avoir
+### Глаголы движения, которые берут avoir {level=B1}
 
 Не каждый «глагол движения» берёт *être*: *courir, marcher, nager, voyager, danser, rouler, skier* и т. д. — это действие, а не перемена места, и они берут *avoir*: *J'ai couru. Il a marché deux heures. Nous avons voyagé en train.* Сравните: *Il est allé à la gare* (перемена места) и *Il a marché jusqu'à la gare* (ходьба как действие).
 
-### Региональные особенности
+### Региональные особенности {level=B2}
 
 Норма — как выше. В разговорной речи Квебека, Бельгии и Швейцарии встречается *avoir* там, где литературная норма требует *être* (*j'ai resté*, *j'ai tombé*); во Франции это просторечие. Для письма и экзаменов — норма.
 
@@ -558,11 +568,11 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 | **avoir** | если прямое дополнение **стоит перед глаголом** | с этим дополнением |
 | **возвратные** | почти всегда как *avoir*: если прямое дополнение (*se*) стоит перед глаголом | с *se*, если *se* = прямое дополнение |
 
-### 1. С être: согласование с подлежащим
+### 1. С être: согласование с подлежащим {level=A2}
 
 *Elle est partie. Ils sont arrivés. Elles sont allées. Nous sommes venus (m) / venues (f).* *Elle est née en 1990.* Если подлежащее *on* — по смыслу: *On est allés au cinéma* (мы, группа).
 
-### 2. С avoir: согласование с прямым дополнением, **если оно перед глаголом**
+### 2. С avoir: согласование с прямым дополнением, **если оно перед глаголом** {level=B1}
 
 *J'ai écrit **une lettre**.* — дополнение после глагола: **нет** согласования.
 *La lettre que j'ai écrite.* — *que* заменяет *la lettre* и стоит перед глаголом: **согласуем** (ж. р., ед. ч. → *-e*).
@@ -576,7 +586,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Как проверить.** Задайте вопрос «что?» к глаголу и найдите слово. Если оно стоит **до** глагола — согласуйте. Если **после** — нет.
 
-### 3. Возвратные глаголы
+### 3. Возвратные глаголы {level=B2}
 
 *Elle s'est lavée.* — *se* = прямое дополнение («она вымыла себя») → согласуем.
 *Elle s'est lavé les mains.* — «вымыла себе руки»: прямое дополнение — *les mains* (после глагола), *se* — косвенное («себе») → **не** согласуем.
@@ -586,7 +596,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **Всегда согласуем:** глаголы, которые бывают только в возвратной форме: *s'évanouir, se souvenir, s'enfuir, se moquer, se repentir*: *Elle s'est évanouie. Ils se sont moqués de lui.* *Se douter* и *se plaindre* — тоже.
 
-### 4. Неизменяемые причастия
+### 4. Неизменяемые причастия {level=B1}
 
 **С глаголами, где «дополнение» на самом деле обстоятельство:** *coûter, valoir, peser, mesurer, courir, vivre, durer, régner*:
 *Les 20 euros que ce livre m'a coûté.* — стоимость. Но: *les efforts que ce travail m'a coûtés.* — переносное значение (согласуем).
@@ -597,7 +607,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **С *en*:** *J'en ai mangé. Des pommes? J'en ai acheté.* — не согласуем.
 *Combien de fois en avez-vous eu?* — не согласуем.
 
-### 5. Причастие + инфинитив
+### 5. Причастие + инфинитив {level=B2}
 
 *Les fruits que j'ai vu cueillir.* (я видел, как **их** собирали: *les fruits* — объект действия *cueillir*) → **не** согласуем.
 *La chanson que j'ai entendu chanter.* — слышал, как её пели (она — объект *chanter*): не согласуем.
@@ -607,7 +617,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 **Fait + инфинитив** (каузатив): *Elle s'est fait couper les cheveux. Les enfants que j'ai fait jouer.* — всегда не согласуем.
 **Laissé:** с 1990 реформа допускает *laissé* без согласования, но традиционно *Elle s'est laissée tomber* (согласуем).
 
-### 6. Причастия *dû, pu, voulu*
+### 6. Причастия *dû, pu, voulu* {level=B2}
 
 *Les efforts que j'ai dû fournir.* — *dû* перед инфинитивом **не** согласуется. *Il a fait tous les efforts qu'il a pu.* — *pu, voulu, dû* без согласования, потому что дополнение — подразумеваемый инфинитив.
 
@@ -643,7 +653,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 Модальные глаголы (*pouvoir, vouloir, devoir, savoir*) и безличный *falloir* ведут за собой инфинитив без предлога: *Je peux venir. Il veut partir. Tu dois manger.*
 
-### Pouvoir
+### Pouvoir {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -654,7 +664,7 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 Passé composé *j'ai pu* = смог (получилось); imparfait *je pouvais* = мог (в принципе). *Je n'ai pas pu venir* — не смог (не получилось). *Je ne pouvais pas venir* — не мог (в то время было невозможно). Conditionnel *je pourrais* — «мог бы» (вежливо, упрёк): *Tu pourrais m'aider!* — Мог бы и помочь!
 
-### Vouloir
+### Vouloir {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -668,7 +678,7 @@ Passé composé *j'ai pu* = смог (получилось); imparfait *je pouva
 
 *Veuillez* — вежливая формула: *Veuillez agréer…* (в конце письма), *Veuillez patienter.*
 
-### Devoir
+### Devoir {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -680,7 +690,7 @@ Passé composé *j'ai pu* = смог (получилось); imparfait *je pouva
 
 *J'ai dû partir* — пришлось уйти (факт). *Je devais partir* — должен был (собирался) уйти. *Je dois être fatigué* — похоже, я устал.
 
-### Savoir и pouvoir: «уметь» и «мочь»
+### Savoir и pouvoir: «уметь» и «мочь» {level=A2}
 
 | Русский | Французский |
 |---|---|
@@ -690,7 +700,7 @@ Passé composé *j'ai pu* = смог (получилось); imparfait *je pouva
 | Я знаю, что… | *Je sais que…* |
 | Я знаю его | *Je le connais.* (*connaître*, не *savoir*) |
 
-### Savoir и connaître
+### Savoir и connaître {level=A2}
 
 | Что знаем | Глагол |
 |---|---|
@@ -701,7 +711,7 @@ Passé composé *j'ai pu* = смог (получилось); imparfait *je pouva
 
 Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 2010* — познакомился. (Раздел 6.)
 
-### Falloir и devoir: «надо» по-французски
+### Falloir и devoir: «надо» по-французски {level=B1}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -736,11 +746,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** indicatif, subjonctif или infinitif — [drills.f-y.name/fr/modes](https://drills.f-y.name/fr/modes).
 :::
 
-### Что выбираем
+### Что выбираем {level=B1}
 
 После глагола или оборота, за которым идёт *que*, нужно решить: **indicatif** (факт), **subjonctif** (желание, оценка, сомнение, необходимость) или **infinitif** (если подлежащее то же самое).
 
-### Шаг 1: подлежащее одно или разное?
+### Шаг 1: подлежащее одно или разное? {level=B1}
 
 | Подлежащие | Что ставим | Пример |
 |---|---|---|
@@ -749,7 +759,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Avant de / pour / sans / afin de / à condition de / à moins de* + инфинитив, если подлежащее одно. Если разное — *avant que / pour que / sans que / afin que / à condition que / à moins que* + subjonctif.
 
-### Шаг 2: что именно вы говорите
+### Шаг 2: что именно вы говорите {level=B1}
 
 | Смысл | Что ставим | Примеры |
 |---|---|---|
@@ -763,7 +773,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Уступка** | subjonctif | *bien que, quoique, quoi que, même si* (но *même si* + indicatif!) |
 | **Время** | subjonctif / indicatif | *avant que, jusqu'à ce que, en attendant que* + subj. *Après que* + indic. *Pendant que, dès que, quand* + indic. |
 
-### Таблица самых частых союзов
+### Таблица самых частых союзов {level=B1}
 
 | Союз | Наклонение | Пример |
 |---|---|---|
@@ -783,7 +793,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Замечание о *après que*:** по норме *après que* + индикатив (*Après qu'il a mangé*); в речи часто звучит subjonctif (*après qu'il ait mangé*), считается ошибкой, но встречается даже у образованных людей.
 
-### Вопросы и отрицания
+### Вопросы и отрицания {level=B2}
 
 | Утверждение | Отрицание / вопрос |
 |---|---|
@@ -795,7 +805,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Правило:** после *penser / croire / trouver / espérer* в утверждении — **indicatif**. В отрицании и вопросе — **subjonctif**, если вы действительно сомневаетесь. *Espérer* — **всегда indicatif**: *J'espère qu'il viendra* (но *je ne pense pas qu'il vienne*).
 
-### Что трудно
+### Что трудно {level=B2}
 
 1. **Одни слова, разное наклонение.** *Il semble que* + subj. («кажется, что»): *Il semble qu'il soit fatigué.* *Il me semble que* + indic.: *Il me semble qu'il est fatigué.*
 2. **Относительное придаточное.** После superlatif и *le seul / le premier / le dernier / l'unique*: *C'est le meilleur film que j'aie vu.* Если ищем что-то, чего может не быть: *Je cherche quelqu'un qui sache le chinois.* (subj.); если знаем, что оно есть: *Je connais quelqu'un qui sait le chinois.* (indic.).
@@ -816,7 +826,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 11. Согласование времён и косвенная речь {#согласование-времён}
 
-### Прямая и косвенная речь
+::: {.drill}
+**Потренироваться:** передать чужие слова, вопрос и просьбу — [drills.f-y.name/fr/discours-indirect](https://drills.f-y.name/fr/discours-indirect).
+:::
+
+### Прямая и косвенная речь {level=B1}
 
 *Il dit: « Je viens demain. »* → *Il dit qu'il vient demain.* Если глагол речи в **présent**, времена не меняются. Если он в **passé**, времена «сдвигаются назад»:
 
@@ -834,7 +848,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Сравнение с русским.** По-русски времена в косвенной речи **не сдвигаются**: «Он сказал, что **придёт**» (а не «пришёл бы»). По-французски нужен conditionnel: *Il a dit qu'il **viendrait**.* Это самая частая ошибка русскоговорящих.
 
-### Указатели времени и места
+### Указатели времени и места {level=B2}
 
 | Прямая речь | Косвенная после прошедшего |
 |---|---|
@@ -850,11 +864,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *« Je pars demain. » → Il a dit qu'il partait le lendemain.* В разговорной речи часто оставляют *demain*, если «завтра» ещё не наступило.
 
-### Лица и местоимения
+### Лица и местоимения {level=B1}
 
 *Elle dit: « J'aime mon travail. » → Elle dit qu'elle aime son travail.* Лица меняются по смыслу, как по-русски.
 
-### Косвенные вопросы
+### Косвенные вопросы {level=B1}
 
 | Прямой вопрос | Косвенный |
 |---|---|
@@ -868,15 +882,15 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Порядок слов — прямой** (без инверсии): *Il demande où elle va*, а не *où va-t-elle*. *Que* → *ce que*; *qu'est-ce qui* → *ce qui*; *qu'est-ce que* → *ce que*; *qui est-ce que* → *qui*. Союз для да / нет — *si*: *Il m'a demandé si j'avais faim.* *Si* не «если»: *Si tu viens* (условие) ≠ *Je demande si tu viens* (вопрос).
 
-### Приказы и просьбы
+### Приказы и просьбы {level=B1}
 
 *« Viens ici! » → Il m'a dit de venir.* *« Ne partez pas! » → Il nous a demandé de ne pas partir.* *Il m'a ordonné / conseillé / interdit / supplié de…* Либо *que* + subjonctif: *Il m'a demandé que je vienne* (книжно).
 
-### Согласование времён с subjonctif
+### Согласование времён с subjonctif {level=B2}
 
 Современный стандарт: после главного глагола в прошедшем subjonctif всё равно **présent** или **passé**: *Je voulais qu'il vienne.* (не *qu'il vînt*). Литературная норма: *imparfait du subjonctif* (*qu'il vînt, qu'il fît*) — только в книгах.
 
-### Futur dans le passé (conditionnel)
+### Futur dans le passé (conditionnel) {level=B2}
 
 *Il a promis qu'il viendrait. Elle pensait qu'elle réussirait. Je savais que tu m'aiderais.* Для русского: «Я думал, что ты придёшь» — французский требует *conditionnel*. Это относится не только к речи, но и к любому подчинённому предложению в прошедшем.
 
@@ -894,7 +908,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** условные предложения с si — [drills.f-y.name/fr/si](https://drills.f-y.name/fr/si).
 :::
 
-### Три основных типа
+### Три основных типа {level=B1}
 
 | Тип | Условие (после *si*) | Следствие | Пример |
 |---|---|---|---|
@@ -904,7 +918,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Золотое правило:** после *si* **никогда** futur и conditionnel. *Si tu viendras* — ошибка; *si tu viens*. *Si tu viendrais* — ошибка; *si tu venais*.
 
-### Реальное условие: варианты
+### Реальное условие: варианты {level=B2}
 
 | Условие | Следствие | Смысл |
 |---|---|---|
@@ -913,13 +927,13 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *si + présent* | *futur* | Обещание: *Si tu m'aides, je te paierai.* |
 | *si + passé composé* | *présent / futur* | Условие уже наступило: *Si tu as fini, tu peux partir.* |
 
-### Нереальное условие
+### Нереальное условие {level=B1}
 
 *Si j'étais riche, j'achèterais une maison.* — Если бы я был богат, я бы купил дом. *Si tu avais su, tu ne serais pas venu.* — Если бы ты знал, ты бы не пришёл.
 
 **Смешанные типы:** *Si tu avais étudié (прошлое), tu serais médecin maintenant (настоящее).* — Если бы ты учился, ты сейчас был бы врачом. *Si j'étais plus grand, j'aurais pu jouer au basket.*
 
-### Si в других функциях
+### Si в других функциях {level=B1}
 
 | Функция | Пример |
 |---|---|
@@ -928,7 +942,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Косвенный вопрос | *Je me demande si tu viendras.* (после *si* futur **можно**, это не условие) |
 | Противопоставление | *Si lui est riche, elle est pauvre.* — Если он богат, то она бедна. |
 
-### Другие союзы условия
+### Другие союзы условия {level=B2}
 
 | Союз | Наклонение | Пример |
 |---|---|---|
@@ -965,11 +979,15 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 13. Глагольные перифразы: карта по значению {#перифразы}
 
+::: {.drill}
+**Потренироваться:** только что, вот-вот, как раз сейчас, чуть не — [drills.f-y.name/fr/periphrases](https://drills.f-y.name/fr/periphrases).
+:::
+
 ### Что такое перифраза
 
 Перифраза — это **вспомогательный глагол + инфинитив** (иногда + предлог), который передаёт оттенок времени, вида или модальности. Многие из них заменяют формальные времена в живой речи.
 
-### Время и вид
+### Время и вид {level=A2}
 
 | Значение | Конструкция | Пример и перевод |
 |---|---|---|
@@ -990,7 +1008,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Проводить время** | *passer son temps à + inf.* | *Il passe son temps à lire.* — Проводит время за чтением. |
 | **Не удаваться** | *avoir beau + inf.* | *Il a beau essayer, il ne réussit pas.* — Сколько ни старается, не выходит. |
 
-### Модальность и отношение
+### Модальность и отношение {level=B2}
 
 | Значение | Конструкция | Пример |
 |---|---|---|
@@ -1007,7 +1025,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Забыть, вспомнить** | *oublier / se souvenir de + inf.* | *N'oublie pas de fermer.* |
 | **Остаётся** | *il reste à + inf.* | *Il reste à décider.* — Осталось решить. |
 
-### Глаголы + à / de / без предлога перед инфинитивом
+### Глаголы + à / de / без предлога перед инфинитивом {level=B1}
 
 | Что стоит перед инфинитивом | Глаголы |
 |---|---|
@@ -1046,7 +1064,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 14. Каузатив: faire, laisser, voir + инфинитив {#каузатив}
 
-### Faire + инфинитив
+### Faire + инфинитив {level=B1}
 
 Конструкция *faire + inf.* значит «заставить, велеть, сделать так, чтобы»: подлежащее **не делает** действие само, а вызывает его. На русском это обычно «заставить», «велеть» или особый переходный глагол («рассмешить», «построить»).
 
@@ -1075,7 +1093,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Отрицание.** Огибает *faire*: *Je ne le fais pas venir. Il ne m'a pas fait rire.*
 
-### Se faire + инфинитив
+### Se faire + инфинитив {level=B2}
 
 | Конструкция | Пример и перевод |
 |---|---|
@@ -1090,11 +1108,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Se faire* делает конструкцию **пассивной по смыслу**, часто с оттенком «неприятно / нечаянно / извне».
 
-### Laisser + инфинитив
+### Laisser + инфинитив {level=B2}
 
 *Laisser* = «позволять, оставлять»: *Laisse-moi parler. Il laisse les enfants jouer. Ne la laisse pas tomber.* Порядок местоимений: *Je les laisse sortir. Je le laisse faire.* Причастие *laissé* с инфинитивом: *Elle s'est laissé(e) tomber* (допускаются оба; реформа — без согласования). *Laisse-le faire* = «пусть делает». *Laisser tomber* — отказаться (разг.): *Laisse tomber!* — Забудь!
 
-### Voir, entendre, sentir, regarder, écouter + инфинитив
+### Voir, entendre, sentir, regarder, écouter + инфинитив {level=B2}
 
 | Пример | Перевод |
 |---|---|
@@ -1123,7 +1141,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 15. Конструкции без прямого русского аналога {#конструкции-без-аналога}
 
-### Il y a
+### Il y a {level=A2}
 
 *Il y a* значит «есть, имеется» (место) и «назад» (время): *Il y a un problème. — Есть проблема. Il est parti il y a deux jours. — Он ушёл два дня назад.* Конструкция не меняется по числу: *Il y a des enfants* (не *Il y ont*). Все времена: *il y avait, il y a eu, il y aura, il y aurait*. Отрицание: *il n'y a pas de pain; il n'y a plus de lait; il n'y a que lui* (только он). Вопрос: *Qu'est-ce qu'il y a?* — Что случилось? *Y a-t-il… ?* — В разговоре *Il y a… ?* с интонацией или *Y a… ?* (*Y a quelqu'un?*).
 
@@ -1135,7 +1153,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Il y a ≠ c'est:* *Il y a un chat dans le jardin* (наличие) / *C'est un chat* (идентификация, «это кот»).
 
-### Il faut, il s'agit de, il paraît que, il se peut que
+### Il faut, il s'agit de, il paraît que, il se peut que {level=B1}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -1148,10 +1166,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *il vaut mieux* | лучше | *Il vaut mieux partir.* |
 | *il reste / il manque* | осталось / не хватает | *Il reste du pain. Il manque un euro.* |
 | *il se passe* | происходит | *Il se passe quelque chose.* |
-| *il fait + погода* | *il fait beau / chaud* | раздел 55 |
+| *il fait + погода* | *il fait beau / chaud* | раздел 59 |
 | *il est + время* | *il est trois heures* | раздел 48 |
 
-### On
+### On {level=A2}
 
 *On* — неопределённо-личное местоимение, которое по-русски передаётся по-разному:
 
@@ -1164,7 +1182,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 В разговоре *on* **почти полностью заменяет** *nous* как подлежащее; форма *nous* остаётся в письме и официальной речи. Глагол стоит в 3-м лице ед. ч., а причастие и прилагательное согласуются по смыслу: *On est allés* (м., мн.) / *On est allées* (ж., мн.). *Nous* остаётся в ударной позиции: *Nous, on va…*
 
-### C'est или il est?
+### C'est или il est? {level=B1}
 
 | Что | Конструкция | Пример |
 |---|---|---|
@@ -1177,11 +1195,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Практика.** *C'est* — когда речь о том, **что это такое** («это врач», «это красиво»), и перед местоимением (*c'est moi, c'est lui*). *Il est* — когда **описываем** конкретное лицо или предмет и говорим, какой он. Мнемоника: после *c'est* — существительное с артиклем, после *il est* — прилагательное или профессия без артикля.
 
-### Ça
+### Ça {level=B1}
 
 *Ça* (от *cela*) заменяет и подлежащее, и дополнение: *Ça va? Ça marche. Ça dépend. Ça me plaît. Je n'aime pas ça. C'est ça. Comme ça. Ça fait deux ans.* *Cela / ceci* — формальнее: *Cela dépend. Ceci est important.*
 
-### Avoir вместо русского «быть»
+### Avoir вместо русского «быть» {level=A2}
 
 | Русский | Французский |
 |---|---|
@@ -1197,11 +1215,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Ловушка:** *Je suis froid* значит «я холодный (как человек)»; *j'ai froid* — «мне холодно».
 
-### En, y как «пустые» слова
+### En, y как «пустые» слова {level=B2}
 
 *Je m'en vais. Il s'en fiche. Je n'en peux plus. Ça y est! On y va. Tu y arrives? Je m'y connais.* Подробнее — раздел 26.
 
-### Глаголы-«перевёртыши»: plaire, manquer, falloir, rester
+### Глаголы-«перевёртыши»: plaire, manquer, falloir, rester {level=B1}
 
 В русском «мне нравится», «мне не хватает», «мне осталось» человек стоит в дательном падеже. Во французском так строятся несколько глаголов с предлогом *à*: то, что нравится или чего не хватает, — подлежащее, человек — косвенное дополнение (*me, te, lui, nous, vous, leur*).
 
@@ -1240,7 +1258,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Во французском небольшое число частых глаголов покрывает огромное число значений, а русский использует для них много разных слов. Если вы переводите с русского слово в слово, часто получается неправильно: «сделать» → *faire*, но «сделать выбор» → *faire un choix*, «сделать уроки» → *faire les devoirs*, «сделать доклад» → *faire un exposé*, а «сделать операцию» → *opérer*.
 
-### Faire
+### Faire {level=B1}
 
 | Значение | Пример и перевод |
 |---|---|
@@ -1267,7 +1285,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Для «ошибиться» чаще *se tromper* (*faire une erreur / une faute* тоже верно). «Сделать фото» — *prendre une photo*, не *faire*.
 
-### Mettre
+### Mettre {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -1282,7 +1300,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *mettre de côté* | отложить |
 | *mettre la table* | накрывать на стол |
 
-### Prendre
+### Prendre {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -1302,7 +1320,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *prendre au sérieux* | воспринимать всерьёз |
 | *prendre la parole* | взять слово |
 
-### Passer
+### Passer {level=B2}
 
 | Значение | Пример |
 |---|---|
@@ -1316,7 +1334,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *se passer de* | обходиться без |
 | *passer un coup de fil* | позвонить |
 
-### Tenir, donner, avoir, laisser, rester, tomber, sortir, tirer
+### Tenir, donner, avoir, laisser, rester, tomber, sortir, tirer {level=B2}
 
 | Глагол | Значения и пример |
 |---|---|
@@ -1352,6 +1370,10 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 17. Возвратные глаголы и значения se {#значения-se}
 
+::: {.drill}
+**Потренироваться:** возвратные глаголы и разные значения *se* — [drills.f-y.name/fr/se](https://drills.f-y.name/fr/se).
+:::
+
 ### Одна форма, пять значений
 
 | Значение | Пример и перевод |
@@ -1362,7 +1384,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Часть глагола** (всегда с *se*) | *se souvenir, s'évanouir, s'enfuir, se moquer, se méfier, se rendre compte* |
 | **Меняет смысл** | *aller / s'en aller*, *passer / se passer*, *plaindre / se plaindre*, *rendre / se rendre*, *douter / se douter* |
 
-### Спряжение
+### Спряжение {level=A2}
 
 | | se laver |
 |---|---|
@@ -1375,7 +1397,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Passé composé* — всегда с *être*: *Je me suis lavé(e). Nous nous sommes levés.* Согласование причастия — раздел 8. *Impératif:* *Lave-toi. Ne te lave pas. Levons-nous.* Инфинитив: *Je vais me laver. Il faut se dépêcher.* Местоимение перед инфинитивом **меняется по подлежащему**: *Je vais me laver. Tu vas te laver. Il va se laver.*
 
-### Возвратные глаголы, которые русский не считает возвратными
+### Возвратные глаголы, которые русский не считает возвратными {level=B1}
 
 | Французский | Русский |
 |---|---|
@@ -1403,11 +1425,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Эти глаголы — **не возвратные в русском** («встать» ≠ «встать себя»); учите их как отдельные слова. Некоторые из них **в обоих языках возвратные** (*se laver / мыться*).
 
-### Se и части тела
+### Se и части тела {level=B1}
 
 *Je me lave les mains.* — Я мою руки. (не *mes mains*). *Elle s'est cassé le bras.* — Она сломала руку. *Il se brosse les dents.* — Он чистит зубы. Здесь *se* — косвенное дополнение («себе»), притяжательное не нужно.
 
-### Глаголы с двумя смыслами
+### Глаголы с двумя смыслами {level=B2}
 
 | Без se | С se |
 |---|---|
@@ -1427,12 +1449,12 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *appeler* — звонить | *s'appeler* — называться |
 | *mettre* — класть | *se mettre* — становиться, садиться |
 
-### Пассивное *se*
+### Пассивное *se* {level=B2}
 
 *Ça se mange. Ça ne se dit pas. Ça se voit. Cela se comprend. Comment ça s'écrit?* — Как это пишется? Это очень частая конструкция в разговоре и вместо пассива.
 
 
-### Три способа рассказать об одном событии
+### Три способа рассказать об одном событии {level=B2}
 
 Пассив (*Le verre a été cassé*) в разговоре звучит тяжеловато. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
 
@@ -1459,7 +1481,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 18. «Стать»: devenir, se faire, se mettre, tourner, rester, finir par {#стать}
 
-### Русский «стать» — много французских глаголов
+::: {.drill}
+**Потренироваться:** *devenir, se faire, se mettre à, rendre* — [drills.f-y.name/fr/devenir](https://drills.f-y.name/fr/devenir).
+:::
+
+### Русский «стать» — много французских глаголов {level=B1}
 
 По-русски «стать» подходит почти ко всему: «стать врачом», «стать старым», «стать злым». По-французски нужно выбирать, **как** произошло изменение.
 
@@ -1479,7 +1505,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **devenir** + de | что-то случилось с | *Qu'est-ce que tu deviens?* — Что с тобой? / Как ты? *Que devient-il?* — Что с ним? |
 | **avoir l'air** | казаться | *Il a l'air triste.* — Он кажется грустным. |
 
-### Выбор в типичных ситуациях
+### Выбор в типичных ситуациях {level=B1}
 
 | Русская фраза | Французский |
 |---|---|
@@ -1515,7 +1541,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 19. Пассив, безличные конструкции, порядок слов {#пассив-и-порядок-слов}
 
-### Пассив
+### Пассив {level=B1}
 
 *être + participe passé* (с согласованием): *La porte est fermée. Les livres sont vendus. Il a été vu par le voisin.* Исполнитель вводится *par* (действие) или *de* (чувство, состояние): *Il est aimé de tous. Elle est entourée de ses amis.*
 
@@ -1536,13 +1562,17 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **se faire + inf.** | *Il s'est fait voler.* (раздел 14) |
 | **актив с подлежащим-вещью** | *Le film commence à huit heures.* |
 
-### Безличные глаголы
+### Безличные глаголы {level=B1}
 
 *Il pleut. Il neige. Il faut. Il y a. Il s'agit de. Il vaut mieux. Il arrive que. Il semble que. Il reste. Il manque. Il suffit de.* Форма всегда *il* (3 л. ед. ч.). Причастие не согласуется: *Il est arrivé trois lettres.* Если дополнение стоит после, оно «настоящее» подлежащее: *Il manque deux élèves.* — Не хватает двух учеников.
 
 **Безличные обороты с прилагательным:** *Il est facile de dire. Il est important de savoir. Il est interdit de fumer.* В разговоре чаще *C'est facile à dire. C'est important de savoir.*
 
-### Порядок слов: подлежащее — глагол — дополнение
+### Порядок слов: подлежащее — глагол — дополнение {level=A2}
+
+::: {.drill}
+**Потренироваться:** собрать фразу из слов — [drills.f-y.name/fr/ordonner](https://drills.f-y.name/fr/ordonner).
+:::
 
 Базовый порядок: **S + V + O**. Дополнения-местоимения стоят **перед** глаголом: *Je le vois. Je lui parle. Je ne le vois pas.* Наречия и отрицания:
 
@@ -1556,7 +1586,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *ne… jamais, rien, plus* | вокруг | *Je n'ai rien vu.* |
 | *ne… personne, nulle part, que* | *personne / nulle part / que* **после** причастия | *Je n'ai vu personne.* |
 
-### Инверсия
+### Инверсия {level=B2}
 
 | Контекст | Пример |
 |---|---|
@@ -1568,7 +1598,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Если глагол оканчивается на гласную, между ним и *il / elle / on* вставляется **-t-**: *Va-t-il? A-t-elle? Parle-t-il?*
 
-### Место прилагательного
+### Место прилагательного {level=A2}
 
 Большинство прилагательных стоит **после** существительного (*un livre intéressant*), короткие и частые — **перед**: *petit, grand, bon, mauvais, beau, joli, jeune, vieux, nouveau, gros, long, haut*. Подробнее — раздел 30.
 
@@ -1586,7 +1616,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Во французском порядок слов почти не меняется, поэтому для выделения используют **специальные конструкции**. Они часто встречаются в живой речи.
 
-### C'est… qui / c'est… que
+### C'est… qui / c'est… que {level=B1}
 
 | Что выделяем | Конструкция | Пример и перевод |
 |---|---|---|
@@ -1596,11 +1626,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Согласование:** *C'est moi qui **suis** / ai* (по лицу *moi*): *C'est moi qui suis responsable.* *Ce sont eux qui…* (книжно; в речи *c'est eux qui*). *C'est toi qui as raison.*
 
-### Ce qui / ce que… c'est
+### Ce qui / ce que… c'est {level=B2}
 
 «Что нужно, так это…»: *Ce qui m'énerve, c'est le bruit.* — Меня раздражает шум. *Ce que je veux, c'est dormir.* — Я хочу одного: спать. *Ce dont j'ai besoin, c'est de calme.* — Мне нужен покой. *Ce à quoi je pense, c'est…* Эти конструкции разбивают фразу на «тему» и «рему».
 
-### Расчленение: moi, je… / il est beau, ton frère
+### Расчленение: moi, je… / il est beau, ton frère {level=B1}
 
 | Тип | Пример | Перевод |
 |---|---|---|
@@ -1613,11 +1643,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Расчленение — **норма живой речи**. В письме его часто избегают, а в разговоре оно звучит естественно.
 
-### Voici / voilà
+### Voici / voilà {level=A2}
 
 *Voici* — вот (близко, то, что сейчас назову): *Voici ma clé.* *Voilà* — вот (то, что видим / сказали): *Voilà le train! Et voilà!* — Вот и всё! *Me voilà. Nous voilà arrivés.* — Вот и я / мы. *En voilà un!* — Вот один. *Voilà pourquoi…* — Вот почему… *Voilà deux ans que…* — Вот уже два года, как… (время).
 
-### Выделение через отрицание и ограничение
+### Выделение через отрицание и ограничение {level=B2}
 
 | Конструкция | Пример |
 |---|---|
@@ -1626,7 +1656,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *c'est… qui + ne…* | *C'est lui qui ne veut pas.* |
 | *il y a… qui* | *Il y a quelqu'un qui t'attend.* — Тебя кое-кто ждёт. |
 
-### Выделение в вопросе
+### Выделение в вопросе {level=B2}
 
 *C'est qui? C'est quoi? C'est où? C'est combien?* — разговорные вопросы. *C'est pas vrai!* — Не может быть! *C'est pour ça que…* — Вот поэтому… *Pourquoi est-ce que c'est lui qui…?*
 
@@ -1640,7 +1670,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 21. Похожие глаголы (1): движение, встречи, возвращение {#похожие-глаголы}
 
-### Идти, ехать, приходить
+::: {.drill}
+**Потренироваться:** *aller* или *venir*, *savoir* или *connaître* и другие пары — [drills.f-y.name/fr/verbes-proches](https://drills.f-y.name/fr/verbes-proches).
+:::
+
+### Идти, ехать, приходить {level=A2}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1656,7 +1690,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Aller* — от говорящего; *venir* — к говорящему или к собеседнику: *Tu viens chez moi? — Oui, j'arrive.* — Придёшь ко мне? — Да, иду. Когда вас зовут, по-русски отвечают «иду», а по-французски *J'arrive* («прибываю»), не *je vais*. «Приду к тебе завтра» — *Je viens chez toi demain* (*venir*, потому что движение к собеседнику).
 
-### Partir, quitter, sortir, s'en aller, laisser
+### Partir, quitter, sortir, s'en aller, laisser {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -1669,7 +1703,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Ловушка:** *quitter* — всегда с прямым дополнением (*quitter Paris*); без дополнения — *partir*. *Je quitte* без объекта не говорят.
 
-### Приходить и приносить
+### Приходить и приносить {level=A2}
 
 | Русский | Французский | Что переносим |
 |---|---|---|
@@ -1682,7 +1716,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Правило: **am- / ap-** — движение к цели или к говорящему, **em-** — от говорящего; *-mener* для людей и животных, *-porter* для вещей.
 
-### Passer, dépasser, traverser, croiser
+### Passer, dépasser, traverser, croiser {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -1698,7 +1732,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *suivre* | следовать | *Il me suit.* |
 | *poursuivre* | преследовать | |
 
-### Встречи
+### Встречи {level=B1}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1714,7 +1748,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ждать | *attendre* | *J'attends le bus.* (без предлога) |
 | ожидать | *s'attendre à* | *Je m'attends à une surprise.* |
 
-### Rentrer, retourner, revenir, rendre
+### Rentrer, retourner, revenir, rendre {level=B1}
 
 *Je rentre chez moi.* — иду домой. *Je retourne à Paris.* — возвращаюсь в Париж (где был). *Je reviens de Paris.* — возвращаюсь из Парижа (в место, где говорящий). *Il a rendu le livre.* — вернул книгу. *Il m'a rendu visite.* — навестил меня. *Rendre* + прилагательное: *Ça me rend heureux.*
 
@@ -1737,7 +1771,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 22. Похожие глаголы (2): речь, знание, восприятие, предметы {#похожие-глаголы-2}
 
-### Движение, учёба, бытовые действия и ощущения
+::: {.drill}
+**Потренироваться:** *aller* или *venir*, *savoir* или *connaître* и другие пары — [drills.f-y.name/fr/verbes-proches](https://drills.f-y.name/fr/verbes-proches).
+:::
+
+### Движение, учёба, бытовые действия и ощущения {level=A2}
 
 **Движение.** *déplacer la table* — передвинуть стол. *se pousser* — подвинуться. *déménager dans une autre ville* — переехать в другой город.
 
@@ -1751,7 +1789,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Впечатление.** *sembler fatigué* — казаться усталым. *ressembler à son père* — быть похожим на отца.
 
-### Попытка, ожидание и результат
+### Попытка, ожидание и результат {level=B1}
 
 В *essayer de faire* (пытаться сделать) результат неизвестен. *Réussir à faire* (суметь сделать) уже указывает на успех. Обратите внимание на смену предлога.
 
@@ -1769,7 +1807,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Нехватка и избыток.** *Il manque une chaise.* — не хватает одного стула. *Il y a une chaise de trop.* — один стул лишний.
 
-### Говорить
+### Говорить {level=A2}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1791,7 +1829,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Ловушка:** *parler* и *dire*. *Parler* — процесс (*Il parle beaucoup*), *dire* — содержание (*Il dit la vérité*). После *parler* нет придаточного с *que*: «сказать, что…» — *dire que…*.
 
-### Знать
+### Знать {level=A2}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1804,7 +1842,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | понять | *comprendre* | *Je comprends.* |
 | разобраться | *se rendre compte / saisir* | *Je saisis.* |
 
-### Слышать, слушать, смотреть, видеть
+### Слышать, слушать, смотреть, видеть {level=A2}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1819,7 +1857,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | пахнуть | *sentir* | *Ça sent bon.* |
 | прикасаться | *toucher* | |
 
-### Думать, считать
+### Думать, считать {level=B1}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1833,7 +1871,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | забыть | *oublier* | *J'ai oublié.* |
 | напомнить | *rappeler à* | *Rappelle-moi.* |
 
-### Учить, учиться, изучать
+### Учить, учиться, изучать {level=B1}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1844,7 +1882,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | изучать | *étudier* | *J'étudie l'histoire.* |
 | повторять | *répéter / réviser* | *Je révise.* |
 
-### Брать, давать, одалживать, арендовать
+### Брать, давать, одалживать, арендовать {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -1859,7 +1897,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | выиграть | *gagner* |
 | тратить | *dépenser / passer* |
 
-### Терять, пропускать, хранить
+### Терять, пропускать, хранить {level=B1}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -1895,13 +1933,13 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** род и число, согласование прилагательных — [drills.f-y.name/fr/genre](https://drills.f-y.name/fr/genre).
 :::
 
-### Названия жителей, языков и прилагательные национальности
+### Названия жителей, языков и прилагательные национальности {level=A2}
 
 *la France* — Франция. *une Française* — француженка. *le français* — французский язык. *des films français* — французские фильмы.
 
 Название жительницы пишется с прописной буквы, язык и прилагательное — со строчной. Сравните род с русским: *un problème* — проблема, *une banque* — банк.
 
-### Два рода: как их определить
+### Два рода: как их определить {level=A2}
 
 Во французском два рода — мужской и женский (среднего нет). Род часто **не совпадает** с русским: *le soleil* (м.) — солнце (ср.), *la lune* (ж.), *le sang* (м.) — кровь (ж.), *la dent* (ж.) — зуб (м.), *la fleur* (ж.), *le lit* (м.), *la chaise* (ж.), *le problème* (м.). Род нужно учить вместе со словом, всегда с артиклем (*un / une, le / la*).
 
@@ -1917,7 +1955,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *-oir, -ier, -ail, -al* | *-ie* (*la vie, la boulangerie*) |
 | дни, месяцы, времена года, языки, цвета, деревья | *-ude* (*l'habitude*), *-ine, -ade* |
 
-### Слова с двумя родами и разным смыслом
+### Слова с двумя родами и разным смыслом {level=B1}
 
 | Мужской | Женский |
 |---|---|
@@ -1938,7 +1976,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Слова с колеблющимся родом:** *amour, délice, orgue* (в литературе во мн. ч. женский род); *un après-midi / une après-midi* (допустимы оба). В Квебеке *une job* (работа), во Франции *un job* (подработка).
 
-### Женский род существ: профессии и титулы
+### Женский род существ: профессии и титулы {level=B1}
 
 | М. р. | Ж. р. | Заметки |
 |---|---|---|
@@ -1958,7 +1996,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Франция и Квебек.** Квебек **охотно феминизирует** названия профессий (*une professeure, une ingénieure, une docteure, une mairesse*), по рекомендации OQLF. Во Франции Académie française разрешила феминизацию в 2019, но *une professeur* / *une médecin* остаются широко распространёнными. Если вы пишете для Квебека, используйте *-e*; для Франции допустимы обе формы. Официальные документы Франции дают женские формы (*la ministre, la députée, la maire*).
 
-### Прилагательное: женский род
+### Прилагательное: женский род {level=A2}
 
 | Окончание м. р. | Ж. р. | Пример |
 |---|---|---|
@@ -1972,7 +2010,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | исключения | | *blanc → blanche; long → longue; doux → douce; faux → fausse; roux → rousse; frais → fraîche; public → publique* |
 | «двойные» | *beau / bel / belle; nouveau / nouvel / nouvelle; vieux / vieil / vieille; fou / fol / folle; mou / mol / molle* | *un bel homme, un nouvel ami, un vieil arbre* |
 
-### Множественное число
+### Множественное число {level=A2}
 
 | Правило | Пример |
 |---|---|
@@ -1988,11 +2026,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Произношение множественного числа:** *s* на письме чаще **не слышен**: *le livre / les livres* различают по артиклю. Поэтому говорящий всегда слышит артикль (*le / les; un / des; ce / ces*) — он несёт информацию о числе.
 
-### Составные существительные
+### Составные существительные {level=B1}
 
 *un grand-père → des grands-pères*; *un chou-fleur → des choux-fleurs*; *un porte-monnaie → des porte-monnaie* (глагол + существительное: чаще неизменяемо); *un après-midi → des après-midi*; *un tire-bouchon → des tire-bouchons*. Правила сложные; свериться со словарём.
 
-### Согласование прилагательного
+### Согласование прилагательного {level=A2}
 
 Прилагательное **согласуется в роде и числе** с существительным: *une grande maison, des maisons blanches, un homme gentil, des femmes gentilles.* Если существительные разного рода, прилагательное — в мужском: *un homme et une femme contents.* Цвета-существительные (*orange, marron, cerise, noisette*) **не согласуются**: *des yeux marron, des robes orange*. Составные цвета неизменяемы: *des robes bleu clair, vert foncé*.
 
@@ -2010,7 +2048,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** артикли le, un, du и выбор без артикля — [drills.f-y.name/fr/articles](https://drills.f-y.name/fr/articles).
 :::
 
-### Три артикля
+### Три артикля {level=A1}
 
 | | Мужской ед. | Женский ед. | Мн. (оба рода) | Перед гласной |
 |---|---|---|---|---|
@@ -2020,7 +2058,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Le chat, la maison, les enfants, l'ami, l'école; un chat, une maison, des enfants; du pain, de la farine, des épinards, de l'eau.* Слияние с предлогами: **à + le → au**, **à + les → aux**; **de + le → du**, **de + les → des**: *Je vais au cinéma, aux États-Unis; Je viens du marché, des États-Unis.* С *la / l'* слияния нет: *à la maison, de la maison, à l'école, de l'école.*
 
-### Определённый артикль: известное, единственное, общее
+### Определённый артикль: известное, единственное, общее {level=A1}
 
 | Когда | Пример и перевод |
 |---|---|
@@ -2032,7 +2070,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Измерение, цена | *dix euros le kilo* — десять евро за кило |
 | Даты, время | *le 14 juillet, le matin, le soir* |
 
-### Неопределённый артикль: «какой-то», впервые, один
+### Неопределённый артикль: «какой-то», впервые, один {level=A1}
 
 | Когда | Пример |
 |---|---|
@@ -2044,7 +2082,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Des* → *de* перед прилагательным во множественном числе в формальной речи: *de beaux enfants, de grandes maisons*. Но *des jeunes gens, des petits pois, des grands-pères* — как есть. В разговорной речи часто *des beaux enfants*.
 
-### Партитивный артикль: часть чего-то, количество
+### Партитивный артикль: часть чего-то, количество {level=A2}
 
 *Du pain, de la viande, de l'eau, des légumes* — «немного, часть». Используется с **неисчисляемыми** (*du sucre, de la patience, du courage, de la chance*) и с едой или веществом в неопределённом количестве.
 
@@ -2059,7 +2097,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Сравните:** *J'aime le café* (вообще, люблю) — *Je bois du café* (пью, некоторое количество) — *Je prends un café* (одну чашку).
 
-### De вместо артикля
+### De вместо артикля {level=A2}
 
 | Контекст | Пример |
 |---|---|
@@ -2073,7 +2111,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Сравните:** *Je ne mange pas de viande* (вообще не ем) — *Je ne mange pas la viande* (не ем это конкретное мясо).
 
-### Без артикля
+### Без артикля {level=B1}
 
 | Когда | Пример |
 |---|---|
@@ -2086,7 +2124,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***de* + сущ. без артикля (принадлежность, материал)** | *une table de cuisine, un sac de voyage, une robe de soirée* |
 | **Название «из чего»** | *une montre en or, un pull en laine* |
 
-### Страны, города, языки
+### Страны, города, языки {level=A2}
 
 | | Артикль | Предлог |
 |---|---|---|
@@ -2099,11 +2137,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Подробнее — раздел 33 (предлоги).
 
-### Артикль с частями тела и притяжательными
+### Артикль с частями тела и притяжательными {level=B1}
 
 *Elle a les yeux bleus. Il a mal à la tête. Je me lave les mains. Il a levé la main.* Используйте **определённый артикль** (*les yeux*), а не притяжательное (*ses yeux*), когда понятно, чья часть. Притяжательное — для **выделения**: *Il a perdu ses lunettes.* (вещи).
 
-### Разговорные случаи и частые ошибки
+### Разговорные случаи и частые ошибки {level=B1}
 
 | Ошибка | Правильно |
 |---|---|
@@ -2116,7 +2154,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *Il parle le français bien.* | *Il parle bien français.* |
 | *Je mange pas du pain.* | *Je ne mange pas de pain.* |
 
-### Квебек и Бельгия
+### Квебек и Бельгия {level=B2}
 
 Правила артиклей те же. Региональные расхождения — в лексике, а не в системе (раздел 49). Названия квебекских мест нередко с артиклем (*la Beauce, le Saguenay, le Lac-Saint-Jean*).
 
@@ -2142,7 +2180,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** местоимения le, lui, leur и их порядок — [drills.f-y.name/fr/pronoms](https://drills.f-y.name/fr/pronoms).
 :::
 
-### Таблица форм
+### Таблица форм {level=A1}
 
 | Лицо | Подлежащее | Прямое дополнение (кого / что?) | Косвенное (кому / чему?) | Ударное | Возвратное |
 |---|---|---|---|---|---|
@@ -2156,7 +2194,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | они (ж.) | *elles* | *les* | *leur* | *elles* | *se (s')* |
 | неопредел. | *on* | — | — | — | *se* |
 
-### Прямые и косвенные дополнения
+### Прямые и косвенные дополнения {level=A2}
 
 | Прямое (без предлога) | Косвенное (с *à*) |
 |---|---|
@@ -2166,11 +2204,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Проверка.** Если после глагола идёт предлог *à* + человек — косвенное (*lui / leur*). Если предлога нет — прямое (*le / la / les*). **Но:** не совпадает с русским падежом! *Aider quelqu'un*, *attendre quelqu'un*, *regarder quelqu'un*, *écouter quelqu'un*, *chercher quelqu'un*, *remercier quelqu'un* — **прямое** (*Je l'aide, je l'attends, je le regarde, je l'écoute, je le cherche, je le remercie*). *Téléphoner à, répondre à, obéir à, plaire à, sourire à, ressembler à, manquer à* — **косвенное**.
 
-### Место перед глаголом
+### Место перед глаголом {level=A2}
 
 *Je le vois. Je ne le vois pas. Je l'ai vu. Je vais le voir. Je veux le voir.* Местоимение стоит **перед глаголом, к которому относится** (перед инфинитивом, если он главный, перед вспомогательным в сложных временах).
 
-### Два местоимения вместе
+### Два местоимения вместе {level=B1}
 
 Порядок: **me / te / nous / vous → le / la / les → lui / leur → y → en**.
 
@@ -2186,11 +2224,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Порядок в императиве (утверждение):** прямое — косвенное: *Donne-le-moi. Dis-le-lui. Donne-m'en.* Для *moi / toi* + *en / y* — *m' / t'* (*Donnez-m'en. Va-t'en!*).
 
-### On: «мы», «кто-то», «люди»
+### On: «мы», «кто-то», «люди» {level=A2}
 
 См. раздел 15. Форма *on* занимает место *nous* в разговоре: *On y va. On a faim.*
 
-### Ударные местоимения
+### Ударные местоимения {level=A2}
 
 *Moi, toi, lui, elle, nous, vous, eux, elles* используются:
 
@@ -2208,7 +2246,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Ловушка:** *penser à* + человек → *penser à lui / à elle* (ударное), а не *y*: *Je pense à Paul → Je pense à lui.* (*Y* — для вещей: *Je pense à l'examen → J'y pense.*)
 
-### Il, ce, ça, cela
+### Il, ce, ça, cela {level=B1}
 
 | Что | Пример |
 |---|---|
@@ -2220,11 +2258,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 См. раздел 15.
 
-### Le нейтральное
+### Le нейтральное {level=B2}
 
 *Le* может заменять **целую фразу или прилагательное**: *Il est gentil, je le sais. Tu es fatigué? — Oui, je le suis. Je le pense. Je l'espère. Comme je te l'ai dit.* Неизменяемое: *Elle est gentille, je le sais* (не *la sais*).
 
-### Лишние местоимения
+### Лишние местоимения {level=B2}
 
 Французский **требует** местоимение там, где русский опускает: *Tu le vois?* (Ты видишь? = видишь **его**). *Je l'aime. Je le sais.* Нельзя оставлять глагол без объекта, если он нужен: *Je comprends* (всё), но *Je ne le comprends pas.*
 
@@ -2242,11 +2280,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** y и en — [drills.f-y.name/fr/y-en](https://drills.f-y.name/fr/y-en).
 :::
 
-### Что это
+### Что это {level=A2}
 
 *Y* и *en* — **местоимения-наречия**: они заменяют дополнения и обстоятельства и стоят **перед глаголом**. Русский не имеет прямого соответствия; их часто переводят «там / туда / оттуда / об этом / из этого / этого / его / столько» — в зависимости от контекста.
 
-### Y: место и дополнение с à
+### Y: место и дополнение с à {level=A2}
 
 | Значение | Пример и перевод |
 |---|---|
@@ -2256,7 +2294,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Y* **не** заменяет людей после *à* (*parler à Paul → lui parler*, *penser à Paul → penser à lui*): **y — только вещи и места.**
 
-### En: количество, источник, предлог de
+### En: количество, источник, предлог de {level=B1}
 
 | Значение | Пример и перевод |
 |---|---|
@@ -2267,7 +2305,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *En* для людей — только как «количество»: *Il a des amis → Il en a.* Для человека как объекта: *Je pense à lui, je parle de lui* (ударное).
 
-### Позиция
+### Позиция {level=B1}
 
 | Ситуация | Пример |
 |---|---|
@@ -2279,11 +2317,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Императив (отриц.) | *N'y va pas! N'en mange pas!* |
 | С другим местоимением | *Il m'en donne. Il lui en parle. Je t'y emmène.* |
 
-### En с числительными и количеством
+### En с числительными и количеством {level=B1}
 
 **Если количество стоит после глагола — повторяем его**: *Tu as trois frères? — Oui, j'en ai trois.* *Combien de livres as-tu? — J'en ai dix.* Без числа можно опустить: *Tu as des frères? — Oui, j'en ai.* Отрицание: *Tu as des frères? — Non, je n'en ai pas.* *Tu as des frères? — J'en ai un.* (*un*, *une* сохраняются).
 
-### Устойчивые выражения
+### Устойчивые выражения {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -2310,7 +2348,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *n'en parlons plus* | оставим это |
 | *j'en mettrais ma main au feu* | головой ручаюсь |
 
-### Как не ошибиться: y или lui / en или de lui
+### Как не ошибиться: y или lui / en или de lui {level=B1}
 
 | Что заменяем | Заменитель |
 |---|---|
@@ -2331,7 +2369,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 27. Притяжательные и указательные {#притяжательные-и-указательные}
 
-### Притяжательные прилагательные
+### Притяжательные прилагательные {level=A1}
 
 | | Муж. ед. | Жен. ед. | Мн. | Перед гласной (ж.) |
 |---|---|---|---|---|
@@ -2346,7 +2384,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Перед гласной:** *ma / ta / sa* → *mon / ton / son* перед женским существительным на гласную: *mon école, ton amie, son histoire*. Это только форма, род остаётся женским.
 
-### Притяжательные местоимения
+### Притяжательные местоимения {level=B1}
 
 | Мой | *le mien, la mienne, les miens, les miennes* |
 |---|---|
@@ -2358,11 +2396,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Ce livre est le mien.* — Эта книга моя. *Où est ta voiture? — La mienne est là.* Слияния с предлогами: *au mien, du mien, aux miens*. *Un ami à moi / un de mes amis* — мой друг. *Un des miens* — один из моих (близких). *Les miens* — мои близкие. *À la tienne!* — Ваше здоровье! (за тебя)
 
-### Притяжательное и части тела
+### Притяжательное и части тела {level=A2}
 
 См. раздел 24. *Je me lave les mains*, не *mes mains*. Притяжательное нужно для **вещей**: *J'ai perdu mon portable.* И для эмоционального выделения.
 
-### Указательные прилагательные
+### Указательные прилагательные {level=A2}
 
 | | Муж. | Жен. | Мн. |
 |---|---|---|---|
@@ -2370,7 +2408,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Ce livre, cet homme, cet arbre, cette femme, ces enfants.* Для дальнего / ближнего: **-ci** и **-là** после существительного: *ce livre-ci* (этот, здесь), *ce livre-là* (тот, там). В разговоре *-là* употребляется чаще, чем *-ci*: *à ce moment-là, ce jour-là, cette fois-là*; *-ci* — для настоящего: *ces jours-ci, cette semaine-ci*.
 
-### Указательные местоимения
+### Указательные местоимения {level=B1}
 
 | | Муж. | Жен. | Мн. м. | Мн. ж. |
 |---|---|---|---|---|
@@ -2379,11 +2417,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 Всегда требуют продолжения: **-ci / -là**, **de + сущ.**, **qui / que / dont**:
 *Celui-ci est plus cher que celui-là.* — Этот дороже, чем тот. *Mon livre et celui de Paul.* — Моя книга и книга Поля. *Celui qui parle est mon frère.* — Тот, кто говорит, — мой брат. *Celles que j'ai achetées.* — Те, которые я купила.
 
-### Ceci, cela, ça
+### Ceci, cela, ça {level=B1}
 
 *Ceci* — ближнее, то, что скажу; *cela* — дальнее, то, что сказали; *ça* — разговорное вместо *cela*: *Ça, c'est bien. Prends ceci. Qu'est-ce que c'est que ça?* *Ce* + *être*: *C'est ça. Ce sont mes amis.* В разговоре *c'est* чаще, чем *ce sont*: *C'est mes amis.*
 
-### C'est / ce sont
+### C'est / ce sont {level=A2}
 
 | Конструкция | Пример |
 |---|---|
@@ -2417,11 +2455,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** qui, que, dont, où и lequel — [drills.f-y.name/fr/relatifs](https://drills.f-y.name/fr/relatifs).
 :::
 
-### Два типа придаточных
+### Два типа придаточных {level=B1}
 
 Относительное местоимение заменяет слово из главной части и вводит придаточное: *L'homme **qui** parle est mon frère.* — Человек, который говорит, — мой брат. Выбор слова зависит **не от рода и числа** (как в русском «который»), а от **функции** слова в придаточном.
 
-### Qui, que, dont, où — главная схема
+### Qui, que, dont, où — главная схема {level=B1}
 
 | Функция в придаточном | Слово | Пример и перевод |
 |---|---|---|
@@ -2433,7 +2471,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Как выбрать:** найдите в придаточном **пустое место** и скажите, какую роль оно играло бы. Подлежащее — *qui*. Прямое дополнение (кого? что?) — *que*. «О ком / о чём / чей» — *dont*. Остальное — предлог + *qui / lequel*.
 
-### Qui и que: подлежащее и дополнение
+### Qui и que: подлежащее и дополнение {level=A2}
 
 *L'homme qui parle* (он говорит: *qui* = подлежащее). *L'homme que je vois* (я вижу его: *que* = дополнение). Перед *que* стоит подлежащее придаточного: *le livre que **tu** lis*. После *qui* — глагол: *le livre qui **est**…*.
 
@@ -2441,7 +2479,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Согласование причастия** с *que* — раздел 8: *Les livres que j'ai lus.*
 
-### Dont — самое трудное
+### Dont — самое трудное {level=B1}
 
 *Dont* заменяет **de + существительное** и означает «о котором, из которого, чей, у которого…»:
 
@@ -2457,11 +2495,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Dont или de qui / duquel:** *dont* для людей и вещей, если нет предлога перед ним. Если *de* входит в более длинный предлог (*à côté de, près de, à cause de*), берут *de qui / duquel*: *La maison à côté de laquelle j'habite.*
 
-### Où
+### Où {level=A2}
 
 *Où* — «где, куда, когда»: *La ville où il vit. Le jour où nous nous sommes rencontrés. Au moment où il est entré.* После *où* может стоять предлог: *d'où, par où, jusqu'où*: *La ville d'où il vient.*
 
-### Lequel, laquelle, lesquels, lesquelles
+### Lequel, laquelle, lesquels, lesquelles {level=B2}
 
 | | Муж. | Жен. | С *à* | С *de* |
 |---|---|---|---|---|
@@ -2470,7 +2508,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Используются **после предлога**, когда речь идёт о вещах (о людях можно *qui*): *La table sur laquelle je mange. Les raisons pour lesquelles il part. Le problème auquel je pense.* Также как вопросительное: *Lequel tu veux?* — Какой из них ты хочешь?
 
-### Ce qui, ce que, ce dont, ce à quoi
+### Ce qui, ce que, ce dont, ce à quoi {level=B1}
 
 Когда у слова **нет определённого антецедента** («то, что»):
 
@@ -2484,15 +2522,15 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Также после *tout*: *tout ce qui, tout ce que, tout ce dont*: *Tout ce que je sais.* — Всё, что я знаю.
 
-### Celui qui / celle que / ceux dont
+### Celui qui / celle que / ceux dont {level=B1}
 
 *Celui qui parle. Celles que j'ai vues. Ceux dont on parle.* — «тот, кто / та, которую / те, о которых» (раздел 27).
 
-### Quoi
+### Quoi {level=B2}
 
 *Quoi* — относительное после предлога, когда антецедент не определён: *Voilà de quoi je parlais. Ce à quoi tu penses. Il n'y a pas de quoi.* — Не за что. *Il y a de quoi rire.* — Есть над чем смеяться. *De quoi s'agit-il?* — О чём речь? В разговорной речи *quoi* — вопрос (*Tu fais quoi?*) и вставное слово (*C'est cher, quoi.*).
 
-### Согласование: c'est moi qui…
+### Согласование: c'est moi qui… {level=B2}
 
 *C'est moi qui **ai** raison* (с *moi* — 1-е лицо, но в речи *c'est moi qui a raison* тоже слышно). *C'est nous qui avons… C'est toi qui es… Ce sont eux qui sont… / C'est eux qui sont…*
 
@@ -2521,13 +2559,13 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 29. Вопросы: qui, que, quoi, quel, lequel, est-ce que {#вопросительные-слова}
 
-### Открытый вопрос и выбор из двух
+### Открытый вопрос и выбор из двух {level=A1}
 
 Сначала решите, известны ли варианты собеседнику. Во второй реплике выбор ограничен двумя книгами.
 
 *Qu’est-ce que tu lis ?* — Что ты читаешь? *Lequel des deux livres lis-tu ?* — Какую из двух книг ты читаешь?
 
-### Три способа задать вопрос
+### Три способа задать вопрос {level=A1}
 
 | Способ | Регистр | Пример |
 |---|---|---|
@@ -2537,7 +2575,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Для слов-вопросов: *Où tu vas? / Où est-ce que tu vas? / Où vas-tu?* Все три — грамотно; выбор регистра. В разговорной речи слово-вопрос часто стоит в конце: *Tu vas où?*
 
-### Ответ «да» и «нет»
+### Ответ «да» и «нет» {level=A2}
 
 | Вопрос | Ответ «да» | Ответ «нет» |
 |---|---|---|
@@ -2546,7 +2584,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Tu ne viens pas? — Si, je viens.* — Ты не придёшь? — Нет, приду. *Tu ne viens pas? — Non, je ne viens pas.* — Нет, не приду. *Si* употребляется **только** как ответ «нет, как раз да» на отрицательный вопрос.
 
-### Qui, que, quoi — «кто» и «что»
+### Qui, que, quoi — «кто» и «что» {level=A2}
 
 | | Подлежащее | Дополнение | После предлога |
 |---|---|---|---|
@@ -2566,7 +2604,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Мнемоника: **qui** = «кто» (и в подлежащем, и в дополнении); **que** = «что» (дополнение); **quoi** = «что» после предлога или в конце разговорной фразы; **qu'est-ce qui** = «что» в подлежащем.
 
-### Quel и lequel: «какой» и «который из»
+### Quel и lequel: «какой» и «который из» {level=A2}
 
 | Слово | Что | Пример |
 |---|---|---|
@@ -2575,7 +2613,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Quel âge as-tu?* — Сколько тебе лет? *Quelle heure est-il?* — Который час? *Quel temps fait-il?* — Какая погода? *De quelle couleur est ta voiture?* — Какого цвета твоя машина? *Quel dommage!* — Как жаль! *Quelle chance!* — Какая удача!
 
-### Где, куда, когда, как, почему, сколько
+### Где, куда, когда, как, почему, сколько {level=A2}
 
 | Слово | Пример и перевод |
 |---|---|
@@ -2589,11 +2627,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Порядок слов:** при инверсии с вопросительным словом: *Où habites-tu? Quand arrive-t-il? Que fait-elle?* Если подлежащее — существительное: *Où Paul habite-t-il?* (повтор через местоимение) или *Où habite Paul?* (после глагола, если нет дополнения).
 
-### Вопросы с предлогом
+### Вопросы с предлогом {level=B1}
 
 Предлог стоит **перед** вопросительным словом (формально): *À qui parles-tu? Avec quoi tu écris? De quoi tu as besoin?* В разговоре — предлог в конце: *Tu parles à qui? Tu écris avec quoi?* **Нельзя** (как в английском) ставить предлог в конце после *que*: *Que parles-tu de?* (неверно).
 
-### Другие частые вопросы
+### Другие частые вопросы {level=A2}
 
 | Вопрос | Значение |
 |---|---|
@@ -2607,7 +2645,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *Qu'est-ce qu'il y a?* | что случилось? |
 | *Qu'est-ce que ça veut dire?* | что это значит? |
 
-### Восклицания: quel, que, comme, ce que
+### Восклицания: quel, que, comme, ce que {level=B1}
 
 | Конструкция | Пример и перевод | Регистр |
 |---|---|---|
@@ -2625,7 +2663,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Короткие восклицания:** *Ah bon!* — Да ну! *Tiens!* — Надо же! *Oh là là!* — Ой-ой-ой! (выражает беду или удивление, а не восхищение женщиной, как думают иностранцы). *Bravo!* — Молодец! *Super!* — Супер!
 
-### Квебек
+### Квебек {level=B2}
 
 В разговорной речи Квебека к глаголу добавляют частицу **-tu**: *Tu viens-tu?* — Ты идёшь? *C'est-tu bon?* — Это вкусно? *Il est-tu là?* — Он здесь? Это норма устной речи, но не письма.
 
@@ -2643,7 +2681,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** сравнения, meilleur и mieux — [drills.f-y.name/fr/comparatifs](https://drills.f-y.name/fr/comparatifs).
 :::
 
-### Сравнительная степень
+### Сравнительная степень {level=A2}
 
 | Тип | Конструкция | Пример и перевод |
 |---|---|---|
@@ -2656,7 +2694,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Plus que* (после) vs *plus de* (перед числом). **Ловушка:** *Il a plus que moi* (больше, чем я), но *Il a plus de dix euros* (больше десяти евро).
 
-### Исключения: bon, bien, mauvais, mal
+### Исключения: bon, bien, mauvais, mal {level=A2}
 
 | Позитив | Сравнительная |
 |---|---|
@@ -2668,11 +2706,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Ce vin est meilleur. Il chante mieux. Il va mieux. Ça va de mal en pis.* Но *aussi bon, aussi bien, moins bon, moins bien* — регулярно.
 
-### Превосходная степень
+### Превосходная степень {level=A2}
 
 *le / la / les plus / moins + прил.*: *C'est le plus grand. Elle est la moins chère. Ce sont les meilleurs.* Для наречий — *le plus / le moins* без согласования: *Il court le plus vite.* **Артикль** и притяжательное с превосходной: *C'est mon meilleur ami. Le meilleur de tous.* *De* вводит группу: *le plus grand de la classe, du monde, de la ville*. **Subjonctif** после превосходной: *C'est le plus beau film que j'aie vu.* (раздел 10).
 
-### Другие сравнения
+### Другие сравнения {level=B1}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -2685,7 +2723,20 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *différent de, semblable à* | отличный от, подобный | *différent de moi* |
 | *tel que, tel quel* | такой, как; как есть | *tel quel* |
 
-### Прилагательные: место
+### Чем больше, тем лучше: *plus…, plus…* {#чем-больше level=B1}
+
+Обе части начинаются с *plus* или *moins*, союза между ними нет. После *plus* сразу идёт подлежащее, а прилагательное остаётся на своём месте после глагола.
+
+| Модель | Пример и перевод |
+|---|---|
+| **plus…, plus…** | *Plus je lis, plus je retiens de mots.* — Чем больше читаю, тем больше слов запоминаю. |
+| **moins…, moins…** | *Moins tu dors, moins tu es efficace.* — Чем меньше спишь, тем хуже работаешь. |
+| **plus…, moins…** | *Plus j'y pense, moins ça me plaît.* — Чем больше об этом думаю, тем меньше мне это нравится. |
+| **plus…, mieux…** | *Plus tu t'entraînes, mieux tu joues.* — Чем больше тренируешься, тем лучше играешь. |
+| **plus…, plus** + прилагательное | *Plus il vieillit, plus il est têtu.* — Чем старше он становится, тем упрямее. |
+| **de plus en plus / de moins en moins** | *Il fait de plus en plus froid.* — Становится всё холоднее. |
+
+### Прилагательные: место {level=A2}
 
 **Основное правило:** после существительного (*un livre intéressant, une voiture rouge, un homme français*). **Перед существительным** — короткие и частые прилагательные, часто объединяемые мнемоникой **BAGS** (Beauty, Age, Goodness, Size):
 
@@ -2699,7 +2750,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Un petit garçon, une grande maison, un beau jardin, un bon repas.* Если несколько — каждое на своём месте: *une belle maison blanche.*
 
-### Прилагательные, меняющие смысл с позицией
+### Прилагательные, меняющие смысл с позицией {level=B1}
 
 | Перед сущ. | После сущ. |
 |---|---|
@@ -2717,7 +2768,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *un simple employé* — всего лишь | *un exercice simple* — простой |
 | *un gros mangeur* | *un homme gros* — толстый |
 
-### Согласование прилагательного
+### Согласование прилагательного {level=A2}
 
 См. раздел 23. Цвета-существительные неизменны (*des yeux marron, des robes orange*), составные цвета не согласуются (*des robes vert clair*). *Demi* перед существительным неизменно (*une demi-heure*), после согласуется (*une heure et demie*). *Tout* как наречие перед прилагательным: *Elle est toute contente* (ж., перед согласной / h aspiré), *Elles sont tout heureuses* (перед гласной).
 
@@ -2740,7 +2791,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 31. Короткие слова: déjà / encore / toujours / jamais / plus и другие пары {#короткие-слова}
 
-### Déjà, pas encore, encore, toujours, ne… plus
+### Déjà, pas encore, encore, toujours, ne… plus {level=A2}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -2759,7 +2810,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Déjà в вопросе** — «уже / когда-нибудь»: *Tu as déjà mangé?* — Ты уже поел? *Tu as déjà visité Rome?* — Ты когда-нибудь бывал в Риме? И с вежливой нотой: *Comment tu t'appelles déjà?* — Как тебя там зовут? (забыл).
 
-### Отрицание: ne… pas и друзья
+### Отрицание: ne… pas и друзья {level=A2}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -2785,7 +2836,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Позиция в сложных временах:** *Je n'ai pas mangé. Je n'ai rien mangé. Je n'ai vu personne.* (*personne* — после причастия.) *Je ne veux pas manger.* — Не хочу есть. *Je préfère ne pas manger.* — Предпочитаю не есть (при инфинитиве *ne pas* стоят вместе перед ним).
 
-### Aussi, non plus, même, y compris
+### Aussi, non plus, même, y compris {level=A2}
 
 | Русский | Французский |
 |---|---|
@@ -2799,7 +2850,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Moi aussi* — «я тоже (да)». *Moi non plus* — «я тоже (нет)». *Moi si* — «а я да» (ответ на отрицание).
 
-### Très, beaucoup, bien, trop, assez
+### Très, beaucoup, bien, trop, assez {level=A2}
 
 | Слово | Что стоит после | Пример |
 |---|---|---|
@@ -2815,11 +2866,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Не говорите** *très beaucoup*: *beaucoup* стоит без *très*. Для усиления сравнения — *beaucoup mieux, beaucoup plus, bien meilleur* («гораздо лучше»).
 
-### Seulement, uniquement, ne… que
+### Seulement, uniquement, ne… que {level=B1}
 
 *Seulement* — нейтральное «только»; *uniquement* — подчёркнуто; *ne… que* — общее (*Il n'y a que lui.*). *Juste* — «просто / всего»: *J'ai juste une question.* *Rien que* — «только, одно»: *Rien que pour toi.* — Только для тебя.
 
-### Tôt, tard, bientôt, tout de suite, tout à l'heure
+### Tôt, tard, bientôt, tout de suite, tout à l'heure {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -2838,11 +2889,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *maintenant* | сейчас | |
 | *actuellement* | в настоящее время (не «actually»!) | *Actuellement, je travaille à Lyon.* |
 
-### Quelqu'un, quelque chose, quelque part
+### Quelqu'un, quelque chose, quelque part {level=A2}
 
 *Quelqu'un* (кто-то), *quelque chose* (что-то), *quelque part* (где-то), *personne / rien / nulle part* (никто / ничего / нигде). С прилагательным — *de*: *quelque chose de bon, rien de nouveau, personne d'autre.* — Что-то хорошее, ничего нового, никого другого.
 
-### Квебек
+### Квебек {level=B2}
 
 В Квебеке: *pantoute* = «совсем нет» (*pas du tout*); *tantôt* = «недавно» **или** «скоро», в зависимости от контекста; *pas pire* = «неплохо»; *icitte / là-bas*; *asteure* = «сейчас» (из *à cette heure*). Эти слова нужно знать, чтобы понимать речь.
 
@@ -2866,7 +2917,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 32. Mais, car, donc, or, puisque, parce que, comme {#mais-car-donc}
 
-### Противопоставление: mais, pourtant, cependant, or
+### Противопоставление: mais, pourtant, cependant, or {level=A2}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
@@ -2882,7 +2933,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Mais* также может быть восклицанием: *Mais oui! Mais non! Mais enfin!* — Ну конечно! Да нет же! Ну знаете!
 
-### Причина: parce que, car, puisque, comme
+### Причина: parce que, car, puisque, comme {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -2900,7 +2951,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Pourquoi / parce que — написание:** *pourquoi* (вопрос) **слитно**, *parce que* (причина) **раздельно**. *Par ce que* (редко): *Je suis surpris par ce que tu dis.* — Я удивлён тем, что ты говоришь.
 
-### Следствие: donc, alors, par conséquent, c'est pourquoi
+### Следствие: donc, alors, par conséquent, c'est pourquoi {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -2910,7 +2961,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***du coup*** | в итоге (разг.) | *Du coup, on est partis.* |
 | ***si bien que, de sorte que, tellement… que*** | так что | *Il a tellement mangé qu'il est malade.* |
 
-### Quoique, quoi que, quel que, quelque
+### Quoique, quoi que, quel que, quelque {level=B2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -2920,7 +2971,20 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***quel que* + être** | какой бы ни | *Quelles que soient tes raisons…* |
 | ***quelque* + прил. + que** | как бы ни | *Quelque riche qu'il soit…* |
 
-### Quand, quant à, qu'en
+### Кто бы ни, где бы ни, как бы ни {#кто-бы-ни level=B2}
+
+| Модель | Пример и перевод |
+|---|---|
+| **quoi que** + subjonctif | *Quoi qu'il arrive, appelle-moi.* — Что бы ни случилось, звони мне. |
+| **qui que ce soit** | *N'ouvre pas à qui que ce soit.* — Не открывай никому, кто бы это ни был. |
+| **où que** + subjonctif | *Où que tu ailles, je te retrouverai.* — Куда бы ты ни пошёл, я тебя найду. |
+| **quel que soit** + существительное | *Quelle que soit la raison, préviens-nous.* — Какой бы ни была причина, предупреди нас. |
+| **si** + прилагательное + **que** | *Si difficile que ce soit, il faut essayer.* — Как бы трудно это ни было, надо попробовать. |
+| **n'importe qui / quoi / où / quand** | *Tu peux venir n'importe quand.* — Можешь приходить когда угодно. |
+
+*N'importe qui* — «кто угодно», без придаточного и без subjonctif: *N'importe qui peut le faire.* — Это любой сможет.
+
+### Quand, quant à, qu'en {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -2928,7 +2992,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***quant à* + сущ.** | что касается | *Quant à moi, je reste.* — Что касается меня… |
 | ***qu'en* (= que + en)** | | *Qu'en penses-tu?* — Что ты об этом думаешь? |
 
-### Другие связки
+### Другие связки {level=B1}
 
 *Et* (и) / *ou* (или) / *ni…ni* (ни…ни) / *soit… soit…* (то ли… то ли) / *puis* (затем) / *ensuite* (потом) / *enfin* (наконец) / *d'ailleurs* (кстати) / *en fait* (на самом деле) / *au fond* (в сущности) / *bref* (короче) / *quand même* (всё-таки) / *par exemple* (например).
 
@@ -2948,7 +3012,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 **Потренироваться:** предлоги à, de, en, dans и chez — [drills.f-y.name/fr/prepositions](https://drills.f-y.name/fr/prepositions).
 :::
 
-### À и de: две основные «дороги»
+### À и de: две основные «дороги» {level=A2}
 
 | | À | De |
 |---|---|---|
@@ -2959,7 +3023,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Материал / назначение | *une tasse à café* — чашка для кофе | *une tasse de café* — чашка кофе (внутри) |
 | Косвенное дополнение | *parler à Paul* — говорить с Полем | *parler de Paul* — говорить о Поле |
 
-### À, en, dans — «где» и «куда»
+### À, en, dans — «где» и «куда» {level=A2}
 
 | Что | Предлог | Пример |
 |---|---|---|
@@ -2980,7 +3044,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Из* страны: *de France, du Canada, des États-Unis; d'Italie; de Paris*. *Je viens de France / du Canada / des États-Unis.* Квебек, Бельгия, Швейцария: *au Québec, en Belgique, en Suisse, au Luxembourg*.
 
-### Chez
+### Chez {level=A2}
 
 *Chez* — слово **без русского аналога**: «у, к, в доме, на фирме, у человека»:
 
@@ -2995,7 +3059,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Chez* + **человек или название заведения**; нельзя *chez la maison* (*à la maison*), *chez l'école*.
 
-### Par, pour, sur, sous
+### Par, pour, sur, sous {level=B1}
 
 | Предлог | Значения |
 |---|---|
@@ -3018,11 +3082,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***en*** | *в*: *en France, en 2020*; *из*: *en bois*; *как*: *en professeur*; *на*: *en voiture*; *в качестве*: *en cadeau* |
 | ***dans*** | *в*: *dans la boîte*; *через*: *dans deux jours*; *в рамках*: *dans le cadre de* |
 
-### Сочетание с артиклем
+### Сочетание с артиклем {level=A2}
 
 *à + le → au; à + les → aux; de + le → du; de + les → des* (раздел 24). *au restaurant, aux États-Unis; du pain, des amis; en* обычно стоит без артикля: *en France, en ville, en classe, en voiture*. *Dans* обычно с артиклем: *dans la voiture, dans une boîte*.
 
-### Предлоги с глаголами
+### Предлоги с глаголами {level=B1}
 
 См. раздел 34. Предлог часто **не совпадает** с русским: *parler à* (кому), *penser à* (о чём), *rêver de* (о чём), *jouer de la guitare / au football*.
 
@@ -3052,7 +3116,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Предлог после глагола **почти никогда не совпадает** с русским: заучивайте их вместе. Одни русские косвенные дополнения превращаются во французские прямые, и наоборот.
 
-### Глаголы без предлога, которые в русском с предлогом или падежом
+### Глаголы без предлога, которые в русском с предлогом или падежом {level=A2}
 
 | Французский | Русский |
 |---|---|
@@ -3073,7 +3137,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *espérer qch* | надеяться на что |
 | *ignorer qch* | не знать |
 
-### Глаголы с à, где в русском — прямой падеж (дательный)
+### Глаголы с à, где в русском — прямой падеж (дательный) {level=B1}
 
 | Французский | Русский |
 |---|---|
@@ -3100,7 +3164,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *s'attendre à* | ожидать чего |
 | *réussir à* | преуспевать, суметь |
 
-### Глаголы с de
+### Глаголы с de {level=B1}
 
 | Французский | Русский |
 |---|---|
@@ -3129,7 +3193,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *féliciter de* | поздравлять с |
 | *décider de* | решать |
 
-### Глаголы с разными предлогами и значениями
+### Глаголы с разными предлогами и значениями {level=B2}
 
 | Глагол | Значения |
 |---|---|
@@ -3150,7 +3214,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *il arrive à qn de + inf.* | бывает, что |
 | *servir à / de* | служить для / как |
 
-### Глагол + à + человек + de + инфинитив
+### Глагол + à + человек + de + инфинитив {level=B1}
 
 *dire à qn de faire* (велеть), *demander à qn de faire* (просить), *conseiller à qn de faire* (советовать), *interdire à qn de faire* (запрещать), *permettre à qn de faire* (разрешать), *promettre à qn de faire* (обещать), *proposer à qn de faire* (предлагать), *défendre à qn de faire*, *ordonner à qn de faire*. Пример: *Il m'a conseillé de partir.* — Он посоветовал мне уйти.
 
@@ -3171,7 +3235,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 35. Положение в пространстве: dessus, dessous, en haut, en bas, devant, derrière {#положение}
 
-### Предлог и наречие: два слова на одну идею
+### Предлог и наречие: два слова на одну идею {level=A2}
 
 У многих слов положения есть **две формы**: **наречие** (без дополнения) и **предлог** (с дополнением): *Il est dessus.* — Он на нём (сверху). *Il est sur la table.* — Он на столе. Предлог всегда требует существительного.
 
@@ -3192,7 +3256,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Le chat est sur la chaise → Le chat est dessus. Il est sous le lit → Il est dessous. Mets-le dans la boîte → Mets-le dedans. Il est hors de la maison → Il est dehors.*
 
-### Au-dessus / en dessous / par-dessus / par-dessous
+### Au-dessus / en dessous / par-dessus / par-dessous {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3205,7 +3269,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Sur и au-dessus de:** *sur* — касаясь (*le livre est sur la table*); *au-dessus de* — выше, не касаясь (*l'avion vole au-dessus des nuages*). **Sous и en dessous de** — по тому же принципу.
 
-### En haut, en bas, là-haut, là-bas
+### En haut, en bas, là-haut, là-bas {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3221,7 +3285,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Этажи.** Во Франции *le rez-de-chaussée* (*RC*) — первый этаж по-русски, *le premier étage* — второй, *le deuxième étage* — третий. В лифте ищите кнопку *RC* или *0*. В других странах нумерация бывает иной; если сомневаетесь, уточните: *C'est au premier étage, en comptant le rez-de-chaussée?*
 
-### Devant, derrière, avant, après
+### Devant, derrière, avant, après {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3247,7 +3311,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *au coin de* | на углу | *au coin de la rue* |
 | *jusqu'à* | до | *jusqu'au bout* |
 
-### Направление и положение
+### Направление и положение {level=B1}
 
 | Что | Предлог | Пример |
 |---|---|---|
@@ -3257,7 +3321,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Где** | *à, en, dans, sur, sous* | *Je suis à Paris.* |
 | **До** | *jusqu'à* | *Je vais jusqu'à Paris.* |
 
-### Ici, là, là-bas, y
+### Ici, là, là-bas, y {level=A2}
 
 *Ici* — здесь (близко). *Là* — там (в разговоре чаще нейтральное «здесь / там»): *Je suis là* (я здесь), *Là, tu vois?* — Вот, видишь? *Là-bas* — там, далеко. *Voici / voilà* — вот. *Par ici / par là* — сюда / туда. *Là-dedans, là-dessous* — в этом, под этим. *Y* — туда (раздел 26): *J'y vais.*
 
@@ -3278,7 +3342,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 36. Время: когда и как долго {#время-и-срок}
 
-### Часы и время суток
+::: {.drill}
+**Потренироваться:** *depuis, il y a, pendant, dans* — сколько времени и когда — [drills.f-y.name/fr/depuis-il-y-a](https://drills.f-y.name/fr/depuis-il-y-a).
+:::
+
+### Часы и время суток {level=A1}
 
 | Что | Как сказать | Пример |
 |---|---|---|
@@ -3291,7 +3359,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **24-часовой формат** | *quinze heures trente* | официально, расписания |
 | **Утро, вечер** | *le matin / l'après-midi / le soir / la nuit* | *à huit heures du matin* |
 
-### Matin / matinée, jour / journée, soir / soirée, an / année
+### Matin / matinée, jour / journée, soir / soirée, an / année {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3306,11 +3374,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Правило.** Слова на *-é* (*journée, année, soirée, matinée*) обозначают протяжённость, «весь период»: *toute la journée, toute l'année*. Слова без *-é* (*jour, an, soir, matin*) называют точку на оси времени или стоят после числительных: *deux ans, trois jours, ce matin, ce soir*.
 
-### Quand, lorsque, pendant que, dès que, aussitôt que, avant que
+### Quand, lorsque, pendant que, dès que, aussitôt que, avant que {level=B1}
 
 *Quand* — основной союз «когда» (с futur после *quand*: *Quand tu viendras*). *Lorsque* — формальнее. *Dès que, aussitôt que* — «как только» (futur). *Pendant que* — «пока» (одновременно). *Tant que* — «пока (длится)»: *Tant que tu es là*. *Avant que* + subj. (*avant que tu partes*), *après que* + indic. *Jusqu'à ce que* + subj.
 
-### Depuis, il y a, ça fait… que, pendant, pour, en, dans
+### Depuis, il y a, ça fait… que, pendant, pour, en, dans {level=B1}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
@@ -3328,7 +3396,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | ***tout à l'heure*** | недавно / чуть позже | раздел 31 |
 | ***à l'avance, d'avance*** | заранее | |
 
-### Pendant, en, pour: русское «за» и «на»
+### Pendant, en, pour: русское «за» и «на» {level=B1}
 
 | Русский | Французский | Пример |
 |---|---|---|
@@ -3345,7 +3413,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 3. *En* — за сколько, *dans* — через сколько: *en trois jours* (за три дня) vs *dans trois jours* (через три дня).
 4. *Il y a* — назад (*il y a trois jours*); без *que*: «назад», с *que*: «уже столько».
 
-### Дни недели, месяцы, времена года
+### Дни недели, месяцы, времена года {level=A1}
 
 | Дни | *lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche* (строчными) |
 |---|---|
@@ -3354,7 +3422,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Lundi* — в этот понедельник, *le lundi* — каждый понедельник. *Lundi prochain / dernier.* *Le 14 juillet.* *En mai / au mois de mai.* *En été / en automne / en hiver / au printemps.* *En 2025.* *Au XXe siècle.* *Dans les années 1990.*
 
-### Частота: toujours, souvent, parfois, jamais
+### Частота: toujours, souvent, parfois, jamais {level=A2}
 
 | Слово | Значение |
 |---|---|
@@ -3369,7 +3437,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *deux fois par mois* | два раза в месяц |
 | *de temps à autre* | время от времени |
 
-### Квебек: время
+### Квебек: время {level=B2}
 
 *Déjeuner / dîner / souper* в Квебеке и Бельгии = завтрак / обед / ужин; во Франции *petit déjeuner / déjeuner / dîner*. *Fin de semaine* = *week-end*. *Tantôt* = чуть раньше / чуть позже. *Asteure* = сейчас.
 
@@ -3393,7 +3461,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Коннекторы (*connecteurs logiques, marqueurs du discours*) связывают части текста и показывают отношения между ними: порядок, причину, противопоставление. В письменной речи и устном выступлении они обязательны. В разговоре используются более короткие и неформальные.
 
-### Порядок: начало, продолжение, конец
+### Порядок: начало, продолжение, конец {level=A2}
 
 | Функция | Формальное | Разговорное |
 |---|---|---|
@@ -3402,7 +3470,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | **Конец** | *enfin, finalement, en dernier lieu, pour finir* | *à la fin, bon, voilà* |
 | **Резюме** | *en résumé, en conclusion, en somme, bref, en définitive* | *bref, en gros, voilà* |
 
-### Причина и следствие
+### Причина и следствие {level=B1}
 
 | Функция | Слова |
 |---|---|
@@ -3412,7 +3480,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Il pleuvait; aussi sommes-nous restés.* — Шёл дождь, поэтому мы остались (книжно, с инверсией). Разговорное: *Du coup, on est restés.*
 
-### Противопоставление и уступка
+### Противопоставление и уступка {level=B2}
 
 | Функция | Слова |
 |---|---|
@@ -3422,7 +3490,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *Certes… mais…* — «правда, …но…»: *Certes, il est jeune, mais il est capable.* — Конечно, он молод, но способен. *Par contre* считается разговорным; *en revanche* — нейтральным.
 
-### Добавление и уточнение
+### Добавление и уточнение {level=B1}
 
 | Функция | Слова |
 |---|---|
@@ -3435,15 +3503,15 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 *En effet* — «в самом деле, действительно» (подтверждает сказанное): *Il est fatigué. En effet, il n'a pas dormi.* *En fait* — «на самом деле» (противопоставляет): *Je croyais qu'il venait, en fait il est parti.* **Не путать:** *en effet* ≠ *en fait*. Разговорное *en fait* может быть просто «вообще-то, кстати».
 
-### Условие
+### Условие {level=B1}
 
 *si, au cas où, à condition que, à moins que, pourvu que, sauf si, en cas de, dans l'hypothèse où* (раздел 12).
 
-### Время
+### Время {level=B1}
 
 *quand, lorsque, pendant que, tandis que, dès que, aussitôt que, avant que, après que, jusqu'à ce que, en attendant, entre-temps, désormais, dorénavant, auparavant, autrefois, naguère* (книжное).
 
-### Разговорные «паразитные» слова и маркеры
+### Разговорные «паразитные» слова и маркеры {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3468,11 +3536,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Подробнее об этих словах — раздел 54.
 
-### Структура рассуждения
+### Структура рассуждения {level=B2}
 
 *D'une part… d'autre part…* — «с одной стороны… с другой…». *Non seulement… mais aussi…* — «не только… но и…». *Tantôt… tantôt…* — «то… то…». *Ni… ni…* — «ни… ни…». *Soit… soit…* — «либо… либо…».
 
-### Письмо
+### Письмо {level=B2}
 
 | Часть письма | Формулы |
 |---|---|
@@ -3493,7 +3561,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Эта таблица — для тех, кто **думает по-русски** и не знает, как сказать. Для каждой русской реплики — один или несколько французских вариантов, разного регистра.
 
-### Реакции и междометия
+### Реакции и междометия {level=A2}
 
 | Русский | Французский | Регистр |
 |---|---|---|
@@ -3513,7 +3581,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Какая разница? | *Quelle différence? / Ça change quoi?* | разг. |
 | Всё равно. | *Peu importe. / Ça m'est égal. / Tant pis.* | нейтр. |
 
-### Вежливость и общение
+### Вежливость и общение {level=A2}
 
 | Русский | Французский |
 |---|---|
@@ -3530,7 +3598,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Хорошо, договорились. | *D'accord. / Entendu. / Ça marche.* |
 | Ладно. | *D'accord. / Bon, ça marche.* |
 
-### Мнение и оценка
+### Мнение и оценка {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -3548,7 +3616,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Всё-таки. | *Quand même. / Tout de même.* |
 | Кстати. | *D'ailleurs. / Au fait.* |
 
-### Получилось / не получилось, удалось
+### Получилось / не получилось, удалось {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -3559,7 +3627,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Получается… | *Ça donne…* |
 | Что получилось? | *Ça donne quoi?* |
 
-### Всё равно, даже не думай, надоело
+### Всё равно, даже не думай, надоело {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -3571,7 +3639,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Не стоит. | *Ce n'est pas la peine. / Ça ne vaut pas la peine.* |
 | Не надо. | *Pas besoin. / Ne fais pas ça.* |
 
-### Время и дела
+### Время и дела {level=B1}
 
 | Русский | Французский |
 |---|---|
@@ -3585,7 +3653,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | Это не моё дело. | *Ça ne me regarde pas.* |
 | Не твоё дело. | *Ça ne te regarde pas. / Occupe-toi de tes affaires.* |
 
-### Если не знаешь слова
+### Если не знаешь слова {level=B1}
 
 *Comment on dit… en français?* — Как по-французски…? *Je ne sais pas comment dire.* — Не знаю, как сказать. *Ça s'appelle comment?* — Как это называется? *Qu'est-ce que ça veut dire?* — Что это значит? *C'est comme… / C'est une sorte de…* — Это как… / вроде… *Vous pouvez répéter plus lentement?* — Можно повторить помедленнее?
 
@@ -3609,7 +3677,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 ## 39. Суффиксы, префиксы и словообразование {#суффиксы}
 
-### Уменьшительные и увеличительные
+### Уменьшительные и увеличительные {level=A2}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -3623,7 +3691,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 **Французские уменьшительные не так продуктивны, как в испанском (*-ito*) или итальянском (*-ino, -etto*), и многие слова с этими суффиксами лексикализованы:** *une cigarette, une fillette.* В живой речи для выражения «маленький» просто *petit*: *un petit café, un petit coup de main.*
 
-### Существительные из глаголов и прилагательных
+### Существительные из глаголов и прилагательных {level=B1}
 
 | Суффикс | Что значит | Пример |
 |---|---|---|
@@ -3642,7 +3710,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *-aire* | лицо, предмет | *un secrétaire, un salaire, un dictionnaire* |
 | *-oir / -oire* | инструмент, место | *un miroir, un couloir, une baignoire, un laboratoire* |
 
-### Прилагательные и наречия
+### Прилагательные и наречия {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -3656,7 +3724,7 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 
 Наречия на *-ment*: *-ant → -amment, -ent → -emment*: *constant → constamment, évident → évidemment.* Без *-ment* остаются *vite, bien, mal, mieux*; *gentil* даёт *gentiment*.
 
-### Префиксы
+### Префиксы {level=B1}
 
 | Префикс | Значение | Пример |
 |---|---|---|
@@ -3674,11 +3742,11 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *extra-* | сверх- | *extraordinaire, extra-fin* |
 | *hyper- / super- / ultra-* | сверх- | *hypermarché, supermarché, ultrarapide* |
 
-### Re-: «снова» и смена смысла
+### Re-: «снова» и смена смысла {level=B1}
 
 *Refaire* = сделать снова; *repartir* = уйти снова; *revenir* = вернуться; *relire, retrouver, redire, revoir, rappeler, ramener, rapporter, remettre, renvoyer.* Некоторые с *re-* имеют **особый** смысл: *retenir* (удерживать, запомнить), *remarquer* (заметить), *regarder* (смотреть), *refuser* (отказываться), *rester* (оставаться), *retourner* (возвращаться).
 
-### Verlan
+### Verlan {level=B2}
 
 *Verlan* (от *l'envers* — «наоборот») — сленг, в котором слоги слов переставляются: *l'envers* → *vers-l'en* → *verlan*. Частые слова:
 
@@ -3700,9 +3768,9 @@ Passé composé: *J'ai su la nouvelle hier* — узнал. *J'ai connu Paul en 
 | *skeud* | *disque* | диск, пластинка |
 | *reuf / reum / reup* | *frère / mère / père* | брат / мать / отец |
 
-Verlan — это молодёжный сленг, часть слов вошла в общий язык (*meuf, ouf, zarbi*). Подробнее — раздел 57.
+Verlan — это молодёжный сленг, часть слов вошла в общий язык (*meuf, ouf, zarbi*). Подробнее — раздел 61.
 
-### Квебек
+### Квебек {level=B2}
 
 *-eux / -euse* продуктивнее (*gosseux* — тот, кто возится; *niaiseux* — глуповатый); *-age* (*magasinage* — шопинг). Калькированные слова (*magasiner, une job*) и OQLF-замены (*courriel, clavardage, fin de semaine, stationnement*).
 
@@ -3720,7 +3788,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 **Потренироваться:** ложные друзья — [drills.f-y.name/fr/faux-amis](https://drills.f-y.name/fr/faux-amis).
 :::
 
-### Одно русское слово, несколько переводов
+### Одно русское слово, несколько переводов {level=B1}
 
 Уточните, где происходит действие. *Une place* — место в зале, *un lieu* — место события, *un poste* — должность. В обоих значениях русского «язык» употребляется *langue*.
 
@@ -3752,7 +3820,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Ложные друзья** — слова, которые похожи на русские, английские, испанские или итальянские, но значат другое. Ниже самые частые и опасные.
 
-### Русский — французский
+### Русский — французский {level=B1}
 
 | Французский | Что значит | Что можно подумать |
 |---|---|---|
@@ -3773,7 +3841,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *une pièce* | комната; монета; деталь; пьеса | «кусок» (это *un morceau*) |
 | *un parterre* | клумба; партер | |
 
-### Английский — французский
+### Английский — французский {level=B1}
 
 | Французский | Значение | «Английский друг» | Как по-французски |
 |---|---|---|---|
@@ -3819,7 +3887,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *crier* | кричать | *criar* (es) | растить, воспитывать |
 | *le magasin* | магазин | *magazzino* (it) | склад |
 
-### Слова, которые путают внутри французского
+### Слова, которые путают внутри французского {level=B1}
 
 | Пара | Различие |
 |---|---|
@@ -3850,7 +3918,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 41. Вежливость и обращения {#вежливость}
 
-### Tu или vous
+::: {.drill}
+**Потренироваться:** *tu* или *vous*, вежливые просьбы и формулы письма — [drills.f-y.name/fr/tu-vous](https://drills.f-y.name/fr/tu-vous).
+:::
+
+### Tu или vous {level=A1}
 
 | | **Tu** | **Vous** |
 |---|---|---|
@@ -3860,7 +3932,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Ошибка новичка:** слишком быстро переходить на *tu*. Лучше начать с *vous* и **ждать предложения** перейти на *tu*. *Vous* — не холодность, а уважение. *Tutoyer* (говорить «ты») / *vouvoyer* (говорить «вы»); *on se tutoie?* — «давай на ты?».
 
-### Регионы
+### Регионы {level=B1}
 
 | Регион | Особенность |
 |---|---|
@@ -3869,11 +3941,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Бельгия, Швейцария** | в целом близко к французской норме: *vous* с незнакомыми и старшими |
 | **Африка** | *Vous* — знак уважения к старшим; *tu* в семье |
 
-### Monsieur, Madame, Mademoiselle
+### Monsieur, Madame, Mademoiselle {level=A2}
 
 *Monsieur / Madame* — «господин / госпожа», обращение к незнакомым: *Bonjour, Monsieur.* *Mademoiselle* (к девушке) официально **вышло из употребления** во Франции (с 2012); в Квебеке — по ситуации. В письме *M. / Mme / Mlle*. После *Madame / Monsieur* — **с фамилией**, а не с именем: *Madame Dupont*, а не *Madame Marie*. В ресторане и магазине: *Monsieur, s'il vous plaît.* К официанту (устар. *Garçon!*) — *Monsieur!* или *S'il vous plaît!*
 
-### Приветствие и прощание
+### Приветствие и прощание {level=A1}
 
 | Ситуация | Формулы |
 |---|---|
@@ -3889,7 +3961,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Поцелуи (*la bise*).** Во Франции друзья целуются в щёки (*faire la bise*): число поцелуев зависит от региона (2–4); на работе и с незнакомыми — рукопожатие.
 
-### Просьба и вежливость
+### Просьба и вежливость {level=A2}
 
 | Русский | Вежливо | Просто |
 |---|---|---|
@@ -3909,11 +3981,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Не говорите «Je veux…»** в кафе и магазине: *Je voudrais… / Je vais prendre… / Je prendrai…* Вежливое conditionnel — норма: *Je voudrais un café, s'il vous plaît.* — Мне, пожалуйста, кофе.
 
-### Отказ и вежливое «нет»
+### Отказ и вежливое «нет» {level=A2}
 
 *Non, merci. Ça ira, merci. Ce n'est pas la peine. Désolé, je ne peux pas. Malheureusement, ce n'est pas possible. Je regrette, mais… Je ne suis pas sûr de pouvoir. Peut-être une autre fois.* Прямое *non* без объяснения кажется резким, смягчайте: *Non, merci, je suis pressé.*
 
-### Письмо и электронная почта
+### Письмо и электронная почта {level=B1}
 
 | Часть письма | Формулы |
 |---|---|
@@ -3925,11 +3997,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Более нейтрально | *Cordialement, / Bien cordialement, / Bien à vous, / Bonne journée,* |
 | Друзьям | *Bises, / Amitiés, / À bientôt, / Gros bisous* |
 
-### Поздравления и сочувствие
+### Поздравления и сочувствие {level=A2}
 
 *Félicitations! Bravo! Bon anniversaire! Joyeux Noël! Bonne année! Bonne fête! Meilleurs vœux. Toutes mes condoléances. Bon rétablissement! Bon courage! Bonne chance! Bon voyage! Bonne route!*
 
-### Вежливое conditionnel и вопрос
+### Вежливое conditionnel и вопрос {level=B1}
 
 *Pourriez-vous me dire… ? Savez-vous où… ? Auriez-vous l'heure? Je voudrais savoir si… Vous pourriez répéter, s'il vous plaît? Excusez-moi, est-ce que vous pourriez…* Конструкции с *vouloir* и *pouvoir* в conditionnel — основа вежливой речи.
 
@@ -3950,7 +4022,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 Французская орфография **этимологическая**: на письме много букв, которых в речи не слышно. Зато правила чтения (буква → звук) довольно регулярны, а **исключения** связаны с заимствованиями и именами. Ниже — базовая карта. Транскрипция упрощённая, приблизительная для русскоговорящих.
 
 
-### Как продиктовать слово по буквам {#по-буквам}
+### Как продиктовать слово по буквам {#по-буквам level=A1}
 
 Фамилию, адрес или e-mail часто просят продиктовать: *Vous pouvez épeler, s'il vous plaît?* — Продиктуете по буквам? *Ça s'écrit comment?* — Как это пишется? Названия букв мужского рода: *un a, un h*.
 
@@ -3977,7 +4049,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Примеры: *Lefèvre: L, E, F, E accent grave, V, R, E.* — Лефевр: *l*, *e*, *f*, *è*, *v*, *r*, *e*. *Belova: B comme Berthe, E, L, O, V comme Victor, A.* — Белова. Адрес *marie_dupont@poste.fr* диктуют так: *marie, tiret bas, dupont, arobase, poste, point, fr*.
 
-### Гласные
+### Гласные {level=A1}
+
+::: {.drill}
+**Потренироваться:** различить на слух *dessus* и *dessous*, *poisson* и *poison* — [drills.f-y.name/fr/paires](https://drills.f-y.name/fr/paires).
+:::
 
 | Буквы | Звук | Пример |
 |---|---|---|
@@ -3994,7 +4070,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *oi* | [wa] «уа» | *moi, trois, voir* |
 | *ui* | [ɥi] «юи» | *nuit, huit* |
 
-### Носовые гласные
+### Носовые гласные {level=A1}
 
 Звук идёт через нос; **n / m не произносится** отдельно:
 
@@ -4009,7 +4085,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Не носовая**, если за *n / m* следует гласная или удвоение *nn / mm*: *bonne, une, ami, femme, aime*. Сравните: *bon* [bɔ̃] — *bonne* [bɔn]; *plein* [plɛ̃] — *pleine* [plɛn]; *an* — *année*.
 
-### Согласные
+### Согласные {level=A1}
 
 | Буквы | Звук | Пример |
 |---|---|---|
@@ -4033,17 +4109,21 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *w* | [w] / [v] | *week-end, wagon* |
 | *y* между гласными | [j] | *payer, voyage* |
 
-### Немые буквы
+### Немые буквы {level=A1}
+
+::: {.drill}
+**Потренироваться:** записать фразу на слух — [drills.f-y.name/fr/dictee](https://drills.f-y.name/fr/dictee).
+:::
 
 Многие согласные в конце слов **не читаются**: *petit, grand, deux, trois, fait, nez, temps, mot, paix, beaucoup, et, chez, comment, gens, ils, chants.* Но *c, r, f, l* в конце часто читаются (**CaReFuL**): *sac, mer, neuf, sel*; исключения, где конечная буква не читается: *parler, premier, clef, gentil, tabac, estomac*. Числительные: *sept* [sɛt], *huit* [ɥit], *neuf* [nœf], *dix* [dis], *six* [sis], *vingt* [vɛ̃], *cent* [sɑ̃].
 
 **Окончание глагола -ent** (*ils parlent*) **не читается**, а *-ent* в слове (*souvent, patient, client*) — по правилам: [ɑ̃] или [sjɑ̃]. Слова с **разным произношением**: *fils* [fis] (сын) / *fil* [fil] (нить), *août* [u] / [ut], *os* [ɔs] / [o], *œuf* [œf] / *œufs* [ø], *bœuf* [bœf] / [bø], *tous* [tu] / [tus], *plus* [ply] / [plys] / [plyz].
 
-### E muet: слабое «э»
+### E muet: слабое «э» {level=A2}
 
 Буква *e* без ударения во многих позициях **не произносится**: *je ne sais pas* → [ʒnsepa] / [ʃɛpa]; *samedi* [samdi]; *boulangerie* [bulɑ̃ʒʁi] (или [bulɑ̃ʒəʁi]); *une petite fille* [yn p(ə)tit fij]. В песнях и стихах конечное *e* нередко произносится. В разговоре: *je ne → j'ne → chuis, chais pas* (раздел 52). **Правило трёх согласных:** *e* читается, если иначе получится три согласных подряд (*vendredi* — [vɑ̃dʁədi]).
 
-### Liaison (связывание)
+### Liaison (связывание) {level=A2}
 
 В конце слова «немая» согласная **произносится перед гласной** следующего слова:
 
@@ -4055,15 +4135,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Изменения при liaison:** *s, x, z → [z]*, *d → [t]*, *f → [v]* (*neuf heures* [nœvœʁ], *neuf ans* [nœvɑ̃]), *n* — как есть (*un ami* [œ̃nami]). **Enchaînement** — перенос согласной на следующий слог: *il arrive* [i-laʁiv].
 
-### H aspiré и h muet
+### H aspiré и h muet {level=A2}
 
 *H* не произносится никогда. **H muet** — как будто его нет: *l'homme, l'hôtel, l'heure, l'histoire* (элизия и liaison: *les hommes* [lezɔm]). **H aspiré** блокирует элизию и liaison: *le héros, le haricot, la honte, les hamburgers, le hasard, en haut.* Слова с h aspiré нужно знать; *h aspiré* помечено в словарях звёздочкой.
 
-### Ударение и интонация
+### Ударение и интонация {level=A2}
 
 Ударение во французском **падает на последний слог группы слов**, а не слова: *Il va à Pa-RIS. Je vais au ci-né-MA.* Слова внутри группы почти без ударения. Интонация поднимается в вопросе (без инверсии) и падает в утверждении. Слоги равной длины: французский — **слоговой язык**, а не ударный (в отличие от русского и английского). Для русских: не «проглатывайте» безударные гласные (редукция *о → а*), произносите их чисто.
 
-### Региональное произношение
+### Региональное произношение {level=B2}
 
 | Регион | Особенности |
 |---|---|
@@ -4074,7 +4154,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Швейцария** | более размеренный темп |
 | **Африка** | слоговая интонация, под влиянием местных языков |
 
-### Практика: на что обратить внимание русскоязычным
+### Практика: на что обратить внимание русскоязычным {level=A2}
 
 1. **[y]** («u»: *tu, rue, sûr*) — не «ю» и не «у»: губы как для «у», язык как для «и». Пары: *tu / tout; rue / roue; dessus / dessous*.
 2. **Носовые** — не произносите *n*: *bon* не [бон].
@@ -4098,7 +4178,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 **Потренироваться:** акценты и написание — [drills.f-y.name/fr/orthographe](https://drills.f-y.name/fr/orthographe).
 :::
 
-### Акценты и диакритики
+### Акценты и диакритики {level=A2}
 
 | Знак | Название | Где | Пример |
 |---|---|---|---|
@@ -4112,7 +4192,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Правило:** *é* **не** ставится перед *x* и двойной согласной (*exemple, effet*); *é* в закрытом слоге перед *r, s, z* — без акцента (*parler, les, nez*). *Accent aigu* — на конце открытого слога (*é-té*), *accent grave* — перед немым слогом (*père, mère, achète*).
 
-### Выбор: é / er / ez
+### Выбор: é / er / ez {level=A2}
 
 На слух одинаково, но на письме разное:
 
@@ -4125,7 +4205,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *J'ai mangé* (mangé ← *vendu*), *Je vais manger* (manger ← *vendre*), *Vous mangez* (mangez ← *vendez*). **Тест на замену — основной инструмент.**
 
-### Удвоение согласных
+### Удвоение согласных {level=B1}
 
 | Правило | Пример |
 |---|---|
@@ -4137,11 +4217,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Одна согласная:** *aimer, aider, avion, animal, aperçu.* Нет общего правила: смотреть в словарь.
 
-### Апостроф и элизия
+### Апостроф и элизия {level=A2}
 
 *Je, me, te, se, le, la, ne, de, que, ce* перед гласной / h muet теряют гласную: *j'ai, l'ami, l'homme, qu'il, c'est, d'accord, n'est, s'il (si + il).* **Si** теряет *i* только перед *il / ils*: *s'il, s'ils*, но *si elle*, *si on*. *Jusque → jusqu'à, lorsque → lorsqu'il, puisque → puisqu'il, quoique → quoiqu'il.* **Нет элизии** перед h aspiré и перед *oui, onze*: *le haricot, le oui, le onze.*
 
-### Дефис
+### Дефис {level=B1}
 
 | Где | Пример |
 |---|---|
@@ -4156,7 +4236,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 После реформы 1990 дефис также ставится в числительных *(trente-et-un)* (допускается).
 
-### Прописные и строчные
+### Прописные и строчные {level=A2}
 
 **Со строчной буквы** (в отличие от английского): дни недели (*lundi*), месяцы (*janvier*), времена года (*le printemps*), названия языков (*le français, le russe*), прилагательные национальностей (*un homme français*), *monsieur / madame* в середине фразы, названия религий (*le christianisme*).
 
@@ -4164,11 +4244,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Je parle français. Un Français parle français.* — **строчные** для языка и прилагательного, **заглавная** для жителя.
 
-### Перенос слов
+### Перенос слов {level=B1}
 
 Переносят по слогам: *com-mu-ni-ca-tion, bon-jour, ap-por-ter.* Нельзя оставлять одну букву в конце или начале строки: слова *école, ici* не переносят. Примеры переноса: *su-jet, in-té-res-sant.*
 
-### Знаки препинания
+### Знаки препинания {level=B1}
 
 | Знак | Правило | Пример |
 |---|---|---|
@@ -4182,7 +4262,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 В квебекской типографике по рекомендациям OQLF перед *?* и *!* пробела **нет**, а перед *:* он есть. Следуйте стандарту того издания, для которого пишете.
 
-### Реформа орфографии 1990
+### Реформа орфографии 1990 {level=B2}
 
 В 1990 году Académie française рекомендовала упрощения; они **признаны**, но не обязательны:
 
@@ -4196,11 +4276,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Во Франции школьное обучение теперь использует **обе** формы. Читайте обе, пишите **как в вашей организации** (в официальных документах — традиционную).
 
-### Квебекская орфография и OQLF
+### Квебекская орфография и OQLF {level=B2}
 
 Квебекская норма совпадает с французской, но: **феминизация** названий (*une professeure*), **заимствования**: *courriel, clavardage, fin de semaine, stationnement, dépanneur, magasiner, balado* (подкаст). **Англицизмы** отвергаются (*le fun, un parking, un week-end* не рекомендуются).
 
-### Частые ошибки
+### Частые ошибки {level=B1}
 
 | Ошибка | Правильно |
 |---|---|
@@ -4233,7 +4313,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Омофоны** — слова, которые звучат одинаково, но пишутся по-разному и значат разное. Во французском их очень много; выбор слова на письме — одна из главных трудностей.
 
-### Короткие слова
+### Короткие слова {level=A2}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -4261,7 +4341,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | ***quelque / quel que*** | *quelque* = несколько, около; *quel que* = какой бы ни | *quelques jours. Quel que soit…* |
 | ***quoique / quoi que*** | *quoique* = хотя; *quoi que* = что бы ни | *Quoiqu'il soit… Quoi que tu dises…* |
 
-### Парные слова
+### Парные слова {level=B1}
 
 | Пара | Значения |
 |---|---|
@@ -4288,7 +4368,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *du / dû* | из / должный |
 | *jeune / jeûne* | молодой / пост |
 
-### Окончания глагола
+### Окончания глагола {level=A2}
 
 | Окончание | Различие |
 |---|---|
@@ -4297,14 +4377,14 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *-s / -x / -t / -d* (*je prends, il prend, tu veux, il veut*) | *je / tu* — *-s / -x*; *il* — *-t / -d* |
 | *-ent* | *ils parlent* — *-ent* не читается |
 
-### Метод замены
+### Метод замены {level=A2}
 
 1. **Замените на форму другого рода / лица / времени:** *a / à* → *avait*; *est / et* → *était*.
 2. **Задайте вопрос:** *quel / qu'elle* → *quelle (какая)*.
 3. **Замените на другое слово той же группы:** *ces / ses* → *ces livres* (эти) / *mes livres* (мои; значит, *ses*).
 4. **Прочтите вслух** с интонацией.
 
-### Квебек
+### Квебек {level=B2}
 
 Омофонов столько же, но **произношение различает** некоторые пары, которые во Франции совпадают (*brun / brin*, *patte / pâte*) — в Квебеке разные звуки; слитные омофоны (*sa / ça*) — те же.
 
@@ -4325,7 +4405,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 **Потренироваться:** числа, их написание и даты — [drills.f-y.name/fr/nombres](https://drills.f-y.name/fr/nombres).
 :::
 
-### Основные числительные
+### Основные числительные {level=A1}
 
 | Число | Французский | Заметки |
 |---|---|---|
@@ -4355,7 +4435,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | 1 000 000 | *un million* | сущ.: *un million d'euros* |
 | 1 000 000 000 | *un milliard* | |
 
-### Правила написания
+### Правила написания {level=A2}
 
 | Правило | Пример |
 |---|---|
@@ -4369,11 +4449,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Проверка для *vingt / cent*:** *-s* ставится, только если число умножается (80 = 4 × 20, 200 = 2 × 100) и после него нет другого числа: *quatre-vingts, deux cents*; но *quatre-vingt-trois, deux cent cinquante*. *Mille* всегда без *-s*.
 
-### Произношение
+### Произношение {level=A1}
 
 *Cinq, six, sept, huit, neuf, dix:* перед согласной конечная согласная часто **не читается** (*cinq livres* [sɛ̃ livʁ], *six livres* [si livʁ], *dix livres* [di livʁ]), перед гласной — читается с liaison (*six ans* [sizɑ̃], *dix heures* [dizœʁ]), в конце — читается полностью (*Il en a six.* [sis]). *Huit* всегда [ɥit]; *neuf ans, neuf heures* [nœvɑ̃, nœvœʁ].
 
-### Количество и неопределённые числительные
+### Количество и неопределённые числительные {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4392,7 +4472,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *La plupart des gens sont gentils* — глагол во мн. ч.; *un grand nombre de* — мн. ч.; *une majorité de* — по смыслу.
 
-### Деньги и цены
+### Деньги и цены {level=A1}
 
 | Что | Пример |
 |---|---|
@@ -4403,15 +4483,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Разговорные** | *un sou* (мелочь), *une balle* (франк; устар.) |
 | **Скидка** | *Il y a une réduction de dix pour cent.* |
 
-### Десятичные, проценты, дроби
+### Десятичные, проценты, дроби {level=A2}
 
 *3,5* — *trois virgule cinq* (**запятая**, а не точка!); *0,75* — *zéro virgule soixante-quinze*; *10 %* — *dix pour cent*; *1/2* — *un demi / la moitié*; *1/3* — *un tiers*; *1/4* — *un quart*; *3/4* — *trois quarts*. **Тысячные разделяют пробелом**: *1 000 000* (не точкой / запятой). Подробнее — раздел 47.
 
-### Номера телефонов
+### Номера телефонов {level=A1}
 
 Французский номер: **10 цифр парами**: *06 12 34 56 78* — *zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit*. Квебек — по североамериканской системе: *514-555-1234* — *cinq-un-quatre, cinq-cinq-cinq, un-deux-trois-quatre*.
 
-### Согласование с количеством
+### Согласование с количеством {level=B1}
 
 *Beaucoup de gens sont venus. Peu de personnes savent. Un grand nombre de touristes sont arrivés.* — глагол во мн. ч. *La moitié des étudiants est / sont partis.* — оба. **Подлежащее — числительное:** *Trois sur dix ont répondu.* **Mille / cent + существительное:** *Cent personnes ont signé.*
 
@@ -4429,7 +4509,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 **Потренироваться:** порядковые числительные и даты — [drills.f-y.name/fr/nombres](https://drills.f-y.name/fr/nombres).
 :::
 
-### Образование
+### Образование {level=A2}
 
 Порядковые = количественное + **-ième**: *deux → deuxième, trois → troisième, vingt → vingtième.* Исключения: *un → premier / première*; *deux → deuxième* или *second / seconde* (если только два); *cinq → cinquième* (+*u*); *neuf → neuvième* (*f → v*); *onze → onzième* (*e* отпадает); *quatre → quatrième*.
 
@@ -4455,19 +4535,19 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | 101 | *cent unième* | *101e* |
 | 1000 | *millième* | *1000e* |
 
-### Second или deuxième
+### Second или deuxième {level=B1}
 
 *Second* — когда **только два** или второй из **двух**: *la Seconde Guerre mondiale* (хотя было больше двух; традиция), *en seconde classe*. *Deuxième* — в серии из многих. В современной речи *deuxième* **шире**, *second* — книжнее.
 
-### Сокращения
+### Сокращения {level=A2}
 
 *1er* (мужской), *1re* (женский); остальные — *2e, 3e, 4e…* (современная норма); *2ème* также встречается, но не рекомендуется. *XXIe siècle* (римские + *e*): *le XXIe siècle* — XXI век.
 
-### Века
+### Века {level=A2}
 
 *le XXIe siècle* = *le vingt et unième siècle*; *au XVIe siècle* = *au seizième siècle*. *Au début / à la fin du siècle.* *Dans les années vingt / quatre-vingt-dix.* *Au 19e siècle* (цифрами: *19e siècle*).
 
-### Даты
+### Даты {level=A2}
 
 | Что | Как |
 |---|---|
@@ -4479,15 +4559,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Le 1er mai* читается *le premier mai*; остальные — *le deux mai, le trois mai…* **Не** *le deuxième mai*.
 
-### Короли, папы, номера
+### Короли, папы, номера {level=A2}
 
 *Louis XIV* — *Louis quatorze*; *Henri IV* — *Henri quatre*; *Napoléon Ier* — *Napoléon premier*; *François Ier* — *François premier*; *Jean-Paul II* — *Jean-Paul deux*. Короли и императоры — **количественные**, кроме **premier**.
 
-### Этажи, ряды, номера
+### Этажи, ряды, номера {level=A2}
 
 *Le premier étage* (второй по-русски; раздел 35), *la première rue à gauche, la deuxième porte, au troisième rang, le dixième arrondissement (le 10e)*. Парижские районы: *Paris 5e* (*Paris cinquième*).
 
-### Порядок и классификация
+### Порядок и классификация {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -4510,7 +4590,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 47. Дроби, кратные и приблизительные числительные {#дроби-и-кратные}
 
-### Дроби
+### Дроби {level=A2}
 
 | Дробь | Французский |
 |---|---|
@@ -4529,11 +4609,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Un demi* — существительное (*un demi de bière* — полкружки пива); *demi-* — приставка (*une demi-heure, un demi-kilo*); *et demi* — после существительного (*une heure et demie, un kilo et demi*). *Demi* **согласуется** только после существительного: *une heure et demie* (ж.), *deux heures et demie*. Перед существительным **не** меняется: *une demi-heure*, *une demi-bouteille*.
 
-### Половина, треть и т. д. в речи
+### Половина, треть и т. д. в речи {level=A2}
 
 *La moitié des gens… — Половина людей…* *Un tiers des élèves sont étrangers. — Треть учеников — иностранцы.* *Les trois quarts du temps. — Три четверти времени.* *Au quart de tour — с пол-оборота.* *Les deux tiers de la population.* Глагол может стоять и в ед., и во мн. ч.
 
-### Кратные
+### Кратные {level=B1}
 
 | Что | Французский | Пример |
 |---|---|---|
@@ -4551,11 +4631,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **по два** | *deux par deux* | |
 | **раз, дважды, трижды** | *une fois, deux fois, trois fois* | *Une fois par jour.* |
 
-### Совокупности
+### Совокупности {level=B1}
 
 *Une paire* (пара: *une paire de chaussures / de gants*), *un couple* (супружеская пара), *un duo, un trio, un quatuor* (музыка), *un jumeau / une jumelle* (близнец). *Une douzaine d'œufs* — дюжина яиц, *une quinzaine de jours* — пятнадцать дней (две недели), *une huitaine* — неделя (8 дней), *une vingtaine, une trentaine…* Для возраста: *la trentaine, la quarantaine.* *Il a la quarantaine.* — Ему около сорока.
 
-### Приблизительное
+### Приблизительное {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4572,11 +4652,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | ***presque*** | почти | *presque dix euros* |
 | ***tout au plus / au plus*** | самое большее | |
 
-### Проценты, доли, пропорции
+### Проценты, доли, пропорции {level=B1}
 
 *10 %* — *dix pour cent*; *Il y a 20 % de réduction.* *Un sur trois* — каждый третий: *un Français sur trois.* *Pour mille* (‰) — *pour mille*. *Un pour cent* — один процент. **С числом (процентом)** глагол согласуется по существительному: *20 % des gens sont d'accord.*
 
-### Единицы измерения
+### Единицы измерения {level=A2}
 
 | Единица | Пример |
 |---|---|
@@ -4591,7 +4671,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Un kilo et demi, deux kilos et demi.* *Une livre* во Франции = 500 г; в Квебеке *une livre* — фунт (454 г); там для роста и веса в быту иногда называют *pieds, pouces, livres*; температура везде в градусах Цельсия.
 
-### Вычисления
+### Вычисления {level=B1}
 
 *Deux et deux font quatre. Deux plus deux égalent quatre. Trois moins un égale deux. Quatre multiplié par deux égale huit. Six divisé par deux égale trois.* *Deux fois deux, quatre.* *Le carré de trois est neuf.* *La racine carrée de neuf est trois.* *Dix pour cent de cent, c'est dix.*
 
@@ -4605,7 +4685,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 48. Время, даты и числа в жизни {#время-даты-числа}
 
-### Который час?
+### Который час? {level=A1}
 
 *Quelle heure est-il? / Vous avez l'heure? / Il est quelle heure?*
 
@@ -4628,17 +4708,17 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **24-часовой формат** используется в расписаниях, на вокзалах, в официальных сообщениях: *Le train part à dix-huit heures trente.* В разговоре часто 12-часовой: *Il est six heures et demie du soir.*
 
-### Даты
+### Даты {level=A1}
 
 *Quelle est la date? / On est le combien? — On est le 14 (quatorze).* *C'est le lundi 14 juillet.* *Aujourd'hui, c'est le premier mai.* *Né(e) le 3 mars 1990.* *Du 5 au 10 août.* *Entre le 1er et le 15.*
 
 **Формат:** во Франции **день / месяц / год** (*14/07/2025*); в Квебеке — по стандарту ISO (*2025-07-14*) или день-месяц-год. Не путать с американским месяц-день-год.
 
-### Дни, месяцы, времена года
+### Дни, месяцы, времена года {level=A1}
 
 См. раздел 36. *Le lundi* — каждый понедельник. *Lundi* — этот понедельник. *En semaine / le week-end.* *Un jour férié* — праздничный день. *Un pont* — «мост» (выходные + мост). *Les vacances scolaires* — школьные каникулы.
 
-### Праздники
+### Праздники {level=A2}
 
 | Дата | Название |
 |---|---|
@@ -4655,23 +4735,23 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | 24 июня | *la Saint-Jean-Baptiste* (Квебек) |
 | 1 июля | *la Fête du Canada* / *le jour du déménagement* (Квебек) |
 
-### Возраст
+### Возраст {level=A1}
 
 *J'ai trente ans. Il a l'âge de raison. Quel âge as-tu? — J'ai vingt ans.* *Il a la quarantaine.* *Un homme d'une cinquantaine d'années.* *Elle est âgée de soixante ans.* *À vingt ans, j'étais étudiant.* *Un bébé de trois mois.* *Avoir vingt ans de moins que lui.*
 
-### Адреса, телефоны, номера
+### Адреса, телефоны, номера {level=A2}
 
 *J'habite au 12, rue de la Paix, 75002 Paris.* *Au douze, rue de la Paix.* *Code postal: soixante-quinze mille deux (75002).* *Mon numéro: zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.* **Квебек:** *Mon numéro: cinq-un-quatre, cinq-cinq-cinq, un-deux-trois-quatre.* *Le numéro de téléphone, le numéro de carte, le code.* *Le 112* (единый европейский экстренный номер), *le 15* (SAMU), *le 17* (полиция), *le 18* (пожарные), *le 911* (Квебек).
 
-### Размеры, измерения, вес
+### Размеры, измерения, вес {level=A2}
 
 *Je mesure un mètre soixante-dix* (1,70 м). *Je pèse soixante-dix kilos.* *Une chambre de douze mètres carrés.* *Il fait vingt degrés.* *À dix kilomètres d'ici.* *Taille* (одежды) *38 / 40 / M*; *pointure* (обуви) *42*.
 
-### Цены и деньги
+### Цены и деньги {level=A1}
 
 *Ça coûte dix euros. Ça fait cinquante euros. C'est combien? Ça coûte cher / pas cher. C'est gratuit. Remise de vingt pour cent. Soldes.* *Un euro, un centime, un dollar, un cent / un sou (Квебек).* *Vous payez par carte ou en espèces?* *Je voudrais payer par carte.* *Garder la monnaie.* *Rendre la monnaie.* *Laisser un pourboire* (чаевые; в Квебеке и Канаде принято оставлять около 15 %, во Франции чаевые уже входят в счёт и добавляют по желанию).
 
-### Частота и количество
+### Частота и количество {level=A2}
 
 *Une fois par jour / par semaine / par mois / par an.* *Deux fois par jour.* *Tous les jours / tous les deux jours.* *Chaque lundi.* *Une fois sur deux.* *Toutes les heures.* *Souvent, parfois, jamais.* *Un jour sur deux.*
 
@@ -4689,7 +4769,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 «Единого французского» как одного стандарта нет: во Франции, Канаде, Бельгии, Швейцарии и Африке грамматика почти одинакова, а различия касаются прежде всего **лексики, произношения, числительных и форм обращения**. Раздел даёт карту; о Квебеке подробнее — в разделе 50. Выберите один вариант для речи и учитесь понимать остальные на слух.
 
-### Где говорят по-французски
+### Где говорят по-французски {level=B1}
 
 | Регион | Статус и особенности |
 |---|---|
@@ -4701,7 +4781,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Африка** | Западная и Центральная Африка (Сенегал, Кот-д'Ивуар, Конго, Камерун), Магриб (Алжир, Тунис, Марокко) |
 | **Карибский регион, острова** | Гаити, Мартиника, Гваделупа, Реюньон, Маврикий |
 
-### Числительные: 70, 80, 90
+### Числительные: 70, 80, 90 {level=B1}
 
 | Число | Франция | Бельгия | Швейцария | Квебек |
 |---|---|---|---|---|
@@ -4709,7 +4789,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | 80 | *quatre-vingts* | *quatre-vingts* | *huitante* (в части кантонов) / *quatre-vingts* | *quatre-vingts* |
 | 90 | *quatre-vingt-dix* | *nonante* | *nonante* | *quatre-vingt-dix* |
 
-### Еда и повседневная жизнь
+### Еда и повседневная жизнь {level=B1}
 
 | Значение | Франция | Квебек | Бельгия / Швейцария |
 |---|---|---|---|
@@ -4728,11 +4808,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Названия приёмов пищи — самая частая причина недоразумений: приглашение на *dîner* во Франции — вечером, в Квебеке и Бельгии — днём. Уточняйте время.
 
-### Формы обращения
+### Формы обращения {level=B1}
 
 *Tu / vous* по ситуации см. раздел 41. Приветствие *Salut!* и *Bonjour* понятны везде. В ответ на «спасибо» во Франции — *De rien / Je vous en prie*, в Квебеке — **Bienvenue!** (калька с английского *you're welcome*; во Франции звучит странно). Бельгийцы прощаются *À tantôt* («до скорого»).
 
-### Грамматика
+### Грамматика {level=B2}
 
 Основы **одни и те же**. Региональные особенности:
 
@@ -4744,7 +4824,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *une fois* как усилитель | Бельгия | *Viens une fois ici!* — Иди-ка сюда! |
 | *ça fait que* = «поэтому» | Квебек | *Ça fait que j'ai dit non.* — Поэтому я отказался. |
 
-### Произношение
+### Произношение {level=B1}
 
 | Что | Где |
 |---|---|
@@ -4779,7 +4859,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Квебекский французский — не «искажённый» французский, а **историческая вариация**, сложившаяся с XVII века и развивавшаяся независимо. Грамматика основы такая же, но **произношение, лексика, разговорные конструкции и отношение к англицизмам** заметно отличаются. Квебек — единственная провинция Канады с французским как единственным официальным языком (закон 101 о французском языке).
 
-### Произношение
+### Произношение {level=B2}
 
 | Что | Как звучит | Пример |
 |---|---|---|
@@ -4791,7 +4871,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Для понимания полезно послушать квебекское ток-шоу или сериал: быстро привыкаешь к ритму; при общении с квебекцами не удивляйтесь *tsé* (= *tu sais*), *pis* (= *puis, et*) и *toé / moé* (= *toi / moi*).
 
-### Лексика: частые слова
+### Лексика: частые слова {level=B1}
 
 | Квебек | Франция | Значение |
 |---|---|---|
@@ -4835,7 +4915,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *un breuvage* | *une boisson* | напиток |
 | *une liqueur* | *un soda* | газировка |
 
-### Англицизмы и OQLF
+### Англицизмы и OQLF {level=B2}
 
 Квебек борется с англицизмами через **Office québécois de la langue française (OQLF)**: рекомендуются французские замены. Но многие англицизмы живут в речи.
 
@@ -4851,7 +4931,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *shopping* | *magasinage* | покупки |
 | *fun* (разг.) | *amusant, plaisir* | весело |
 
-### Tu / vous, вопросы, отрицание
+### Tu / vous, вопросы, отрицание {level=B2}
 
 | Что | Квебек |
 |---|---|
@@ -4860,7 +4940,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Вопросы с *quossé*** | *Quossé tu fais?* — Что ты делаешь? (*qu'est-ce que tu fais*) |
 | **Отрицание** | пропуск *ne* почти всегда: *J'sais pas. Il vient pas.* |
 
-### Разговорные конструкции и формы
+### Разговорные конструкции и формы {level=B2}
 
 | Что | Пример и перевод |
 |---|---|
@@ -4875,7 +4955,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *Tsé* | *Tsé, c'est correct.* — Знаешь, нормально. |
 | *Faque* (*ça fait que*) | *Faque j'ai dit non.* |
 
-### Культура и этикет
+### Культура и этикет {level=B1}
 
 - **Чаевые:** в ресторанах принято оставлять около 15 %.
 - **Приветствие:** *Bonjour!* (в магазине) или *Bonjour-Hi!* (в Монреале, двуязычно).
@@ -4884,7 +4964,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - **Еда:** *poutine, tourtière, tarte au sucre, sirop d'érable, bagel de Montréal, smoked meat.*
 - **Правила:** *Loi 101* — вывески на французском, обучение детей иммигрантов на французском.
 
-### Нормативный французский и разговорный в Квебеке
+### Нормативный французский и разговорный в Квебеке {level=B2}
 
 В Квебеке чёткая граница: **в письме и в официальной речи** — стандартный французский (с квебекской лексикой), **в разговоре** — вариация. Школы и СМИ используют нормативный; дома и с друзьями — разговорный. Многие слова (*magasiner, courriel*) вошли и в письменную норму.
 
@@ -4909,11 +4989,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 51. Галлицизмы и идиомы по темам {#идиомы}
 
+::: {.drill}
+**Потренироваться:** узнать идиому и вставить слово — [drills.f-y.name/fr/idiomes](https://drills.f-y.name/fr/idiomes).
+:::
+
 ### Что это
 
 Идиомы — устойчивые выражения, смысл которых **нельзя вывести из слов**. Их нужно учить целиком. Таблицы ниже сгруппированы по темам: для каждого — буквальный смысл, настоящий смысл и русский аналог.
 
-### Еда
+### Еда {level=B2}
 
 | Выражение | Буквально | Значение | Русский аналог |
 |---|---|---|---|
@@ -4936,7 +5020,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *ramener sa fraise* | принести клубнику | лезть вперёд | высовываться |
 | *en faire tout un fromage* | сделать из этого сыр | раздувать из мухи слона | |
 
-### Деньги
+### Деньги {level=B2}
 
 | Выражение | Значение | Русский аналог |
 |---|---|---|
@@ -4953,7 +5037,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *les fins de mois sont difficiles* | к концу месяца туго | |
 | *faire des économies* | экономить | |
 
-### Работа и усилия
+### Работа и усилия {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -4972,7 +5056,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *être au chômage* | быть безработным |
 | *prendre un congé / des vacances* | взять отпуск |
 
-### Тело и состояние
+### Тело и состояние {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -4993,7 +5077,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *avoir le trac* | волноваться (на сцене, перед экзаменом) |
 | *être sur les rotules* | валиться с ног |
 
-### Животные
+### Животные {level=B2}
 
 | Выражение | Значение | Русский аналог |
 |---|---|---|
@@ -5017,7 +5101,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *le chat parti, les souris dansent* | кот из дому — мыши в пляс | |
 | *un froid de loup* | страшный холод | |
 
-### Цвета
+### Цвета {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5036,7 +5120,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *être dans le rouge* | быть в минусе (на счёте) |
 | *donner le feu vert* | дать зелёный свет |
 
-### Погода, время, природа
+### Погода, время, природа {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5055,7 +5139,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *du jour au lendemain* | вдруг, внезапно |
 | *sur le pouce* | на скорую руку |
 
-### Действие и общение
+### Действие и общение {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5082,7 +5166,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *un coup de fil* | телефонный звонок |
 | *un coup de chance* | удача |
 
-### Пословицы
+### Пословицы {level=B2}
 
 | Пословица | Значение |
 |---|---|
@@ -5102,7 +5186,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *Tout vient à point à qui sait attendre.* | Терпение вознаграждается. |
 | *Les petits ruisseaux font les grandes rivières.* | С миру по нитке. |
 
-### Квебекские выражения
+### Квебекские выражения {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5132,7 +5216,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 Во французском **большая разница между письменной (учебной) и разговорной нормой**. Учебник учит *Je ne sais pas. Il n'y a pas de problème. Nous allons au cinéma.* В живой речи: *Chais pas. Y a pas de problème. On va au cinéma.* Это не «неправильный» французский, а **нормальный** устный регистр (*français familier*). Для понимания его нужно знать, для речи — выбирать по ситуации.
 
-### Пропуск *ne*
+### Пропуск *ne* {level=B1}
 
 | Учебник | Разговор |
 |---|---|
@@ -5145,7 +5229,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Ne* пропускается в большинстве разговорных ситуаций; в письме и на экзамене нужен.
 
-### Местоимения: tu, il, ils, on
+### Местоимения: tu, il, ils, on {level=B1}
 
 | Что | Пример |
 |---|---|
@@ -5157,7 +5241,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | ***il y a* → *y a*** | *Y a quelqu'un?* |
 | ***il faut* → *faut*** | *Faut pas pleurer.* |
 
-### Сокращения и слияния
+### Сокращения и слияния {level=B1}
 
 | Письменное | Разговорное |
 |---|---|
@@ -5174,30 +5258,30 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *je voudrais* | *j'voudrais* |
 | *un petit peu* | *un p'tit peu* |
 
-### Вопросы без инверсии
+### Вопросы без инверсии {level=B1}
 
 *Tu viens? / Tu viens où? / Où tu vas? / Tu fais quoi? / C'est qui? / Tu veux quoi?* Инверсия (*Où vas-tu? Que veux-tu?*) звучит книжно и в разговоре встречается редко.
 
-### Расчленённые фразы
+### Расчленённые фразы {level=B2}
 
 *Moi, je… / Toi, tu… / Paul, il… / Ce livre, je l'ai lu. / Il est beau, ton frère.* (раздел 20). В разговоре это основной способ построить фразу.
 
-### Que и ça
+### Que и ça {level=B1}
 
 *Que* как многофункциональный союз: *Si tu veux et que tu peux, … / Quand il vient et qu'il dit…* *Ça* вместо *cela*: *Ça marche? Ça me plaît. Je sais pas ça.*
 
-### Лексика и регистры
+### Лексика и регистры {level=B2}
 
 | Регистр | Пример | Значение |
 |---|---|---|
 | **Нейтральный** | *voiture, manger, argent, travail, très, beaucoup* | машина, есть, деньги, работа |
 | **Familier** (разг.) | *bagnole, bouffer, fric, boulot, super, vachement* | |
 | **Populaire / argot** | *caisse, becqueter, thune, taf, ouf, relou* | |
-| **Vulgaire** | *putain, merde, con, chier* | см. раздел 58 |
+| **Vulgaire** | *putain, merde, con, chier* | см. раздел 62 |
 | **Soutenu / formel** | *automobile, se restaurer, argent, emploi, extrêmement* | |
 | **Littéraire** | *naguère, destrier* | давно, боевой конь |
 
-### Региональные особенности
+### Региональные особенности {level=B2}
 
 | Регион | Пример |
 |---|---|
@@ -5206,7 +5290,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Бельгия** | *Une fois, savoir, septante, nonante, tantôt* |
 | **Швейцария** | *Septante, huitante, nonante, ça joue, natel* |
 
-### Транскрибированные образцы речи
+### Транскрибированные образцы речи {level=B2}
 
 **Разговор в кафе (Франция):**
 
@@ -5241,9 +5325,13 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 53. Живая речь по ситуациям {#живая-речь}
 
+::: {.drill}
+**Потренироваться:** короткие диалоги — выбрать уместный ответ — [drills.f-y.name/fr/dialogues](https://drills.f-y.name/fr/dialogues).
+:::
+
 В разделе — готовые фразы для типичных ситуаций. Регистр по умолчанию нейтральный, с пометкой [разг.] для разговорного. Квебекские варианты отмечены.
 
-### Знакомство
+### Знакомство {level=A1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5265,7 +5353,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Как пишется? | *Comment ça s'écrit?* |
 | Вы можете написать? | *Pouvez-vous l'écrire, s'il vous plaît?* |
 
-### В магазине
+### В магазине {level=A1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5288,7 +5376,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | До свидания | *Merci, au revoir, bonne journée.* |
 
 
-### Одежда: размер, примерка, возврат
+### Одежда: размер, примерка, возврат {level=A2}
 
 Размер одежды — *la taille*, размер обуви — *la pointure*. Французские размеры не совпадают ни с российскими, ни с немецкими, поэтому надёжнее смотреть таблицу размеров (*le guide des tailles*).
 
@@ -5300,7 +5388,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *On ne rembourse pas, mais on peut vous faire un avoir.* — Деньги не возвращаем, но можем выдать ваучер. *Un avoir* — купон на эту сумму в том же магазине. Возвращать деньги за вещь без брака магазин по закону не обязан.
 - *Les soldes* — распродажа: зимняя с января, летняя с конца июня; даты одни для всей страны.
 
-### В кафе и ресторане
+### В кафе и ресторане {level=A1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5322,7 +5410,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Не слишком острое | *Pas trop épicé, s'il vous plaît.* |
 
 
-### Еда по часам, formule и счёт
+### Еда по часам, formule и счёт {level=A2}
 
 Во Франции едят по часам строже, чем в России: кухня ресторана обычно работает с 12 до 14 и с 19 до 22, а в промежутке горячего может не быть. Часы примерные.
 
@@ -5351,7 +5439,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *On partage l'addition?* — Разделим счёт? *Chacun paie sa part.* — Каждый платит за себя.
 - *C'est moi qui invite. / Je t'invite.* — Я угощаю. *C'est ma tournée.* — Этот круг напитков за мной.
 
-### Транспорт
+### Транспорт {level=A2}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5371,7 +5459,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Далеко? | *C'est loin d'ici? / C'est à combien de minutes à pied?* |
 | Прямо, налево, направо | *Tout droit. À gauche. À droite.* |
 
-### Гостиница и жильё
+### Гостиница и жильё {level=B1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5385,7 +5473,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Ключ | *J'ai oublié ma clé. / La clé, s'il vous plaît.* |
 | Аренда | *Je cherche un appartement à louer. Le loyer, les charges.* |
 
-### На работе
+### На работе {level=B1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5402,7 +5490,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Коллега | *un collègue / une collègue* |
 | Начальник | *le patron / la patronne, le chef, le/la responsable* |
 
-### У врача
+### У врача {level=B1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5418,7 +5506,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Скорая | *Appelez une ambulance! Au secours!* (Франция: *le 15*, Квебек: *le 911*) |
 | Страховка | *Je suis assuré(e). Voici ma carte d'assurance.* |
 
-### Телефон и сообщения
+### Телефон и сообщения {level=B1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5435,7 +5523,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Написать позже | *On s'écrit plus tard.* |
 | До связи | *À plus! On se tient au courant.* |
 
-### Учреждения и документы
+### Учреждения и документы {level=B1}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5466,11 +5554,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Подтверждение факта.** *Est-ce que cela suffit comme justificatif de paiement ?* — Подойдёт ли это как подтверждение оплаты?
 
-### Помощь и срочные ситуации
+### Помощь и срочные ситуации {level=B1}
 
 *Au secours! À l'aide! Au feu! Police! Appelez la police! J'ai perdu mon passeport. On m'a volé mon sac. Je suis blessé(e). Il y a eu un accident. Appelez un médecin! Où est l'hôpital?*
 
-### Если не понимаешь
+### Если не понимаешь {level=A2}
 
 | Ситуация | Фраза и перевод |
 |---|---|
@@ -5488,13 +5576,13 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ## 54. Реакции, согласие и мнение {#реакции-и-мнение}
 
-### Как привлечь внимание и выразить эмоцию
+### Как привлечь внимание и выразить эмоцию {level=A2}
 
 Первой репликой начинают разговор. В двух следующих по интонации и продолжению фразы слышно, радуется говорящий или досадует.
 
 *Écoute, j’ai une idée.* — Слушай, у меня идея. *Oh là là, c’est génial !* — Ух ты, как здорово! *Oh là là, encore de la pluie !* — Ну вот, опять дождь!
 
-### Частицы и междометия
+### Частицы и междометия {level=B1}
 
 Во французской речи много коротких слов, которые выражают реакцию, согласие, сомнение. Они не переводятся буквально; их нужно знать по контексту.
 
@@ -5528,7 +5616,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | ***bien sûr*** | конечно | |
 | ***évidemment*** | разумеется | |
 
-### Согласие и несогласие
+### Согласие и несогласие {level=A2}
 
 | Что | Слова |
 |---|---|
@@ -5540,7 +5628,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Возражение (вежливое)** | *Je ne suis pas d'accord. Je vois les choses autrement. Oui, mais…* |
 | **Отказ** | *Non, merci. Ça ne m'intéresse pas. Désolé, je ne peux pas.* |
 
-### Мнение
+### Мнение {level=B1}
 
 | Что | Фраза |
 |---|---|
@@ -5553,11 +5641,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Сочувствие** | *Désolé(e). Le pauvre. Ça arrive. Courage. Je comprends.* |
 | **Радость** | *Super! Génial! Bravo! Félicitations! Chouette! Tant mieux!* |
 
-### Утверждение, вопрос, подтверждение
+### Утверждение, вопрос, подтверждение {level=B1}
 
 *Ah bon? / C'est vrai? / Vraiment? / Sérieux? / T'es sûr(e)? / Sans blague? / Pour de vrai?* — «Правда?» с разными оттенками. *N'est-ce pas? / Non? / Hein? / Pas vrai? / Tu vois?* — «Не так ли?» *Je vois. Ah, d'accord. Ah oui. Ah bon.* — «Понятно».
 
-### Квебекский вариант
+### Квебекский вариант {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5572,13 +5660,49 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | ***pantoute*** | совсем нет |
 | ***ah ben*** | ну вот |
 
-### Поддержка разговора
+### Поддержка разговора {level=B1}
 
 *Oui, oui. Ah oui? Et alors? Et après? Continue! Vas-y! Raconte! Comment ça? Mais encore? C'est-à-dire?* — вставные слова, которые показывают «слушаю».
 
-### Вежливость в несогласии
+### Вежливость в несогласии {level=B2}
 
 *Je ne suis pas tout à fait d'accord. Je vois ce que vous voulez dire, mais… Oui, c'est vrai, mais d'un autre côté… Vous avez raison, cependant…* Прямое *Non!* — резко; лучше смягчить.
+
+### Извиниться и пожалеть о сделанном {#извинения-и-сожаление level=B1}
+
+::: {.drill}
+**Потренироваться:** извинения и сожаление о прошлом — [drills.f-y.name/fr/excuses](https://drills.f-y.name/fr/excuses).
+:::
+
+| Фраза | Когда говорят | Пример и перевод |
+|---|---|---|
+| **Pardon.** | мелкая неловкость, пройти, переспросить | *Pardon, je descends ici.* — Извините, я здесь выхожу. |
+| **Excuse-moi.** / **Excusez-moi.** | обращение или извинение: «ты», «вы» | *Excusez-moi, cette place est libre?* — Извините, это место свободно? |
+| **Désolé(e).** | жаль: своя вина или отказ | *Désolée, il n'y a plus de billets.* — Мне жаль, билетов больше нет. |
+| **Je suis vraiment navré(e).** | серьёзно и вежливо | *Je suis navré de ce retard.* — Мне очень жаль, что я опоздал. |
+| **Je vous présente mes excuses.** | официально | *Nous vous présentons nos excuses pour cette erreur.* — Приносим извинения за эту ошибку. |
+
+*Je m'excuse* в речи обычно, но многие считают это невежливым: буквально «я себя извиняю».
+
+**Назвать причину:**
+
+| Модель | Пример и перевод |
+|---|---|
+| **désolé pour / de + существительное** | *Désolé pour le retard.* — Извини за опоздание. |
+| **désolé de + инфинитив** | *Désolé de vous déranger.* — Извините, что беспокою. |
+| **pardon de + инфинитив** | *Pardon de t'avoir fait attendre.* — Прости, что заставил тебя ждать. |
+| **je suis désolé que + subjonctif** | *Je suis désolé que tu ne puisses pas venir.* — Жаль, что ты не сможешь прийти. |
+
+**Пожалеть о прошлом:**
+
+- *Je regrette de l'avoir vendu.* — Я жалею, что продал его.
+- *J'aurais dû t'écouter.* — Надо было тебя послушать.
+- *Je n'aurais pas dû lui dire ça.* — Зря я ему это сказал.
+- *Si seulement j'avais su!* — Если бы я только знал!
+- *Si j'avais su, je serais resté chez moi.* — Знал бы — остался бы дома.
+- *J'ai eu tort de partir.* — Я зря ушёл.
+
+**Ответить на извинение:** *Ce n'est pas grave.* — Ничего страшного. *Ce n'est rien.* — Пустяки. *Il n'y a pas de mal.* — Ничего страшного (когда задели). *Ne t'en fais pas.* — Не переживай.
 
 ### Сравнение с другими языками
 
@@ -5588,9 +5712,340 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 55. Погода, место, время: разговорные формулы {#место-время-погода}
+## 55. Просьбы, советы, обещания и упрёки {#просьбы-и-советы}
 
-### Погода
+::: {.drill}
+**Потренироваться:** попросить, посоветовать, пообещать, упрекнуть — [drills.f-y.name/fr/demandes](https://drills.f-y.name/fr/demandes).
+:::
+
+### Попросить {#попросить level=A2}
+
+| Тон | Фраза | Перевод |
+|---|---|---|
+| другу | *Tu me passes le sel?* | Передашь соль? |
+| другу, мягче | *Tu pourrais m'aider?* | Не поможешь? |
+| вежливо | *Vous pourriez répéter, s'il vous plaît?* | Не могли бы вы повторить? |
+| вежливо | *Ça vous dérangerait de baisser le son?* | Вас не затруднит сделать потише? |
+| осторожно | *Je voulais te demander un service.* | Я хотел попросить тебя об одолжении. |
+| официально | *Je vous serais reconnaissant de bien vouloir m'envoyer le formulaire.* | Буду благодарен, если вы пришлёте мне бланк. |
+
+Настоящее время с вопросом (*Tu me passes…?*) — обычная просьба к своим. В магазине и на улице к просьбе добавляют *s'il vous plaît* — «пожалуйста», а начинают с *Bonjour* — «здравствуйте»: без него просьба звучит грубо.
+
+### Спросить разрешения, разрешить, запретить {#разрешение level=A2}
+
+- *Je peux entrer?* — Можно войти?
+- *Ça vous dérange si j'ouvre la fenêtre?* — Вы не против, если я открою окно?
+- *Vas-y! / Allez-y!* — Давай! / Пожалуйста!
+- *Je t'en prie, assieds-toi.* — Пожалуйста, садись.
+- *Il vaut mieux pas.* [разг.] — Лучше не надо.
+- *C'est interdit de fumer ici.* — Здесь нельзя курить.
+- *N'y pense même pas!* — Даже не думай!
+
+### Посоветовать {#посоветовать level=B1}
+
+| Модель | Пример и перевод |
+|---|---|
+| **je te conseille de + инфинитив** | *Je te conseille de réserver.* — Советую забронировать. |
+| **tu devrais + инфинитив** | *Tu devrais te reposer un peu.* — Тебе бы немного отдохнуть. |
+| **à ta place + conditionnel** | *À ta place, je ne signerais pas.* — На твоём месте я бы не подписывал. |
+| **si j'étais toi** | *Si j'étais toi, je lui parlerais.* — На твоём месте я бы с ним поговорил. |
+| **pourquoi tu ne… pas?** | *Pourquoi tu ne l'appelles pas?* — Почему бы тебе ей не позвонить? |
+| **et si + imparfait?** | *Et si on prenait le train?* — А что, если поехать поездом? |
+| **tu ferais mieux de + инфинитив** | *Tu ferais mieux de partir plus tôt.* — Лучше бы тебе выехать пораньше. |
+
+### Предупредить и пригрозить {#предупредить level=B2}
+
+- *Fais attention à ne pas glisser!* — Осторожно, не поскользнись!
+- *Attention, il est tard.* — Имей в виду, уже поздно.
+- *Je te préviens, ce n'est pas facile.* — Предупреждаю, это нелегко.
+- *Si tu recommences, je m'en vais.* — Ещё раз так сделаешь — я уйду.
+- *Ne m'oblige pas à le répéter.* — Не заставляй меня повторять.
+- *Tu vas me le payer!* [разг.] — Ты у меня за это получишь!
+
+### Пообещать и предложить помощь {#обещания level=B1}
+
+- *C'est promis.* — Обещаю.
+- *Je te promets que ça n'arrivera plus.* — Обещаю, это больше не повторится.
+- *Je te promets de t'appeler.* — Обещаю тебе позвонить.
+- *Je m'en occupe.* — Я этим займусь.
+- *Tu peux compter sur moi.* — Можешь на меня рассчитывать.
+- *Tu veux que je t'accompagne?* — Хочешь, я тебя провожу?
+- *Je te donne un coup de main?* — Помочь тебе?
+
+### Упрекнуть {#упрёки level=B2}
+
+- *Tu aurais pu prévenir!* — Мог бы и предупредить!
+- *Tu aurais dû m'appeler.* — Тебе надо было мне позвонить.
+- *Je te l'avais bien dit.* — Я же тебе говорил.
+- *Comment as-tu pu faire ça?* — Как ты мог?
+- *C'est toujours la même chose avec toi.* — С тобой вечно одно и то же.
+- *Tu exagères!* — Ну это уже слишком!
+
+### Утешить {#утешить level=B1}
+
+- *Allez, ce n'est rien.* — Ну что ты, пустяки.
+- *Ça arrive à tout le monde.* — Со всеми бывает.
+- *Courage!* — Держись!
+- *Tu verras, ça va s'arranger.* — Вот увидишь, всё наладится.
+- *Je suis de tout cœur avec toi.* — Я всем сердцем с тобой.
+- *Toutes mes condoléances.* — Мои соболезнования.
+
+:::
+
+::: {.colloquial-section}
+
+## 56. Эмоции и настроение {#эмоции-и-настроение}
+
+::: {.drill}
+**Потренироваться:** сказать, что чувствуешь, и отреагировать — [drills.f-y.name/fr/emotions](https://drills.f-y.name/fr/emotions).
+:::
+
+### Радость и удовольствие {#радость level=B1}
+
+- *Ça me fait plaisir de te voir!* — Как приятно тебя видеть!
+- *Je suis content que tu sois là.* — Рад, что ты здесь.
+- *Je suis aux anges.* — Я на седьмом небе.
+- *J'ai hâte de partir.* — Не могу дождаться отъезда.
+- *Je suis ravi que ça te plaise.* — Очень рад, что тебе нравится.
+
+Чувство о другом человеке требует subjonctif: *je suis content que, je suis désolé que, j'ai peur que*. Если чувствует и действует один человек, нужен инфинитив: *Je suis content d'être là.* — Рад, что я здесь.
+
+### Злость и раздражение {#злость level=B1}
+
+- *Le bruit m'énerve.* — Меня раздражает шум.
+- *Ça me met en colère quand tu ne réponds pas.* — Меня злит, когда ты не отвечаешь.
+- *Je suis fâché contre toi.* — Я на тебя сержусь.
+- *Il me tape sur les nerfs.* [разг.] — Он действует мне на нервы.
+- *Ça m'agace.* — Меня это раздражает.
+- *Je suis hors de moi.* — Я вне себя.
+
+### Надоело {#надоело level=B1}
+
+- *J'en ai assez d'attendre.* — Мне надоело ждать.
+- *J'en ai marre.* [разг.] — Мне надоело.
+- *Je n'en peux plus.* — Я больше не могу.
+- *Ça suffit, arrête!* — Хватит, прекрати!
+- *Je m'ennuie à mourir.* — Я умираю со скуки.
+- *Ça me saoule.* [разг.] — Как достало.
+
+### Грусть и разочарование {#грусть level=B1}
+
+- *J'ai le cafard.* [разг.] — Мне тоскливо.
+- *J'ai le moral à zéro.* — У меня настроение на нуле.
+- *Tu me manques.* — Я по тебе скучаю.
+- *Ça m'a fait de la peine.* — Меня это расстроило.
+- *Quelle déception!* — Какое разочарование!
+- *J'ai envie de pleurer.* — Мне хочется плакать.
+
+### Страх, волнение, стыд {#страх level=B1}
+
+- *J'ai peur des chiens.* — Я боюсь собак.
+- *J'ai peur qu'il soit trop tard.* — Боюсь, что уже слишком поздно.
+- *Tu m'as fait peur!* — Ты меня напугал!
+- *J'ai le trac avant l'examen.* — Я волнуюсь перед экзаменом.
+- *J'ai honte de demander.* — Мне стыдно просить.
+- *La honte!* [разг.] — Какой позор!
+
+### Облегчение, гордость, удивление {#облегчение level=B1}
+
+- *Heureusement!* — К счастью! Слава богу!
+- *Quel soulagement!* — Какое облегчение!
+- *Je suis fier de toi.* — Я тобой горжусь.
+- *Je suis resté bouche bée.* — Я так и замер с открытым ртом.
+- *Je n'en reviens pas!* — Не могу поверить!
+
+### Спросить о настроении {#о-настроении level=A2}
+
+- *Qu'est-ce que tu as?* — Что с тобой?
+- *Ça va? Tu as l'air triste.* — Всё в порядке? Ты какой-то грустный.
+- *Qu'est-ce qui ne va pas?* — Что не так?
+- *Tu veux en parler?* — Хочешь об этом поговорить?
+
+:::
+
+::: {.colloquial-section}
+
+## 57. Как вести разговор {#вести-разговор}
+
+::: {.drill}
+**Потренироваться:** начать разговор, перебить, сменить тему, попрощаться — [drills.f-y.name/fr/conversation](https://drills.f-y.name/fr/conversation).
+:::
+
+### Начать разговор и привлечь внимание {#начать-разговор level=A2}
+
+- *Dis, tu as une minute?* — Слушай, есть минутка?
+- *Excusez-moi de vous déranger…* — Извините, что беспокою…
+- *Je peux te poser une question?* — Можно вопрос?
+- *Tu es au courant pour Paul?* — Слышал про Поля?
+- *Devine qui j'ai vu!* — Угадай, кого я видел!
+
+### Показать, что слушаешь {#слушать level=B1}
+
+- *Ah bon? Et alors?* — Да? И что?
+- *C'est vrai?* — Правда?
+- *Je vois.* — Понимаю.
+- *D'accord.* — Ясно.
+- *Et du coup?* [разг.] — И что в итоге?
+
+*Ah bon?* — это вопрос «правда?», а не «хорошо»: им отвечают и на плохую новость.
+
+### Вступить и перебить {#перебить level=B2}
+
+- *Désolé de te couper, mais…* — Извини, что перебиваю, но…
+- *Je peux dire quelque chose?* — Можно мне сказать?
+- *Attends, laisse-moi finir.* — Подожди, дай договорить.
+
+### Выиграть время и поправить себя {#выиграть-время level=B2}
+
+- *Alors, voyons…* — Так, посмотрим…
+- *Comment dire…* — Как бы это сказать…
+- *Laisse-moi réfléchir.* — Дай подумать.
+- *Je l'ai sur le bout de la langue.* — Вертится на языке.
+- *Enfin, je veux dire mardi.* — То есть я имею в виду вторник.
+- *Non, en fait, on se voit demain.* — Нет, вообще-то давай завтра.
+
+### Сменить тему и вернуться к ней {#сменить-тему level=B2}
+
+- *Au fait, comment va ta mère?* — Кстати, как твоя мама?
+- *Avant que j'oublie…* — Пока не забыл…
+- *Rien à voir, mais…* [разг.] — Не в тему, но…
+- *On en était où?* — На чём мы остановились?
+- *Pour revenir à ce que tu disais…* — Возвращаясь к тому, что ты говорил…
+
+### Проверить понимание {#понимание level=B1}
+
+- *Tu vois ce que je veux dire?* — Понимаешь, о чём я?
+- *Tu vois la place près de la gare?* — Знаешь площадь у вокзала?
+- *Qu'est-ce que tu veux dire par là?* — Что ты имеешь в виду?
+- *Comment ça?* — В каком смысле?
+- *Pardon? Vous pouvez répéter?* — Как? Повторите, пожалуйста.
+
+### Закончить разговор {#закончить-разговор level=B1}
+
+- *Bon, il faut que j'y aille.* — Ладно, мне пора.
+- *Allez, je te laisse.* — Ну всё, пойду.
+- *On s'appelle!* — Созвонимся!
+- *J'ai été ravi de discuter avec vous.* — Приятно было с вами поговорить.
+- *Passe le bonjour à tes parents!* — Привет родителям!
+
+### Один разговор целиком {#разговор-целиком level=B1}
+
+- *Dis, Claire, tu as une minute?* — Слушай, Клер, есть минутка?
+- *Oui, vas-y.* — Да, говори.
+- *Tu sais, la formation dont je te parlais? Je suis pris!* — Помнишь курсы, про которые я говорил? Меня взяли!
+- *C'est vrai? Génial! Et tu commences quand?* — Правда? Здорово! И когда начинаешь?
+- *En mars. Enfin, le premier avril, si je ne me trompe pas.* — В марте. То есть первого апреля, если не ошибаюсь.
+- *Bravo! Au fait, tu viens dîner samedi?* — Молодец! Кстати, придёшь в субботу на ужин?
+- *Avec plaisir! Bon, je file, on s'appelle.* — С удовольствием! Ну, я побежал, созвонимся.
+
+:::
+
+::: {.colloquial-section}
+
+## 58. Три регистра и образцы писем {#регистры-и-письма}
+
+### Одна мысль, три регистра {#три-регистра level=B2}
+
+| Мысль | Разговорно | Нейтрально | Официально |
+|---|---|---|---|
+| Я не понимаю | *J'y comprends rien.* | *Je ne comprends pas.* | *Ce point ne me paraît pas clair.* |
+| Подожди(те) | *Attends deux secondes.* | *Un instant, s'il vous plaît.* | *Veuillez patienter un instant.* |
+| Мне нужна помощь | *Tu me files un coup de main?* [разг.] | *Tu peux m'aider?* | *Je vous saurais gré de votre aide.* |
+| Я не приду | *Je viens pas.* | *Je ne peux pas venir.* | *Je suis au regret de ne pouvoir être présent.* |
+| Это дорого | *Ça coûte les yeux de la tête.* | *C'est très cher.* | *Le montant me semble excessif.* |
+| Я согласен | *Ça marche!* | *Je suis d'accord.* | *J'accepte votre proposition.* |
+| Позвони(те) мне | *Passe-moi un coup de fil.* | *Appelle-moi quand tu peux.* | *Vous pouvez me joindre à ce numéro.* |
+| Не работает | *C'est mort.* [разг.] | *Ça ne marche pas.* | *L'appareil est défectueux.* |
+| Извини(те) за опоздание | *Désolé, je suis à la bourre.* [разг.] | *Excuse-moi pour le retard.* | *Veuillez excuser mon retard.* |
+| Он ушёл с работы | *Il a plaqué son boulot.* [разг.] | *Il a quitté son travail.* | *Il a présenté sa démission.* |
+
+Отличается дистанция между людьми, а не смысл. Дословно: *les yeux de la tête* — «глаза из головы», *un coup de fil* — «удар провода», то есть звонок; *plaquer* — «бросить».
+
+Самая заметная черта разговорной речи — пропуск *ne*: *je viens pas* вместо *je ne viens pas* — «я не приду». На письме, даже в обычном сообщении незнакомому человеку, *ne* сохраняют.
+
+### Слова официального письма {#слова-официального-письма level=B2}
+
+| Официально | Обычно | Перевод |
+|---|---|---|
+| *solliciter* | *demander* | просить, запрашивать |
+| *ci-joint, en pièce jointe* | *avec ce mail* | во вложении |
+| *effectuer un règlement* | *payer* | произвести оплату |
+| *disposer de* | *avoir* | располагать |
+| *informer, faire part de* | *dire* | сообщить |
+| *dans les meilleurs délais* | *vite* | как можно скорее |
+| *concernant, au sujet de* | *sur* | относительно |
+| *veuillez + инфинитив* | императив | просьба сделать что-то |
+| *dans l'attente de votre réponse* | *j'attends ta réponse* | в ожидании вашего ответа |
+| *je reste à votre disposition* | *écris-moi si tu as besoin* | остаюсь в вашем распоряжении |
+
+### Жалоба в магазин или компанию {#письмо-жалоба level=B2}
+
+> **Objet:** Réclamation — commande n° 4815
+>
+> Madame, Monsieur,
+>
+> Je vous écris au sujet de la commande n° 4815, reçue le 3 mars. En ouvrant le colis, j'ai constaté que la cafetière ne fonctionnait pas.
+>
+> Vous trouverez en pièce jointe la facture et deux photos. Je vous demande de remplacer l'appareil ou de me rembourser.
+>
+> Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.
+>
+> Irina Sokolova
+
+**Перевод.** Тема: рекламация, заказ № 4815. Здравствуйте! Пишу по поводу заказа № 4815, полученного 3 марта. Открыв посылку, я обнаружила, что кофеварка не работает. Во вложении вы найдёте счёт и две фотографии. Прошу заменить прибор или вернуть деньги. В ожидании вашего ответа, с уважением, Ирина Соколова.
+
+*Madame, Monsieur* — обращение, когда имя адресата неизвестно. Ту же формулу повторяют в конце письма. В обычном электронном письме хватает *Cordialement* — «с уважением».
+
+### Письмо хозяину квартиры {#письмо-хозяину level=B1}
+
+> Bonjour Madame Lefèvre,
+>
+> Je vous écris parce qu'il n'y a plus d'eau chaude dans la cuisine depuis hier. J'ai regardé la chaudière: elle affiche une erreur. Pourriez-vous appeler un technicien? Je suis chez moi tous les jours après 17 heures.
+>
+> Je voulais aussi vous demander si je peux installer une étagère dans le salon.
+>
+> Merci beaucoup et bonne journée,
+>
+> Timur
+
+**Перевод.** Здравствуйте, госпожа Лефевр! Пишу вам, потому что со вчерашнего дня на кухне нет горячей воды. Я посмотрел котёл: он показывает ошибку. Не могли бы вы вызвать мастера? Я дома каждый день после пяти. Ещё хотел спросить, можно ли поставить в гостиной стеллаж. Большое спасибо и хорошего дня, Тимур.
+
+### Отклик на вакансию {#письмо-вакансия level=B2}
+
+> **Objet:** Candidature au poste d'assistant administratif
+>
+> Madame,
+>
+> Votre annonce pour un poste d'assistant administratif a retenu toute mon attention.
+>
+> J'ai quatre ans d'expérience dans le service client et le suivi des commandes. Je parle russe et anglais; j'ai un niveau B2 en français. Votre entreprise m'intéresse parce qu'elle travaille avec des clients de plusieurs pays.
+>
+> Vous trouverez mon CV en pièce jointe. Je serais heureux de vous rencontrer lors d'un entretien.
+>
+> Cordialement,
+>
+> Pavel Orlov
+
+**Перевод.** Тема: отклик на должность помощника администратора. Здравствуйте! Меня очень заинтересовало ваше объявление о должности помощника администратора. У меня четыре года опыта в обслуживании клиентов и сопровождении заказов. Я говорю по-русски и по-английски, мой уровень французского — B2. Ваша компания интересна мне тем, что работает с клиентами из разных стран. Моё резюме — во вложении. Буду рад встретиться с вами на собеседовании. С уважением, Павел Орлов.
+
+### Короткие сообщения {#короткие-сообщения level=A2}
+
+- *Bonjour, je vous contacte pour le vélo. Est-ce qu'il est toujours disponible?* — Здравствуйте, пишу по поводу велосипеда. Он ещё продаётся?
+- *Bonjour, auriez-vous un créneau cette semaine?* — Добрый день, есть ли у вас время на этой неделе?
+- *J'arrive dans dix minutes, désolé!* — Буду через десять минут, извини!
+- *Bien reçu, merci beaucoup.* — Получил, большое спасибо.
+- *Je confirme pour jeudi à 18 heures.* — Подтверждаю: в четверг в шесть вечера.
+- *Pardon, je me suis trompé de numéro.* — Извините, я ошибся номером.
+
+Формулы приветствия и прощания — в [разделе&nbsp;41](#вежливость).
+
+:::
+
+::: {.colloquial-section}
+
+## 59. Погода, место, время: разговорные формулы {#место-время-погода}
+
+### Погода {level=A2}
 
 | Что | Французский | Перевод |
 |---|---|---|
@@ -5619,7 +6074,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Il fait beau* и *Il fait chaud* — безличные с *il fait*; но *Il y a du soleil / du vent / du brouillard* — с *il y a*; *Il pleut, il neige* — отдельные глаголы. **Нельзя** *Il est chaud* (о погоде) — *il est chaud* означает «он горячий / горяч».
 
-### Место: где, куда, откуда
+### Место: где, куда, откуда {level=A2}
 
 | Что | Французский | Перевод |
 |---|---|---|
@@ -5640,7 +6095,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Напротив | *En face.* | |
 | Внутри, снаружи | *Dedans, dehors. À l'intérieur, à l'extérieur.* | |
 
-### Время
+### Время {level=A2}
 
 | Что | Французский | Перевод |
 |---|---|---|
@@ -5663,15 +6118,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | Быть вовремя | *Être à l'heure. Pile à l'heure.* | |
 | Который час? | *Quelle heure est-il? Il est quelle heure? Vous avez l'heure?* | |
 
-### Разговорные формулы времени
+### Разговорные формулы времени {level=A2}
 
 *Ça fait longtemps! — Давно не виделись! Quoi de neuf? — Что нового? À tout à l'heure! — До скорого! À demain! — До завтра! On se voit quand? — Когда увидимся? C'est quand? — Когда? Dans pas longtemps. — Скоро. Un de ces jours. — На днях. Une prochaine fois. — В другой раз. Ça fait un bail! — Целая вечность!* (разг.)
 
-### Здесь и сейчас в Квебеке
+### Здесь и сейчас в Квебеке {level=B2}
 
 *Tantôt* — недавно или чуть позже (по контексту); *asteure* — сейчас; *icitte* — здесь; *dans le temps* — в своё время, раньше.
 
-### Договориться о встрече
+### Договориться о встрече {level=A2}
 
 *On se voit où? On se retrouve devant la gare? À quelle heure? À huit heures, ça te va? Je te rejoins là-bas. On se retrouve sur place. Je suis en avance. Je suis un peu en retard. Désolé, j'arrive dans cinq minutes!*
 
@@ -5683,11 +6138,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 56. Город, улица и транспорт {#город-и-транспорт}
+## 60. Город, улица и транспорт {#город-и-транспорт}
 
-Слова и фразы для улицы, дороги и транспорта. Базовые фразы для билетов и такси — в разделе 53, формулы места и расстояния — в разделе 55. Названия заметно меняются от страны к стране, поэтому региональные варианты помечены: Франция, Québec, Belgique, Suisse.
+Слова и фразы для улицы, дороги и транспорта. Базовые фразы для билетов и такси — в разделе 53, формулы места и расстояния — в разделе 59. Названия заметно меняются от страны к стране, поэтому региональные варианты помечены: Франция, Québec, Belgique, Suisse.
 
-### Как объяснить дорогу
+### Как объяснить дорогу {level=A2}
 
 **Спросить:**
 
@@ -5712,7 +6167,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Квартал.** Во Франции расстояние считают улицами (*la deuxième rue*), в Квебеке — кварталами, как в Северной Америке: *C'est à deux coins de rue.* (Québec) — Это в двух кварталах.
 
-### Светофор, переход, перекрёсток
+### Светофор, переход, перекрёсток {level=A2}
 
 | Что сказать | По-французски | Комментарий |
 |---|---|---|
@@ -5727,7 +6182,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Тротуар:** *le trottoir*. **Обочина:** *le bas-côté*. **Проезжая часть:** *la chaussée*.
 
-### Общественный транспорт
+### Общественный транспорт {level=A2}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
@@ -5744,7 +6199,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Автобус:** *le bus* — городской автобус; *le car / l'autocar* — междугородний. В Квебеке *l'autobus*, в Бельгии и Швейцарии часто *le tram*, *le trolley*.
 
-### Такси и приложения
+### Такси и приложения {level=A2}
 
 - *Pouvez-vous m'appeler un taxi?* — Можете вызвать мне такси?
 - *Je vais commander un Uber.* — Я закажу «Убер».
@@ -5754,7 +6209,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Слова:** *la station de taxis* — стоянка такси; *le VTC* (Франция) — машина с водителем по приложению; *le pourboire* — чаевые (во Франции таксисту обычно округляют сумму).
 
-### За рулём
+### За рулём {level=B1}
 
 | Слово | Франция | Québec | Перевод |
 |---|---|---|---|
@@ -5796,7 +6251,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **В сервисе.** *J’ai un pneu à plat. Vous pouvez le réparer ?* — У меня спустило колесо. Вы можете его починить?
 
-### Пешком, на велосипеде и самокате
+### Пешком, на велосипеде и самокате {level=B1}
 
 - *C'est à cinq minutes à pied.* — Это в пяти минутах пешком.
 - *On y va à pied?* — Пойдём пешком?
@@ -5804,7 +6259,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *la piste cyclable* — велодорожка; *le Vélib'* (Париж), *BIXI* (Монреаль) — городской прокат велосипедов.
 - *la trottinette (électrique)* — (электро)самокат.
 
-### Ситуации
+### Ситуации {level=B1}
 
 - *Ce bus va bien au centre-ville?* — Этот автобус идёт в центр?
 - *C'est combien d'arrêts?* — Сколько остановок?
@@ -5817,7 +6272,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 57. Сленг и сокращения {#сленг}
+## 61. Сленг и сокращения {#сленг}
 
 ### Регистры
 
@@ -5827,9 +6282,9 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Разговорный** | *le français familier* | *bouffer, bagnole, fric* |
 | **Простонародный** | *le français populaire* | *becqueter, caisse, thune* |
 | **Сленг, жаргон** | *l'argot* | *taf, meuf, keuf, ouf* |
-| **Вульгарный** | | см. раздел 58 |
+| **Вульгарный** | | см. раздел 62 |
 
-### Основной разговорный словарь
+### Основной разговорный словарь {level=B2}
 
 | Слово | Нейтральное | Значение |
 |---|---|---|
@@ -5860,7 +6315,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *galère* | *difficulté* | морока, трудность |
 | *un truc, un machin, un bidule* | *chose* | штука, штуковина |
 
-### Сокращения (apocope)
+### Сокращения (apocope) {level=B2}
 
 | Полное | Сокращённое | Значение |
 |---|---|---|
@@ -5881,11 +6336,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *université* | *fac* | университет |
 | *anniversaire* | *anniv'* | день рождения |
 
-### Verlan (раздел 39)
+### Verlan (раздел 39) {level=B2}
 
 *Meuf (femme), keum (mec), ouf (fou), relou (lourd), chelou (louche), teuf (fête), zarbi (bizarre), céfran (français), tromé (métro), laisse béton (laisse tomber), ripou (pourri), keuf (flic), à donf (à fond), cimer (merci).*
 
-### Сообщения и интернет
+### Сообщения и интернет {level=B2}
 
 | Сокращение | Расшифровка | Значение |
 |---|---|---|
@@ -5908,11 +6363,11 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *rdv* | *rendez-vous* | встреча |
 | *wesh* | | эй (сленг) |
 
-### Англицизмы
+### Англицизмы {level=B2}
 
 *Le week-end, le shopping, le look, le fun, le business, un mail, un job, le coaching, cool, c'est top, un selfie, un like, liker, zapper, scanner, googler.* Во Франции англицизмы активно используются; официальные замены (*courriel, logiciel*) приживаются неравномерно. В Квебеке политика OQLF последовательнее: *courriel, clavardage, balado, fin de semaine*.
 
-### Квебекский сленг
+### Квебекский сленг {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -5932,7 +6387,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *s'enfarger* | споткнуться |
 | *magané* | потрёпанный |
 
-### Бельгийский и швейцарский
+### Бельгийский и швейцарский {level=B2}
 
 **Бельгия:** *une fois* (усилитель: *Viens une fois ici!*), *savoir* вместо *pouvoir*, *septante, nonante*, *GSM* (мобильный), *drache* (ливень), *kot* (комната студента). **Швейцария:** *septante, huitante, nonante*, *natel* (мобильный), *poutzer* (убирать), *ça joue* (всё в порядке), *foehn* (фен).
 
@@ -5951,7 +6406,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ::: {.colloquial-section}
 
-## 58. Ругательства и их смягчённые варианты {#ругательства}
+## 62. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 
@@ -5959,7 +6414,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 :::
 
-### Основные слова (Франция)
+### Основные слова (Франция) {level=B2}
 
 | Слово | Уровень | Что выражает | Пример и перевод |
 |---|---|---|---|
@@ -5980,7 +6435,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **casse-pieds / casse-couilles** | мягко / средне | зануда | *Quel casse-pieds!* — Вот зануда! |
 | **nom de Dieu (de merde)** | средне | восклицание | *Nom de Dieu!* — Чёрт возьми! |
 
-### Мягкие варианты
+### Мягкие варианты {level=B2}
 
 | Грубое | Мягкое | Значение |
 |---|---|---|
@@ -5996,7 +6451,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *Mince alors! Zut! Flûte! Punaise! Purée! Sapristi! Mon Dieu! Oh là là! Ça alors!* — безобидные возгласы.
 
-### Оскорбления и характеристики
+### Оскорбления и характеристики {level=B2}
 
 | Слово | Значение |
 |---|---|
@@ -6011,7 +6466,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | *connard / connasse* | придурок, идиотка |
 | *fils de pute* | сын шл\*\*\*\* (сильное оскорбление, не употреблять) |
 
-### Квебекские «sacres»
+### Квебекские «sacres» {level=B2}
 
 В Квебеке самые сильные ругательства — **церковные слова** (*sacres*): их происхождение — католицизм, которым долго регулировалась жизнь; сегодня они используются как междометия и усилители.
 
@@ -6033,7 +6488,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 **Сила:** *tabarnak, câlisse, ostie, crisse* — **очень сильные** (в ТВ и официальных ситуациях почти не употребляются); *maudit, câline, torvisse, mosus, tabarouette, viarge* — **мягкие**. Квебекцы комбинируют: *Ostie de câlisse de tabarnak!* — каскад. Иностранцу лучше понимать, но не употреблять.
 
-### Бельгия и Швейцария
+### Бельгия и Швейцария {level=B2}
 
 В Бельгии и Швейцарии ругаются в основном теми же словами, что и во Франции (*putain, merde*); региональная специфика — в лексике, а не в брани.
 
@@ -6058,11 +6513,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 :::
 
-## 59. Семья и родство — кто есть кто {#family}
+## 63. Семья и родство — кто есть кто {#family}
+
+::: {.drill}
+**Потренироваться:** кто кому кем приходится — [drills.f-y.name/fr/famille](https://drills.f-y.name/fr/famille).
+:::
 
 *Mes parents* обычно значит «мои родители». Уточнение меняет смысл. *Ce sont des parents éloignés.* — Это дальние родственники. *Ma famille* — моя семья, а *ma parenté* — моя родня.
 
-### Кровные родственники
+### Кровные родственники {level=A2}
 
 | Французский | По-русски |
 |---|---|
@@ -6092,7 +6551,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 ![Кровное родство от прапрадеда до праправнука](assets/family-blood.svg)
 
-### Родство через брак
+### Родство через брак {level=B1}
 
 | Французский | По-русски |
 |---|---|
@@ -6124,7 +6583,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 ![Родство через брак со стороны мужа и жены](assets/family-inlaws.svg)
 :::
 
-### Сводные братья и сёстры, крёстные и партнёры
+### Сводные братья и сёстры, крёстные и партнёры {level=B1}
 
 | Французский | По-русски |
 |---|---|
@@ -6142,3 +6601,399 @@ Verlan — это молодёжный сленг, часть слов вошл�
 У единокровных братьев и сестёр общий отец, у единоутробных — общая мать. У сводных нет общего родителя.
 
 *Nous avons la même mère mais pas le même père.* — У нас общая мать, но разные отцы. *C’est ma demi-sœur.* — Это моя единоутробная сестра. В семье, где у родителей есть дети от прежних отношений, часто говорят *une famille recomposée* — семья, образованная после нового союза.
+
+# Часть 6. Повторение и поиск {.part}
+
+::: {.grammar-extension}
+
+## 64. Короткие тексты с разбором {#тексты-с-разбором}
+
+В каждом тексте выделены глаголы. Сначала прочитайте текст и попробуйте объяснить форму сами, потом сверьтесь с таблицей.
+
+### Рассказ о прошлом: passé composé, imparfait, plus-que-parfait {#текст-прошлое level=B1}
+
+*Ce soir-là, il **pleuvait** et j'**étais** seul à la maison. À onze heures, on **a sonné** à la porte. J'**ai ouvert** et j'**ai vu** ma voisine: elle **avait perdu** ses clés et ne **savait** pas quoi faire. Pendant que nous **attendions** le serrurier, j'**ai préparé** du thé. Finalement, les clés **étaient** dans son sac.*
+
+**Перевод.** В тот вечер шёл дождь, и я был дома один. В одиннадцать в дверь позвонили. Я открыл и увидел соседку: она потеряла ключи и не знала, что делать. Пока мы ждали слесаря, я заварил чай. В итоге ключи оказались у неё в сумке.
+
+| Форма | Почему |
+|---|---|
+| *pleuvait, étais* | Imparfait: фон, на котором всё происходит. |
+| *a sonné, ai ouvert, ai vu* | Passé composé: цепочка событий. |
+| *avait perdu* | Plus-que-parfait: потеряла раньше, чем пришла. |
+| *savait* | Imparfait: состояние. *Elle a su* значило бы «она узнала». |
+| *attendions… ai préparé* | Длительный процесс и законченное действие внутри него. |
+| *étaient* | Положение дел в тот момент: ключи там лежали. |
+
+Правила — в [разделе&nbsp;6](#выбор-времён).
+
+### Планы и надежды: futur и subjonctif {#текст-планы level=B1}
+
+*Le mois prochain, je **change** de travail. J'**espère** que mes collègues **seront** sympas. Quand j'**aurai fini** ma première semaine, je t'**appellerai**. Ma mère **veut** que je **revienne** vite, mais je ne **pense** pas **pouvoir** voyager avant l'été. Si j'**ai** des vacances en août, j'**irai** la voir.*
+
+**Перевод.** В следующем месяце я меняю работу. Надеюсь, коллеги окажутся приятными. Когда закончу первую неделю, я тебе позвоню. Мама хочет, чтобы я поскорее вернулся, но не думаю, что смогу поехать раньше лета. Если в августе будет отпуск, я её навещу.
+
+| Форма | Почему |
+|---|---|
+| *je change* | Présent о запланированном будущем. |
+| *j'espère que… seront* | После *espérer que* стоит indicatif, обычно futur. |
+| *quand j'aurai fini* | Futur antérieur: сначала закончу, потом позвоню. |
+| *veut que je revienne* | Желание о другом человеке: subjonctif. |
+| *je ne pense pas pouvoir* | Подлежащее одно и то же, поэтому инфинитив. |
+| *si j'ai… j'irai* | Реальное условие: после *si* — présent, не futur. |
+
+Правила — в [разделе&nbsp;10](#выбор-наклонения) и [разделе&nbsp;12](#условные-предложения).
+
+### Упущенная возможность: условия и сожаление {#текст-условия level=B2}
+
+*Si j'**avais accepté** ce poste, je **vivrais** à Lyon maintenant. À l'époque, ça me **semblait** trop risqué. Un ami m'**a dit** que je le **regretterais**, et il **avait** raison. J'**aurais dû l'écouter**. Enfin, si on me le **proposait** aujourd'hui, je ne **sais** pas si j'**accepterais**: ici, j'**ai rencontré** des gens formidables.*
+
+**Перевод.** Если бы я тогда согласился на ту работу, сейчас я бы жил в Лионе. Тогда это казалось мне слишком рискованным. Друг сказал, что я пожалею, и был прав. Надо было его послушать. Впрочем, если бы мне предложили её сегодня, не знаю, согласился бы я: здесь я познакомился с замечательными людьми.
+
+| Форма | Почему |
+|---|---|
+| *si j'avais accepté… je vivrais* | Смешанное условие: причина в прошлом, следствие сейчас. |
+| *a dit que je le regretterais* | Будущее в прошлом передаёт conditionnel présent. |
+| *j'aurais dû l'écouter* | Упрёк себе: *j'aurais dû* + инфинитив. |
+| *si on me le proposait… accepterais* | Воображаемая ситуация сейчас: imparfait и conditionnel. |
+| *je ne sais pas si j'accepterais* | Здесь *si* — «ли», поэтому conditionnel возможен. |
+
+Правила — в [разделе&nbsp;12](#условные-предложения) и [разделе&nbsp;11](#согласование-времён).
+
+### Описание: être, il y a и артикли {#текст-описание level=A2}
+
+*Mon quartier **est** calme et **se trouve** près du centre. Il y **a** une petite place avec des bancs et des arbres. L'après-midi, la place **est** pleine d'enfants. Au coin, il y **a** un café; le patron **est** breton et il **est** toujours de bonne humeur. Le dimanche, il y **a** un marché: il **a lieu** rue Victor-Hugo, à partir de dix heures.*
+
+**Перевод.** Мой район тихий и находится недалеко от центра. Есть небольшая площадь со скамейками и деревьями. Днём на площади полно детей. На углу есть кафе; хозяин — бретонец, и он всегда в хорошем настроении. По воскресеньям бывает рынок: он проходит на улице Виктора Гюго, с десяти часов.
+
+| Форма | Почему |
+|---|---|
+| *est calme, est breton* | Качество и происхождение — *être*. |
+| *il y a une place → la place est* | Сначала вводим предмет: *il y a* + *une*. Потом он известен: *la*. |
+| *avec des bancs* | Несколько неопределённых предметов: *des*. |
+| *pleine d'enfants* | После *plein de* артикля нет. |
+| *le dimanche* | Артикль превращает день в привычку: «по воскресеньям». |
+| *il a lieu* | О событии: «проходит, состоится». |
+
+Правила — в [разделе&nbsp;15](#конструкции-без-аналога) и [разделе&nbsp;24](#артикли).
+
+:::
+
+::: {.grammar-extension}
+
+## 65. 50 типичных ошибок русскоязычных {#ошибки-русскоязычных}
+
+::: {.drill}
+**Потренироваться:** найти и исправить ошибку в готовой фразе — [drills.f-y.name/fr/erreurs](https://drills.f-y.name/fr/erreurs).
+:::
+
+Слева — то, что подсказывает русский язык, в середине — правильный вариант. Звёздочка в начале значит, что так не говорят.
+
+### Глагол {#ошибки-глагол level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 1 | \**Je médecin.* | *Je suis médecin.* — Я врач. | Глагол-связку опускать нельзя: [раздел&nbsp;1](#индикатив). |
+| 2 | \**J'ai allé au marché.* | *Je suis allé au marché.* — Я ходил на рынок. | *Aller* — с *être*: [раздел&nbsp;7](#avoir-être). |
+| 3 | \**Marie est parti.* | *Marie est partie.* — Мари ушла. | С *être* причастие согласуется: [раздел&nbsp;8](#согласование-причастия). |
+| 4 | \**Je m'ai lavé.* | *Je me suis lavé.* — Я помылся. | Возвратные глаголы — с *être*: [раздел&nbsp;7](#avoir-être). |
+| 5 | \**Je suis trente ans.* | *J'ai trente ans.* — Мне тридцать лет. | Возраст — *avoir*: [раздел&nbsp;48](#время-даты-числа). |
+| 6 | \**Je suis froid.* | *J'ai froid.* — Мне холодно. | Холод, голод, страх — *avoir*: [раздел&nbsp;15](#конструкции-без-аналога). |
+| 7 | \**Je manque ma sœur.* | *Ma sœur me manque.* — Я скучаю по сестре. | Скучают «наоборот»: [раздел&nbsp;15](#конструкции-без-аналога). |
+| 8 | \**Si j'aurais le temps, je viendrais.* | *Si j'avais le temps, je viendrais.* — Было бы время, я бы пришёл. | После *si* не ставят conditionnel: [раздел&nbsp;12](#условные-предложения). |
+| 9 | \**Si tu viendras, on mangera.* | *Si tu viens, on mangera.* — Если придёшь, поедим. | После *si* нет и futur: [раздел&nbsp;12](#условные-предложения). |
+| 10 | \**Je veux que tu viens.* | *Je veux que tu viennes.* — Хочу, чтобы ты пришёл. | *Vouloir que* + subjonctif: [раздел&nbsp;10](#выбор-наклонения). |
+| 11 | \**J'espère que tu viennes.* | *J'espère que tu viendras.* — Надеюсь, ты придёшь. | *Espérer que* + indicatif: [раздел&nbsp;10](#выбор-наклонения). |
+| 12 | \**Je veux que je parte.* | *Je veux partir.* — Хочу уйти. | Одно подлежащее — инфинитив: [раздел&nbsp;10](#выбор-наклонения). |
+| 13 | \**J'habite ici pour cinq ans.* | *J'habite ici depuis cinq ans.* — Живу здесь пять лет. | Действие продолжается — *depuis*: [раздел&nbsp;36](#время-и-срок). |
+| 14 | \**Quand j'ai été petit, je suis allé à la mer chaque été.* | *Quand j'étais petit, j'allais à la mer chaque été.* — В детстве я каждое лето ездил на море. | Привычка в прошлом — imparfait: [раздел&nbsp;6](#выбор-времён). |
+| 15 | \**Je lisais ce livre en deux jours.* | *J'ai lu ce livre en deux jours.* — Прочитал книгу за два дня. | Законченное действие со сроком: [раздел&nbsp;6](#выбор-времён). |
+| 16 | \**Je peux nager* («я умею») | *Je sais nager.* — Я умею плавать. | Умение — *savoir*: [раздел&nbsp;9](#модальные). |
+| 17 | \**Demain je vais chez toi.* | *Demain je viens chez toi.* — Завтра я приду к тебе. | Движение к собеседнику — *venir*: [раздел&nbsp;21](#похожие-глаголы). |
+| 18 | \**Je visite ma grand-mère.* | *Je rends visite à ma grand-mère.* — Я навещаю бабушку. | *Visiter* — место, *rendre visite à* — человека. |
+| 19 | \**J'attends que tu viens.* | *J'attends que tu viennes.* — Жду, когда ты придёшь. | *Attendre que* + subjonctif: [раздел&nbsp;10](#выбор-наклонения). |
+| 20 | \**Il a dit qu'il viendra hier.* | *Il a dit qu'il viendrait.* — Он сказал, что придёт. | Будущее в прошлом — conditionnel: [раздел&nbsp;11](#согласование-времён). |
+
+### Артикли и местоимения {#ошибки-артикли level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 21 | \**J'aime musique.* | *J'aime la musique.* — Я люблю музыку. | Предмет в целом — *le, la, les*: [раздел&nbsp;24](#артикли). |
+| 22 | \**Je bois le café le matin* («пью кофе») | *Je bois du café le matin.* — По утрам пью кофе. | Некоторое количество — *du, de la*: [раздел&nbsp;24](#артикли). |
+| 23 | \**Je n'ai pas une voiture.* | *Je n'ai pas de voiture.* — У меня нет машины. | После отрицания — *de*: [раздел&nbsp;24](#артикли). |
+| 24 | \**Beaucoup des gens* | *Beaucoup de gens* — много людей | После слов количества — *de*: [раздел&nbsp;24](#артикли). |
+| 25 | \**Il est un médecin.* | *Il est médecin.* — Он врач. | Профессия после *être* — без артикля: [раздел&nbsp;24](#артикли). |
+| 26 | \**Je lave mes mains.* | *Je me lave les mains.* — Я мою руки. | Чьи руки, показывает *me*: [раздел&nbsp;27](#притяжательные-и-указательные). |
+| 27 | \**Sa adresse* | *Son adresse* — её адрес | Перед гласной — *mon, ton, son*: [раздел&nbsp;27](#притяжательные-и-указательные). |
+| 28 | \**Je vois le.* | *Je le vois.* — Я его вижу. | Местоимение — перед глаголом: [раздел&nbsp;25](#местоимения). |
+| 29 | \**Je lui aide.* | *Je l'aide.* — Я ему помогаю. | *Aider quelqu'un* — прямое дополнение: [раздел&nbsp;34](#глагольные-предлоги). |
+| 30 | \**Je le téléphone.* | *Je lui téléphone.* — Я ему звоню. | *Téléphoner à* — косвенное: [раздел&nbsp;34](#глагольные-предлоги). |
+| 31 | \**Moi et mon frère sommes…* | *Mon frère et moi, nous sommes…* — мы с братом… | «Мы с братом» — *mon frère et moi*: [раздел&nbsp;25](#местоимения). |
+| 32 | \**Combien d'enfants? — J'ai deux.* | *J'en ai deux.* — Сколько детей? — Двое. | Количество без существительного — *en*: [раздел&nbsp;26](#y-и-en). |
+| 33 | \**Le livre que j'ai besoin* | *Le livre dont j'ai besoin* — книга, которая мне нужна | *Avoir besoin de* → *dont*: [раздел&nbsp;28](#относительные-конструкции). |
+
+### Род, число, сравнение {#ошибки-род level=A2}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 34 | \**La problème* | *Le problème* — проблема | Мужской род, несмотря на *-e*: [раздел&nbsp;23](#род-и-число). |
+| 35 | \**Les gens est gentil.* | *Les gens sont gentils.* — Люди приветливые. | *Gens* — множественное число. |
+| 36 | \**Tout le monde sont là.* | *Tout le monde est là.* — Все здесь. | *Tout le monde* — единственное число: [раздел&nbsp;45](#числа-и-количества). |
+| 37 | \**Plus bon* | *Meilleur* — лучше (какой) | У *bon* особая форма: [раздел&nbsp;30](#сравнения-и-прилагательные). |
+| 38 | \**Il parle meilleur que moi.* | *Il parle mieux que moi.* — Он говорит лучше меня. | К глаголу — *mieux*: [раздел&nbsp;30](#сравнения-и-прилагательные). |
+| 39 | \**Je suis très faim.* | *J'ai très faim.* — Я очень голоден. | *Avoir faim*: [раздел&nbsp;15](#конструкции-без-аналога). |
+| 40 | \**Un vieux homme* | *Un vieil homme* — старик | Перед гласной — *vieil, bel, nouvel*: [раздел&nbsp;23](#род-и-число). |
+
+### Предлоги, вопросы, слова {#ошибки-предлоги level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 41 | \**J'attends pour le bus.* | *J'attends le bus.* — Жду автобус. | *Attendre* — без предлога: [раздел&nbsp;34](#глагольные-предлоги). |
+| 42 | \**Je pense sur toi.* | *Je pense à toi.* — Думаю о тебе. | *Penser à*: [раздел&nbsp;34](#глагольные-предлоги). |
+| 43 | \**Je vais à le cinéma.* | *Je vais au cinéma.* — Иду в кино. | *À + le = au*: [раздел&nbsp;33](#предлоги). |
+| 44 | \**Je vais au médecin.* | *Je vais chez le médecin.* — Иду к врачу. | К человеку — *chez*: [раздел&nbsp;33](#предлоги). |
+| 45 | \**J'habite en Paris.* | *J'habite à Paris.* — Живу в Париже. | Город — *à*, женская страна — *en*: [раздел&nbsp;33](#предлоги). |
+| 46 | \**Personne vient.* | *Personne ne vient.* — Никто не идёт. | Со словом *personne* нужно *ne*: [раздел&nbsp;31](#короткие-слова). |
+| 47 | \**Tu ne viens pas? — Oui, je viens.* | *Si, je viens.* — Ты не придёшь? — Приду. | Возразить на отрицание — *si*: [раздел&nbsp;29](#вопросительные-слова). |
+| 48 | \**J'achète du pain dans le magasin de pain.* | *J'achète du pain à la boulangerie.* — Покупаю хлеб в булочной. | Магазин называют по товару. |
+| 49 | \**Je cherche pour mes clés.* | *Je cherche mes clés.* — Ищу ключи. | *Chercher* — без предлога: [раздел&nbsp;34](#глагольные-предлоги). |
+| 50 | \**Actuellement, il a raison.* («на самом деле») | *En fait, il a raison.* — На самом деле он прав. | *Actuellement* — «сейчас»: [раздел&nbsp;40](#ложные-друзья). |
+
+:::
+
+::: {.colloquial-section}
+
+## 66. Указатель: как сказать по-русски → по-французски {#указатель}
+
+Здесь собраны русские слова, у которых нет одного готового перевода. Найдите слово по алфавиту, выберите смысл и откройте раздел с примерами. Прочерк значит, что отдельного раздела нет и пример дан прямо в таблице.
+
+### А–Г {#указатель-а-г}
+
+| По-русски | По-французски | Где подробнее |
+|---|---|---|
+| **А** (противопоставление) | *et; mais* — *Moi, je travaille, et elle, elle étudie.* — Я работаю, а она учится. | [раздел&nbsp;32](#mais-car-donc) |
+| **А то** | *sinon* — *Dépêche-toi, sinon on va rater le train.* — Поторопись, а то опоздаем на поезд. | — |
+| **А что, если…** | *et si* + imparfait | [раздел&nbsp;55](#просьбы-и-советы) |
+| **Билет** | *ticket* (метро, автобус); *billet* (поезд, самолёт) | [раздел&nbsp;53](#живая-речь) |
+| **Больше не** | *ne… plus* | [раздел&nbsp;31](#короткие-слова) |
+| **Бросить** (перестать) | *arrêter de* | [раздел&nbsp;13](#перифразы) |
+| **Будто** | *comme si* + imparfait — *Il parle comme s'il savait tout.* — Он говорит так, будто всё знает. | — |
+| **В общем** | *bref; en gros* — *Bref, on est rentrés.* — В общем, мы вернулись домой. | — |
+| **Вдруг** (неожиданно) | *soudain; tout à coup* — *Tout à coup, la lumière s'est éteinte.* — Вдруг погас свет. | — |
+| **Вдруг** (на всякий случай) | *au cas où* + conditionnel — *Prends un parapluie, au cas où il pleuvrait.* — Возьми зонт, вдруг пойдёт дождь. | [раздел&nbsp;12](#условные-предложения) |
+| **Вот** | *voilà; voici* | [раздел&nbsp;20](#выделение) |
+| **Вот-вот** | *être sur le point de* | [раздел&nbsp;13](#перифразы) |
+| **Всё ещё** | *toujours; encore* | [раздел&nbsp;31](#короткие-слова) |
+| **Всё равно** (безразлично) | *ça m'est égal* | [раздел&nbsp;38](#русские-выражения) |
+| **Всё равно** (несмотря на это) | *quand même* — *Je viendrai quand même.* — Я всё равно приду. | — |
+| **Говорят, что** | *on dit que; il paraît que* | [раздел&nbsp;15](#конструкции-без-аналога) |
+
+### Д–З {#указатель-д-з}
+
+| По-русски | По-французски | Где подробнее |
+|---|---|---|
+| **Давай** (предложение) | *allez; on… ?; et si on…?* — *On y va?* — Пойдём? | [раздел&nbsp;55](#просьбы-и-советы) |
+| **Давно** | *depuis longtemps; il y a longtemps* | [раздел&nbsp;31](#короткие-слова) |
+| **Даже** | *même* | [раздел&nbsp;31](#короткие-слова) |
+| **Дело в том, что** | *c'est que; le fait est que* — *C'est que je n'ai pas le temps.* — Дело в том, что у меня нет времени. | — |
+| **Договориться** (о встрече) | *se donner rendez-vous; se mettre d'accord* — *On s'est donné rendez-vous à six heures.* — Мы договорились на шесть. | — |
+| **Должно быть** | *devoir* + инфинитив | [раздел&nbsp;9](#модальные) |
+| **Ещё** | *encore; un autre* | [раздел&nbsp;31](#короткие-слова) |
+| **Жаль** | *dommage; c'est dommage que* + subjonctif — *C'est dommage que tu partes.* — Жаль, что ты уезжаешь. | — |
+| **Ждать не дождусь** | *j'ai hâte de* | [раздел&nbsp;56](#эмоции-и-настроение) |
+| **Жениться, выйти замуж** | *se marier avec; épouser* — *Elle a épousé un Belge.* — Она вышла замуж за бельгийца. | — |
+| **За** (время, срок) | *en* | [раздел&nbsp;36](#время-и-срок) |
+| **Заодно** | *en même temps; tant qu'à faire* — *Tant qu'à faire, achète du pain.* — Купи заодно хлеба. | — |
+| **Зато** | *par contre; mais* — *C'est petit, mais ce n'est pas cher.* — Маленькое, зато недорогое. | [раздел&nbsp;37](#коннекторы) |
+| **Зря** | *je n'aurais pas dû; pour rien* — *Tu as attendu pour rien.* — Ты зря ждал. | [раздел&nbsp;54](#реакции-и-мнение) |
+
+### И–Н {#указатель-и-н}
+
+| По-русски | По-французски | Где подробнее |
+|---|---|---|
+| **Из-за** | *à cause de* | [раздел&nbsp;37](#коннекторы) |
+| **Интересно, …** (сам себе) | *je me demande* — *Je me demande quelle heure il est.* — Интересно, который час. | — |
+| **Кажется** | *il me semble que; on dirait que* — *On dirait qu'il va pleuvoir.* — Кажется, будет дождь. | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Как бы ни** | *si… que; quel que soit* | [раздел&nbsp;32](#mais-car-donc) |
+| **Как раз** | *justement* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Какой** | *quel; quel genre de* | [раздел&nbsp;29](#вопросительные-слова) |
+| **Кстати** | *au fait; à propos* | [раздел&nbsp;57](#вести-разговор) |
+| **Лишь бы** | *pourvu que* + subjonctif | [раздел&nbsp;12](#условные-предложения) |
+| **Любой** | *n'importe quel; n'importe qui* | [раздел&nbsp;32](#mais-car-donc) |
+| **Мне бы** | *je voudrais; j'aimerais* | [раздел&nbsp;2](#футур-и-кондиционал) |
+| **Мне пора** | *il faut que j'y aille; je file* | [раздел&nbsp;57](#вести-разговор) |
+| **Может быть** | *peut-être; il se peut que* + subjonctif | [раздел&nbsp;15](#конструкции-без-аналога) |
+| **Надо** | *il faut; devoir* | [раздел&nbsp;9](#модальные) |
+| **Надоело** | *j'en ai assez; j'en ai marre* | [раздел&nbsp;56](#эмоции-и-настроение) |
+| **Не за что** | *de rien; je vous en prie* | [раздел&nbsp;38](#русские-выражения) |
+| **Не хватает** | *il manque* — *Il manque deux chaises.* — Не хватает двух стульев. | [раздел&nbsp;15](#конструкции-без-аналога) |
+| **Неужели** | *vraiment?; c'est pas vrai!* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Ничего себе!** | *oh là là!; ça alors!* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Ну** | *ben; bon; allez* | [раздел&nbsp;54](#реакции-и-мнение) |
+
+### О–Р {#указатель-о-р}
+
+| По-русски | По-французски | Где подробнее |
+|---|---|---|
+| **Обычно** | *d'habitude* — *D'habitude, je me lève tôt.* — Обычно я встаю рано. | — |
+| **Оказывается** | *en fait; il s'avère que* — *En fait, ils sont cousins.* — Оказывается, они двоюродные братья. | — |
+| **Опять** | *encore; de nouveau* | [раздел&nbsp;31](#короткие-слова) |
+| **Остаться** | *rester* | [раздел&nbsp;16](#мастера-на-все-руки) |
+| **Перестать** | *arrêter de* | [раздел&nbsp;13](#перифразы) |
+| **По-моему** | *à mon avis; selon moi* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Пока** (в то время как) | *pendant que* | [раздел&nbsp;36](#время-и-срок) |
+| **Пока не** | *tant que… ne… pas; jusqu'à ce que* + subjonctif — *Attends jusqu'à ce que je revienne.* — Подожди, пока я не вернусь. | [раздел&nbsp;10](#выбор-наклонения) |
+| **Получается** (удаётся) | *arriver à; réussir à* | [раздел&nbsp;13](#перифразы) |
+| **Пора** | *il est temps de* — *Il est temps de partir.* — Пора идти. | — |
+| **Прийти** | *venir; arriver* | [раздел&nbsp;21](#похожие-глаголы) |
+| **Просто** | *juste; c'est juste que* — *C'est juste que je n'ai pas envie.* — Просто мне не хочется. | — |
+| **Пусть** | *que* + subjonctif — *Qu'il entre.* — Пусть войдёт. | [раздел&nbsp;3](#сабжонктив) |
+| **Раз** (поскольку) | *puisque; comme* | [раздел&nbsp;32](#mais-car-donc) |
+
+### С–Я {#указатель-с-я}
+
+| По-русски | По-французски | Где подробнее |
+|---|---|---|
+| **Сам** | *moi-même, toi-même…; tout seul* — *Je l'ai fait tout seul.* — Я сделал это сам. | — |
+| **Свой** | *son; propre* | [раздел&nbsp;27](#притяжательные-и-указательные) |
+| **Скучать** (по кому-то) | *manquer à: tu me manques* | [раздел&nbsp;15](#конструкции-без-аналога) |
+| **Скучно** | *je m'ennuie* | [раздел&nbsp;56](#эмоции-и-настроение) |
+| **Слишком** | *trop* | [раздел&nbsp;31](#короткие-слова) |
+| **Смотря…** | *ça dépend* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Собираться** (намерение) | *compter* + инфинитив; *avoir l'intention de; aller* | [раздел&nbsp;13](#перифразы) |
+| **Стать** | *devenir; se mettre à* | [раздел&nbsp;18](#стать) |
+| **Стоит** (имеет смысл) | *ça vaut le coup de; ça vaut la peine de* — *Ça vaut le coup d'essayer.* — Стоит попробовать. | — |
+| **Так и не** | *finalement… ne… pas* — *Finalement, il n'est pas venu.* — Он так и не пришёл. | — |
+| **Тоже, тоже не** | *aussi; non plus* | [раздел&nbsp;31](#короткие-слова) |
+| **Только что** | *venir de* + инфинитив | [раздел&nbsp;13](#перифразы) |
+| **Уже** | *déjà* | [раздел&nbsp;31](#короткие-слова) |
+| **Уметь** | *savoir* | [раздел&nbsp;9](#модальные) |
+| **Успеть** | *avoir le temps de* — *Je n'ai pas eu le temps de manger.* — Я не успел поесть. | — |
+| **Хватит** | *ça suffit; arrête* | [раздел&nbsp;56](#эмоции-и-настроение) |
+| **Хоть бы** | *pourvu que* + subjonctif — *Pourvu qu'il fasse beau!* — Хоть бы была хорошая погода! | — |
+| **Хотя** | *même si* + indicatif; *bien que* + subjonctif | [раздел&nbsp;10](#выбор-наклонения) |
+| **Чем…, тем…** | *plus…, plus…* | [раздел&nbsp;30](#сравнения-и-прилагательные) |
+| **Чтобы** | *pour* + инфинитив; *pour que* + subjonctif | [раздел&nbsp;10](#выбор-наклонения) |
+| **Чуть не** | *faillir* + инфинитив | [раздел&nbsp;13](#перифразы) |
+
+:::
+
+::: {.grammar-extension}
+
+## 67. Шпаргалки на одну страницу {#шпаргалки}
+
+Каждую шпаргалку можно распечатать отдельно: она занимает одну страницу.
+
+### Времена глагола {#шпаргалка-времена}
+
+::: {.drill}
+**Потренироваться:** спряжения на время — сколько форм вы назовёте за минуту — [drills.f-y.name/fr/speed](https://drills.f-y.name/fr/speed).
+:::
+
+| Время | Parler, finir, vendre (я) | Когда | Слова-подсказки |
+|---|---|---|---|
+| **Présent** | *je parle, finis, vends* | сейчас, обычно, план | *maintenant, toujours, demain* — сейчас, всегда, завтра |
+| **Passé composé** | *j'ai parlé, fini, vendu* | событие завершилось | *hier, déjà, il y a deux heures* — вчера, уже, два часа назад |
+| **Imparfait** | *je parlais, finissais, vendais* | фон, привычка, описание | *pendant que, tous les jours, d'habitude* — пока, каждый день, обычно |
+| **Plus-que-parfait** | *j'avais parlé, fini, vendu* | раньше другого прошлого | *déjà, avant* — уже, до этого |
+| **Futur proche** | *je vais parler* | скоро, есть план | *ce soir, bientôt* — сегодня вечером, скоро |
+| **Futur simple** | *je parlerai, finirai, vendrai* | прогноз, обещание | *un jour, dans dix ans* — однажды, через десять лет |
+| **Conditionnel** | *je parlerais, finirais, vendrais* | «бы», вежливость, совет | *à ta place* — на твоём месте |
+| **Passé simple** | *je parlai, finis, vendis* | только в книгах | узнавать при чтении |
+
+**Être в passé composé:** *aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, devenir, retourner, rentrer* и все возвратные глаголы.
+
+**Неправильные причастия:** *fait, dit, écrit, mis, pris, ouvert, vu, lu, bu, pu, voulu, dû, su, venu, eu, été*.
+
+**Основы futur и conditionnel:** *ser-, aur-, ir-, fer-, viendr-, verr-, pourr-, voudr-, devr-, saur-, faudr-, enverr-*.
+
+**Окончания:** futur *-ai, -as, -a, -ons, -ez, -ont*; imparfait и conditionnel *-ais, -ais, -ait, -ions, -iez, -aient*.
+
+Подробно — в [разделе&nbsp;6](#выбор-времён) и [разделе&nbsp;7](#avoir-être).
+
+### Subjonctif {#шпаргалка-subjonctif .new-page}
+
+**Образование:** основа *ils* + *-e, -es, -e, -ions, -iez, -ent*: *ils finissent → que je finisse*. **Особые:** *être → sois, avoir → aie, aller → aille, faire → fasse, pouvoir → puisse, savoir → sache, vouloir → veuille, falloir → il faille, venir → vienne, prendre → prenne*.
+
+| Subjonctif нужен после | Пример |
+|---|---|
+| желания о другом: *vouloir que, aimer que* | *Je veux que tu viennes.* — Хочу, чтобы ты пришёл. |
+| необходимости: *il faut que, il vaut mieux que* | *Il faut que je parte.* — Мне надо идти. |
+| чувства: *être content que, avoir peur que* | *J'ai peur qu'il soit malade.* — Боюсь, что он болен. |
+| сомнения и отрицания: *douter que, ne pas penser que* | *Je ne pense pas qu'il vienne.* — Не думаю, что он придёт. |
+| *pour que, afin que* | *Je parle lentement pour que tu comprennes.* — Говорю медленно, чтобы ты понял. |
+| *bien que, quoique* | *Je sors bien qu'il pleuve.* — Выйду, хотя идёт дождь. |
+| *avant que, sans que, à moins que, pourvu que* | *Pars avant qu'il pleuve.* — Уходи, пока не начался дождь. |
+| *quoi que, où que, quel que* | *Quoi que tu dises, j'irai.* — Что бы ты ни говорил, я пойду. |
+
+| Indicatif остаётся после | Пример |
+|---|---|
+| *je pense que, je crois que, je sais que* | *Je pense qu'il est là.* — Думаю, он здесь. |
+| *j'espère que* | *J'espère que tu viendras.* — Надеюсь, ты придёшь. |
+| *même si* | *Même s'il pleut, je sors.* — Даже если идёт дождь, я выйду. |
+| *après que, quand, parce que* | *Quand tu arriveras, appelle.* — Когда приедешь, позвони. |
+
+**Условия:** *si j'ai le temps, je viendrai* — реальное; *si j'avais le temps, je viendrais* — воображаемое; *si j'avais eu le temps, je serais venu* — упущенное.
+
+Подробно — в [разделе&nbsp;3](#сабжонктив), [разделе&nbsp;10](#выбор-наклонения) и [разделе&nbsp;12](#условные-предложения).
+
+### Предлоги и артикли {#шпаргалка-предлоги .new-page}
+
+| | мужской | женский | перед гласной | мн. число |
+|---|---|---|---|---|
+| **определённый** | *le* | *la* | *l'* | *les* |
+| **неопределённый** | *un* | *une* | *un, une* | *des* |
+| **частичный** | *du* | *de la* | *de l'* | *des* |
+| **à +** | *au* | *à la* | *à l'* | *aux* |
+| **de +** | *du* | *de la* | *de l'* | *des* |
+| **после *pas*, *beaucoup*** | *de* | *de* | *d'* | *de* |
+
+| Предлог | Значение | Пример |
+|---|---|---|
+| **à** | город; во сколько; кому | *Je vais à Lille à trois heures.* — Еду в Лилль в три. |
+| **en** | страна женского рода; за какой срок; транспорт | *Je vis en France. Je l'ai fait en une heure.* — Живу во Франции. Сделал за час. |
+| **au** | страна мужского рода | *Il travaille au Canada.* — Он работает в Канаде. |
+| **dans** | внутри; через (о времени) | *Je reviens dans une heure.* — Вернусь через час. |
+| **chez** | у кого, к кому | *Je suis chez le médecin.* — Я у врача. |
+| **de** | откуда; чей; о чём | *Je viens de Kazan. On parle de toi.* — Я из Казани. Говорим о тебе. |
+| **depuis** | с какого времени (ещё длится) | *J'attends depuis une heure.* — Жду уже час. |
+| **pendant** | сколько времени (закончилось) | *J'ai travaillé pendant deux heures.* — Я работал два часа. |
+| **il y a** | назад | *Il est parti il y a un an.* — Он уехал год назад. |
+| **pour / par** | для / через, кем | *C'est pour toi. Passe par la gare.* — Это тебе. Иди через вокзал. |
+
+**Глагол + предлог:** *penser à* — думать о; *parler de* — говорить о; *avoir besoin de* — нуждаться в; *s'occuper de* — заниматься; *s'intéresser à* — интересоваться; *compter sur* — рассчитывать на; *commencer à* — начать; *arrêter de* — перестать; *essayer de* — попробовать.
+
+Подробно — в [разделе&nbsp;24](#артикли), [разделе&nbsp;33](#предлоги) и [разделе&nbsp;34](#глагольные-предлоги).
+
+### Местоимения {#шпаргалка-местоимения .new-page}
+
+| Кто | Кого (прямое) | Кому (косвенное) | Себя | Ударное |
+|---|---|---|---|---|
+| *je* | *me* | *me* | *me* | *moi* |
+| *tu* | *te* | *te* | *te* | *toi* |
+| *il / elle* | *le / la* | *lui* | *se* | *lui / elle* |
+| *on* | — | — | *se* | *soi* |
+| *nous* | *nous* | *nous* | *nous* | *nous* |
+| *vous* | *vous* | *vous* | *vous* | *vous* |
+| *ils / elles* | *les* | *leur* | *se* | *eux / elles* |
+
+- **Порядок перед глаголом:** *me, te, se, nous, vous* → *le, la, les* → *lui, leur* → *y* → *en*: *Je le lui donne.* — Я ему это даю.
+- **Перед инфинитивом:** *Je vais le voir.* — Я его увижу.
+- **Приказ** — после глагола через дефис: *Donne-le-moi!* — Дай мне это!
+- **Запрет** — снова перед глаголом: *Ne me le donne pas!* — Не давай мне это!
+- **Причастие согласуется** с *la, les* перед глаголом: *Je les ai achetées.* — Я их купил.
+- ***Y*** — «туда, там, об этом» (вместо *à* + предмет): *J'y pense.* — Я об этом думаю.
+- ***En*** — «этого, из них, об этом» (вместо *de* + предмет): *J'en prends deux.* — Возьму два.
+
+| Чей | Мужской род | Женский род | Мн. число |
+|---|---|---|---|
+| мой | *mon* | *ma (mon* перед гласной*)* | *mes* |
+| твой | *ton* | *ta* | *tes* |
+| его, её | *son* | *sa* | *ses* |
+| наш | *notre* | *notre* | *nos* |
+| ваш | *votre* | *votre* | *vos* |
+| их | *leur* | *leur* | *leurs* |
+
+Подробно — в [разделе&nbsp;25](#местоимения), [разделе&nbsp;26](#y-и-en) и [разделе&nbsp;27](#притяжательные-и-указательные).
+
+:::
