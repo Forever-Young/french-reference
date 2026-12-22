@@ -285,9 +285,21 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 
 **С местоимениями.** В утвердительной форме местоимения **после** глагола через дефис: *Donne-le-moi. Dis-lui. Asseyez-vous. Allons-y.* Порядок: прямое дополнение + косвенное (*le / la / les + moi / toi / lui / nous / vous / leur*): *Donne-le-moi, dis-le-lui.* *Moi / toi* вместо *me / te* (после глагола и в конце): *Lève-toi, dis-moi.* В отрицательной форме порядок обычный, как при глаголе: *Ne me le donne pas. Ne te lève pas.*
 
-**Как приказывают без impératif:** infinitif (*Ne pas fumer. Mélanger et laisser reposer.* — в рецептах, инструкциях, надписях); *futur* (*Vous ferez ça.*); *il faut que* + subjonctif; *tu me passes le sel?* (вежливая просьба интонацией).
-
 **Просьбы и смягчение:** *Tu peux… ? Vous pourriez… ? Ça vous dérange de… ? Je vous en prie. S'il vous plaît / s'il te plaît (SVP / STP).*
+
+### Приказать без impératif: Qu'il entre!, À table!, Ne pas fumer {#приказ-без-императива level=B1}
+
+| Модель | Когда | Пример и перевод |
+|---|---|---|
+| **que + subjonctif** | «пусть», через кого-то | *Qu'il attende!* — Пусть подождёт! *Que personne ne bouge!* — Никому не двигаться! |
+| **à / au + место или дело** | позвать, часто детей | *À table!* — За стол! *Au lit!* — Спать! *Au travail!* — За работу! |
+| **инфинитив** | таблички, инструкции, рецепты | *Ne pas fumer.* — Не курить. *Mélanger et laisser reposer.* — Перемешать и дать постоять. |
+| **défense de / prière de + инфинитив** | официальные надписи | *Défense d'entrer.* — Вход запрещён. *Prière de ne pas déranger.* — Просьба не беспокоить. |
+| **présent, futur** | распоряжение: всё уже решено | *Tu restes ici et tu m'attends.* — Ты остаёшься здесь и ждёшь меня. *Vous ferez ça demain.* — Сделаете это завтра. |
+| **on + présent** [разг.] | всем сразу | *On se calme!* — Успокоились! |
+| **tu vas + инфинитив** [разг.] | приказ с раздражением | *Tu vas te taire, oui?* — Да замолчишь ты или нет? |
+
+Мягче: *Il faut que tu viennes.* — Тебе надо прийти. *Tu me passes le sel?* — Передашь соль?
 
 ### Infinitif {level=A2}
 
@@ -321,6 +333,37 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 | *il vaut mieux + inf.* | *Il vaut mieux attendre.* | Лучше подождать. |
 | *aller / venir / sortir + inf.* (без предлога) | *Je vais voir. Viens manger.* | Пойду посмотрю. Иди есть. |
 | *faire + inf. (каузатив)* | *Il m'a fait rire.* | Он меня рассмешил. (раздел 14) |
+
+### Инфинитив вместо придаточного: après avoir, faute de, à force de {#инфинитив-вместо-придаточного level=B2}
+
+::: {.drill}
+**Потренироваться:** инфинитив вместо придаточного и ошибки с gérondif — [drills.f-y.name/fr/infinitif](https://drills.f-y.name/fr/infinitif).
+:::
+
+| Модель | Значение | Пример и перевод |
+|---|---|---|
+| **après + avoir / être + причастие** | когда уже | *Après avoir dîné, nous sommes sortis.* — Поужинав, мы вышли. |
+| **pour + avoir / être + причастие** | за то, что | *Il a eu une amende pour avoir roulé trop vite.* — Он получил штраф за то, что ехал слишком быстро. |
+| **faute de + инфинитив** | из-за того, что не | *Faute d'avoir réservé, nous n'avons pas eu de table.* — Мы не заказали столик заранее и остались без места. |
+| **à force de + инфинитив** | многократно | *À force de répéter, j'ai retenu.* — Я столько повторял, что запомнил. |
+| **de peur de + инфинитив** | боясь | *Il n'a rien dit, de peur de la vexer.* — Он промолчал, боясь её обидеть. |
+| **à + инфинитив** | если | *À l'entendre, tout va bien.* — Послушать его, так всё хорошо. |
+| **il suffit de + инфинитив** | достаточно | *Il suffit d'appeler la veille.* — Достаточно позвонить накануне. |
+| **une fois + причастие** | как только | *Une fois le contrat signé, on ne revient pas en arrière.* — Когда договор подписан, назад дороги нет. |
+
+Оба действия совершает один человек. Если люди разные, нужно придаточное: *Quand la prof est entrée, tout le monde s'est tu.* — Когда вошла учительница, все замолчали.
+
+### Когда gérondif не подходит {#ошибки-gérondif level=B2}
+
+| Ошибка | Правильно | Почему |
+|---|---|---|
+| *une fille en parlant français* | *une fille qui parle français* — девушка, которая говорит по-французски | «Какая?» — *qui* + глагол. Gérondif отвечает на вопрос «как?». |
+| *Il est en s'asseyant sur le canapé.* | *Il est assis sur le canapé.* — Он сидит на диване. | Поза — причастие: *assis, allongé, debout* (наречие) — сидя, лёжа, стоя. |
+| *après en mangeant* | *après avoir mangé* — поев | После *après* — сложный инфинитив. |
+| *En fumant est mauvais.* | *Fumer est mauvais pour la santé.* — Курить вредно для здоровья. | Подлежащее — инфинитив. |
+| *En sortant, la pluie a commencé.* | *Quand je suis sorti, la pluie a commencé.* — Когда я вышел, начался дождь. | Действия разных лиц: нужно придаточное. |
+
+*Je l'ai vue en traversant la rue* значит «я увидел её, когда **я** переходил улицу». Если переходила она: *Je l'ai vue traverser la rue.*
 
 :::
 
@@ -437,6 +480,16 @@ Imparfait также вежливо смягчает: *Je voulais vous demander 
 | *être* | *J'étais malade.* — Я был болен | *J'ai été malade.* — Я болел (в тот период) |
 
 Правило: **imparfait** — состояние само по себе; **passé composé** — «событие» (начало, итог, смена).
+
+### Возраст и часы в прошлом {#возраст-и-часы level=A2}
+
+| Что | Фон: imparfait | Событие: passé composé |
+|---|---|---|
+| **Возраст** | *J'avais dix ans.* — Мне было десять лет. | *J'ai eu dix ans en mars.* — В марте мне исполнилось десять лет. |
+| **Время на часах** | *Il était cinq heures.* — Было пять часов. | *Cinq heures ont sonné.* — Пробило пять. |
+| **Срок** | *J'habitais à Lille quand on s'est rencontrés.* — Я жил в Лилле, когда мы познакомились. | *J'ai habité à Lille trois ans.* — Я прожил в Лилле три года. |
+
+Возраст и время суток — фон рассказа: *Il était tard et j'avais faim.* — Было поздно, и я хотел есть.
 
 ### Imparfait или plus-que-parfait {level=B1}
 
@@ -4472,6 +4525,8 @@ Verlan — это молодёжный сленг, часть слов вошл�
 
 *La plupart des gens sont gentils* — глагол во мн. ч.; *un grand nombre de* — мн. ч.; *une majorité de* — по смыслу.
 
+**«Оба» и «по одному»:** *Les deux frères habitent loin.* — Оба брата живут далеко. *Ils habitent loin tous les deux.* — Они оба живут далеко. *Ils ont reçu deux billets chacun.* — Они получили по два билета.
+
 ### Деньги и цены {level=A1}
 
 | Что | Пример |
@@ -5790,6 +5845,15 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *Je suis de tout cœur avec toi.* — Я всем сердцем с тобой.
 - *Toutes mes condoléances.* — Мои соболезнования.
 
+### Смириться {#смириться level=B1}
+
+- *Tant pis!* — Ну и ладно, ничего не поделаешь!
+- *On n'y peut rien.* — Тут ничего не поделаешь.
+- *C'est comme ça.* — Так уж есть.
+- *C'est la vie.* — Такова жизнь.
+- *Il faut faire avec.* [разг.] — Приходится с этим мириться.
+- *Je n'ai pas le choix.* — У меня нет выбора.
+
 :::
 
 ::: {.colloquial-section}
@@ -5911,6 +5975,8 @@ Verlan — это молодёжный сленг, часть слов вошл�
 - *Rien à voir, mais…* [разг.] — Не в тему, но…
 - *On en était où?* — На чём мы остановились?
 - *Pour revenir à ce que tu disais…* — Возвращаясь к тому, что ты говорил…
+
+**Закрыть неприятную тему:** *N'en parlons plus.* — Не будем больше об этом. *Je préfère ne pas en parler.* — Предпочитаю об этом не говорить. *Ça n'a rien à voir.* — Это тут ни при чём. *Ça ne te regarde pas.* — Тебя это не касается (резко).
 
 ### Проверить понимание {#понимание level=B1}
 
@@ -6830,6 +6896,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Неужели** | *vraiment?; c'est pas vrai!* | [раздел&nbsp;54](#реакции-и-мнение) |
 | **Ничего себе!** | *oh là là!; ça alors!* | [раздел&nbsp;54](#реакции-и-мнение) |
 | **Ну** | *ben; bon; allez* | [раздел&nbsp;54](#реакции-и-мнение) |
+| **Оба, обе** | *les deux; tous les deux* | [раздел&nbsp;45](#числа-и-количества) |
 
 ### О–Р {#указатель-о-р}
 
@@ -6873,6 +6940,7 @@ Verlan — это молодёжный сленг, часть слов вошл�
 | **Хоть бы** | *pourvu que* + subjonctif — *Pourvu qu'il fasse beau!* — Хоть бы была хорошая погода! | — |
 | **Хотя** | *même si* + indicatif; *bien que* + subjonctif | [раздел&nbsp;10](#выбор-наклонения) |
 | **Чем…, тем…** | *plus…, plus…* | [раздел&nbsp;30](#сравнения-и-прилагательные) |
+| **Что поделаешь** | *on n'y peut rien; tant pis* | [раздел&nbsp;55](#смириться) |
 | **Чтобы** | *pour* + инфинитив; *pour que* + subjonctif | [раздел&nbsp;10](#выбор-наклонения) |
 | **Чуть не** | *faillir* + инфинитив | [раздел&nbsp;13](#перифразы) |
 
